@@ -1,7 +1,7 @@
-# US500 live — Sun Nov 29 17:59:35 ET
+# US500 live — Sun Nov 29 18:14:37 ET
 
 **Waiting for first price**
- · closed · feed: Yahoo Finance (delayed fallback)
+ · Asia / overnight · feed: Yahoo Finance (delayed fallback)
 
 4H structure: **range** · settings: target 10, stop 8 (nightly backtest 2026-11-27) · mistake filter ON
 
