@@ -92,7 +92,7 @@
   "live": {
     "__all__": {
       "w": 9.0,
-      "n": 29.0
+      "n": 30.0
     },
     "direction=short": {
       "w": 3.0,
@@ -100,11 +100,11 @@
     },
     "session=New York cash session": {
       "w": 6.0,
-      "n": 9.0
+      "n": 10.0
     },
     "weekday=Mon": {
       "w": 9.0,
-      "n": 17.0
+      "n": 18.0
     },
     "gap_size=large": {
       "w": 9.0,
@@ -124,11 +124,11 @@
     },
     "entry_stretch=extended": {
       "w": 6.0,
-      "n": 19.0
+      "n": 20.0
     },
     "volatility=normal": {
       "w": 1.0,
-      "n": 6.0
+      "n": 7.0
     },
     "session=Asia / overnight": {
       "w": 0.0,
@@ -136,7 +136,7 @@
     },
     "direction=long": {
       "w": 6.0,
-      "n": 21.0
+      "n": 22.0
     },
     "weekday=Tue": {
       "w": 0.0,
@@ -156,7 +156,11 @@
     },
     "vs_24h_move=with": {
       "w": 6.0,
-      "n": 9.0
+      "n": 10.0
+    },
+    "gap_size=medium": {
+      "w": 0.0,
+      "n": 1.0
     }
   },
   "post_mortems": [
@@ -674,6 +678,32 @@
           "volatility = low: won 3 of 45 weighted trades (9%)",
           "direction = long: won 9 of 59 weighted trades (16%)",
           "gap_size = large: won 26 of 101 weighted trades (26%)"
+        ]
+      },
+      "lesson": null
+    },
+    {
+      "entry_time": "2026-11-30 11:20:00-05:00",
+      "direction": "long",
+      "entry": 7351.5,
+      "pnl": -8.0,
+      "conditions": {
+        "direction": "long",
+        "session": "New York cash session",
+        "weekday": "Mon",
+        "gap_size": "medium",
+        "volatility": "normal",
+        "entry_stretch": "extended",
+        "vs_24h_move": "with"
+      },
+      "agent_estimate": {
+        "win_prob": 0.896,
+        "breakeven": 0.444,
+        "take": true,
+        "reasons": [
+          "session = New York cash session: won 28 of 44 weighted trades (62%)",
+          "vs_24h_move = with: won 31 of 50 weighted trades (60%)",
+          "gap_size = medium: won 5 of 8 weighted trades (54%)"
         ]
       },
       "lesson": null
