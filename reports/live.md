@@ -1,37 +1,38 @@
-# US500 live — Mon Nov 30 10:43:43 ET
+# US500 live — Mon Nov 30 10:58:35 ET
 
-**Price 7315.0**
- · New York cash session · feed: Yahoo Finance (delayed fallback) · last tick Mon Nov 30 10:34:00 ET
+**Price 7341.8**
+ · New York cash session · feed: Yahoo Finance (delayed fallback) · last tick Mon Nov 30 10:49:00 ET
 
 4H structure: **bullish** · settings: target 10, stop 8 (nightly backtest 2026-11-27) · mistake filter ON
 
-- **LONG setup armed** since Mon Nov 30 10:30:00 ET after tapping FVG 7320.5–7347.0
-- **SHORT setup armed** since Mon Nov 30 10:30:00 ET after tapping FVG 7254.0–7390.5
-- Last 5m swing high 7352.0 · swing low 7324.8
+- **LONG setup armed** since Mon Nov 30 10:45:00 ET after tapping FVG 7320.5–7347.0
+- **SHORT setup armed** since Mon Nov 30 10:45:00 ET after tapping FVG 7254.0–7390.5
+- Last 5m swing high 7345.5 · swing low 7332.2
 
 ## Unfilled 4H fair value gaps
 
 | Where | Type | Zone | Distance |
 |---|---|---|---|
 | inside | bear | 7254.0 – 7390.5 | 0.0 pts |
-| above | bull | 7320.5 – 7347.0 | 5.5 pts |
-| above | bear | 7457.8 – 7504.8 | 142.8 pts |
-| above | bear | 7514.2 – 7546.5 | 199.2 pts |
-| below | bull | 7288.5 – 7310.5 | 4.5 pts |
-| below | bull | 7214.0 – 7234.0 | 81.0 pts |
-| below | bull | 7116.8 – 7164.8 | 150.2 pts |
+| inside | bull | 7320.5 – 7347.0 | 0.0 pts |
+| above | bear | 7457.8 – 7504.8 | 116.0 pts |
+| above | bear | 7514.2 – 7546.5 | 172.5 pts |
+| below | bull | 7288.5 – 7310.5 | 31.2 pts |
+| below | bull | 7214.0 – 7234.0 | 107.8 pts |
+| below | bull | 7116.8 – 7164.8 | 177.0 pts |
 
 ## Signals in the last 24 hours
 
-- Mon Nov 30 05:25:00 ET: LONG @ 7346.2
-- Mon Nov 30 05:40:00 ET: LONG @ 7346.8
-- Mon Nov 30 08:05:00 ET: LONG @ 7347.2
-- Mon Nov 30 09:20:00 ET: LONG @ 7334.0
-- Mon Nov 30 09:25:00 ET: LONG @ 7333.2
-- Mon Nov 30 09:30:00 ET: LONG @ 7334.0
-- Mon Nov 30 09:35:00 ET: LONG @ 7340.5
-- Mon Nov 30 09:45:00 ET: LONG @ 7342.8
-- Mon Nov 30 09:50:00 ET: LONG @ 7341.8
+- Mon Nov 30 05:20:00 ET: LONG @ 7346.0
+- Mon Nov 30 05:35:00 ET: LONG @ 7347.0
+- Mon Nov 30 05:40:00 ET: LONG @ 7349.0
+- Mon Nov 30 09:15:00 ET: LONG @ 7334.8
+- Mon Nov 30 09:25:00 ET: LONG @ 7336.0
+- Mon Nov 30 09:30:00 ET: LONG @ 7346.2
+- Mon Nov 30 09:35:00 ET: LONG @ 7346.8
+- Mon Nov 30 09:40:00 ET: LONG @ 7338.0
+- Mon Nov 30 09:45:00 ET: LONG @ 7350.2
+- Mon Nov 30 09:50:00 ET: LONG @ 7351.0
 
 ## Forward test (live paper trades)
 
@@ -40,21 +41,9 @@
 
 ## Recent events
 
-- Mon Nov 30 09:57:33 ET — Paper trade closed +10.0 pts (win)
-- Mon Nov 30 09:57:31 ET — Paper trade closed +10.0 pts (win)
-- Mon Nov 30 09:54:01 ET — LONG signal @ 7341.8 (taken)
-- Mon Nov 30 09:49:16 ET — LONG signal @ 7342.8 (taken)
-- Mon Nov 30 09:40:45 ET — Paper trade closed +10.0 pts (win)
-- Mon Nov 30 09:40:00 ET — Paper trade closed +10.0 pts (win)
-- Mon Nov 30 09:40:00 ET — Paper trade closed +10.0 pts (win)
-- Mon Nov 30 09:40:00 ET — Paper trade closed +10.0 pts (win)
-- Mon Nov 30 09:39:15 ET — LONG signal @ 7340.5 (skipped)
-- Mon Nov 30 09:34:15 ET — LONG signal @ 7334.0 (skipped)
-- Mon Nov 30 09:29:15 ET — LONG signal @ 7333.2 (skipped)
-- Mon Nov 30 09:24:15 ET — LONG signal @ 7334.0 (skipped)
-- Mon Nov 30 09:20:30 ET — Watch: price above 5m swing high 7332.8; long triggers if this 5m candle closes above it
-- Mon Nov 30 08:28:29 ET — Paper trade closed -8.0 pts (LOSS) - logged as a mistake to learn from
-- Mon Nov 30 08:09:15 ET — LONG signal @ 7347.2 (skipped)
+- Mon Nov 30 10:44:20 ET — No new price for 120s (quiet market, holiday, or feed problem)
+- Mon Nov 30 10:44:20 ET — Price tapped bullish 4H FVG 7320.5–7347.0
+- Mon Nov 30 10:44:20 ET — Price tapped bearish 4H FVG 7254.0–7390.5
 
 [Nightly report](daily-latest.md) · [Backtest](backtest.md) · [Lessons](../state/lessons.md) · [TradingView chart](https://www.tradingview.com/chart/M4XmmecI/?symbol=PEPPERSTONE%3AUS500)
 
