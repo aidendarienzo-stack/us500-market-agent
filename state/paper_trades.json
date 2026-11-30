@@ -1,62 +1,5 @@
 {
-  "open": [
-    {
-      "id": "2026-11-30T09:20:00-05:00",
-      "entry_time": "2026-11-30 09:20:00-05:00",
-      "dir": 1,
-      "entry": 7334.0,
-      "stop": 7326.0,
-      "target": 7344.0,
-      "features": {
-        "direction": "long",
-        "session": "London / pre-market",
-        "weekday": "Mon",
-        "gap_size": "large",
-        "volatility": "low",
-        "entry_stretch": "near level",
-        "vs_24h_move": "with"
-      },
-      "taken": false,
-      "assessment": {
-        "win_prob": 0.047,
-        "breakeven": 0.444,
-        "take": false,
-        "reasons": [
-          "volatility = low: won 3 of 48 weighted trades (8%)",
-          "direction = long: won 9 of 62 weighted trades (15%)",
-          "gap_size = large: won 26 of 104 weighted trades (25%)"
-        ]
-      }
-    },
-    {
-      "id": "2026-11-30T09:25:00-05:00",
-      "entry_time": "2026-11-30 09:25:00-05:00",
-      "dir": 1,
-      "entry": 7333.25,
-      "stop": 7325.25,
-      "target": 7343.25,
-      "features": {
-        "direction": "long",
-        "session": "London / pre-market",
-        "weekday": "Mon",
-        "gap_size": "large",
-        "volatility": "low",
-        "entry_stretch": "near level",
-        "vs_24h_move": "with"
-      },
-      "taken": false,
-      "assessment": {
-        "win_prob": 0.047,
-        "breakeven": 0.444,
-        "take": false,
-        "reasons": [
-          "volatility = low: won 3 of 48 weighted trades (8%)",
-          "direction = long: won 9 of 62 weighted trades (15%)",
-          "gap_size = large: won 26 of 104 weighted trades (25%)"
-        ]
-      }
-    }
-  ],
+  "open": [],
   "closed": [
     {
       "id": "2026-11-23T11:10:00-05:00",
@@ -806,6 +749,130 @@
       "exit": 7337.75,
       "pnl": -8.0,
       "lesson": null
+    },
+    {
+      "id": "2026-11-30T09:20:00-05:00",
+      "entry_time": "2026-11-30 09:20:00-05:00",
+      "dir": 1,
+      "entry": 7334.0,
+      "stop": 7326.0,
+      "target": 7344.0,
+      "features": {
+        "direction": "long",
+        "session": "London / pre-market",
+        "weekday": "Mon",
+        "gap_size": "large",
+        "volatility": "low",
+        "entry_stretch": "near level",
+        "vs_24h_move": "with"
+      },
+      "taken": false,
+      "assessment": {
+        "win_prob": 0.047,
+        "breakeven": 0.444,
+        "take": false,
+        "reasons": [
+          "volatility = low: won 3 of 48 weighted trades (8%)",
+          "direction = long: won 9 of 62 weighted trades (15%)",
+          "gap_size = large: won 26 of 104 weighted trades (25%)"
+        ]
+      },
+      "exit_time": "2026-11-30 14:30:00+00:00",
+      "exit": 7346.25,
+      "pnl": 10.0
+    },
+    {
+      "id": "2026-11-30T09:25:00-05:00",
+      "entry_time": "2026-11-30 09:25:00-05:00",
+      "dir": 1,
+      "entry": 7333.25,
+      "stop": 7325.25,
+      "target": 7343.25,
+      "features": {
+        "direction": "long",
+        "session": "London / pre-market",
+        "weekday": "Mon",
+        "gap_size": "large",
+        "volatility": "low",
+        "entry_stretch": "near level",
+        "vs_24h_move": "with"
+      },
+      "taken": false,
+      "assessment": {
+        "win_prob": 0.047,
+        "breakeven": 0.444,
+        "take": false,
+        "reasons": [
+          "volatility = low: won 3 of 48 weighted trades (8%)",
+          "direction = long: won 9 of 62 weighted trades (15%)",
+          "gap_size = large: won 26 of 104 weighted trades (25%)"
+        ]
+      },
+      "exit_time": "2026-11-30 14:30:00+00:00",
+      "exit": 7346.25,
+      "pnl": 10.0
+    },
+    {
+      "id": "2026-11-30T09:30:00-05:00",
+      "entry_time": "2026-11-30 09:30:00-05:00",
+      "dir": 1,
+      "entry": 7334.0,
+      "stop": 7326.0,
+      "target": 7344.0,
+      "features": {
+        "direction": "long",
+        "session": "London / pre-market",
+        "weekday": "Mon",
+        "gap_size": "large",
+        "volatility": "low",
+        "entry_stretch": "near level",
+        "vs_24h_move": "with"
+      },
+      "taken": false,
+      "assessment": {
+        "win_prob": 0.047,
+        "breakeven": 0.444,
+        "take": false,
+        "reasons": [
+          "volatility = low: won 3 of 48 weighted trades (8%)",
+          "direction = long: won 9 of 62 weighted trades (15%)",
+          "gap_size = large: won 26 of 104 weighted trades (25%)"
+        ]
+      },
+      "exit_time": "2026-11-30 14:30:00+00:00",
+      "exit": 7346.25,
+      "pnl": 10.0
+    },
+    {
+      "id": "2026-11-30T09:35:00-05:00",
+      "entry_time": "2026-11-30 09:35:00-05:00",
+      "dir": 1,
+      "entry": 7340.5,
+      "stop": 7332.5,
+      "target": 7350.5,
+      "features": {
+        "direction": "long",
+        "session": "New York cash session",
+        "weekday": "Mon",
+        "gap_size": "large",
+        "volatility": "low",
+        "entry_stretch": "extended",
+        "vs_24h_move": "with"
+      },
+      "taken": false,
+      "assessment": {
+        "win_prob": 0.158,
+        "breakeven": 0.444,
+        "take": false,
+        "reasons": [
+          "volatility = low: won 3 of 48 weighted trades (8%)",
+          "direction = long: won 9 of 62 weighted trades (15%)",
+          "gap_size = large: won 26 of 104 weighted trades (25%)"
+        ]
+      },
+      "exit_time": "2026-11-30 14:31:00+00:00",
+      "exit": 7351.5,
+      "pnl": 10.0
     }
   ]
 }
