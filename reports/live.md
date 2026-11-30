@@ -1,12 +1,11 @@
-# US500 live — Mon Nov 30 11:13:35 ET
+# US500 live — Mon Nov 30 11:28:36 ET
 
-**Price 7335.5**
- · New York cash session · feed: Yahoo Finance (delayed fallback) · last tick Mon Nov 30 11:04:00 ET
+**Price 7359.0**
+ · New York cash session · feed: Yahoo Finance (delayed fallback) · last tick Mon Nov 30 11:19:00 ET
 
 4H structure: **bullish** · settings: target 10, stop 8 (nightly backtest 2026-11-27) · mistake filter ON
 
-- **LONG setup armed** since Mon Nov 30 11:00:00 ET after tapping FVG 7320.5–7347.0
-- **SHORT setup armed** since Mon Nov 30 11:00:00 ET after tapping FVG 7254.0–7390.5
+- **SHORT setup armed** since Mon Nov 30 11:15:00 ET after tapping FVG 7254.0–7390.5
 - Last 5m swing high 7345.5 · swing low 7314.5
 
 ## Unfilled 4H fair value gaps
@@ -14,12 +13,12 @@
 | Where | Type | Zone | Distance |
 |---|---|---|---|
 | inside | bear | 7254.0 – 7390.5 | 0.0 pts |
-| inside | bull | 7320.5 – 7347.0 | 0.0 pts |
-| above | bear | 7457.8 – 7504.8 | 122.2 pts |
-| above | bear | 7514.2 – 7546.5 | 178.8 pts |
-| below | bull | 7288.5 – 7310.5 | 25.0 pts |
-| below | bull | 7214.0 – 7234.0 | 101.5 pts |
-| below | bull | 7116.8 – 7164.8 | 170.8 pts |
+| above | bear | 7457.8 – 7504.8 | 98.8 pts |
+| above | bear | 7514.2 – 7546.5 | 155.2 pts |
+| below | bull | 7320.5 – 7347.0 | 12.0 pts |
+| below | bull | 7288.5 – 7310.5 | 48.5 pts |
+| below | bull | 7214.0 – 7234.0 | 125.0 pts |
+| below | bull | 7116.8 – 7164.8 | 194.2 pts |
 
 ## Signals in the last 24 hours
 
@@ -33,6 +32,11 @@
 - Mon Nov 30 09:40:00 ET: LONG @ 7338.0
 - Mon Nov 30 09:45:00 ET: LONG @ 7350.2
 - Mon Nov 30 09:50:00 ET: LONG @ 7351.0
+- Mon Nov 30 11:20:00 ET: LONG @ 7351.5
+
+## Open paper trades
+
+- LONG @ 7351.5, stop 7343.5, target 7361.5 (taken)
 
 ## Forward test (live paper trades)
 
@@ -41,6 +45,7 @@
 
 ## Recent events
 
+- Mon Nov 30 11:24:06 ET — LONG signal @ 7351.5 (taken)
 - Mon Nov 30 10:59:20 ET — Watch: price above 5m swing high 7345.5; long triggers if this 5m candle closes above it
 - Mon Nov 30 10:44:20 ET — No new price for 120s (quiet market, holiday, or feed problem)
 - Mon Nov 30 10:44:20 ET — Price tapped bullish 4H FVG 7320.5–7347.0
