@@ -92,7 +92,7 @@
   "live": {
     "__all__": {
       "w": 9.0,
-      "n": 30.0
+      "n": 31.0
     },
     "direction=short": {
       "w": 3.0,
@@ -100,15 +100,15 @@
     },
     "session=New York cash session": {
       "w": 6.0,
-      "n": 10.0
+      "n": 11.0
     },
     "weekday=Mon": {
       "w": 9.0,
-      "n": 18.0
+      "n": 19.0
     },
     "gap_size=large": {
       "w": 9.0,
-      "n": 29.0
+      "n": 30.0
     },
     "volatility=high": {
       "w": 2.0,
@@ -124,7 +124,7 @@
     },
     "entry_stretch=extended": {
       "w": 6.0,
-      "n": 20.0
+      "n": 21.0
     },
     "volatility=normal": {
       "w": 1.0,
@@ -136,7 +136,7 @@
     },
     "direction=long": {
       "w": 6.0,
-      "n": 22.0
+      "n": 23.0
     },
     "weekday=Tue": {
       "w": 0.0,
@@ -144,7 +144,7 @@
     },
     "volatility=low": {
       "w": 6.0,
-      "n": 20.0
+      "n": 21.0
     },
     "weekday=Wed": {
       "w": 0.0,
@@ -156,7 +156,7 @@
     },
     "vs_24h_move=with": {
       "w": 6.0,
-      "n": 10.0
+      "n": 11.0
     },
     "gap_size=medium": {
       "w": 0.0,
@@ -704,6 +704,32 @@
           "session = New York cash session: won 28 of 44 weighted trades (62%)",
           "vs_24h_move = with: won 31 of 50 weighted trades (60%)",
           "gap_size = medium: won 5 of 8 weighted trades (54%)"
+        ]
+      },
+      "lesson": null
+    },
+    {
+      "entry_time": "2026-11-30 13:00:00-05:00",
+      "direction": "long",
+      "entry": 7370.0,
+      "pnl": -8.0,
+      "conditions": {
+        "direction": "long",
+        "session": "New York cash session",
+        "weekday": "Mon",
+        "gap_size": "large",
+        "volatility": "low",
+        "entry_stretch": "extended",
+        "vs_24h_move": "with"
+      },
+      "agent_estimate": {
+        "win_prob": 0.753,
+        "breakeven": 0.444,
+        "take": true,
+        "reasons": [
+          "session = New York cash session: won 28 of 47 weighted trades (58%)",
+          "vs_24h_move = with: won 31 of 53 weighted trades (57%)",
+          "weekday = Mon: won 34 of 68 weighted trades (49%)"
         ]
       },
       "lesson": null
