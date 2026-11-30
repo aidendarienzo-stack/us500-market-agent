@@ -1,11 +1,11 @@
-# US500 live — Sun Nov 29 22:59:39 ET
+# US500 live — Sun Nov 29 23:12:40 ET
 
 **Price 7360.0**
- · Asia / overnight · feed: Yahoo Finance (delayed fallback) · last tick Sun Nov 29 22:50:00 ET
+ · Asia / overnight · feed: Yahoo Finance (delayed fallback) · last tick Sun Nov 29 23:03:00 ET
 
 4H structure: **range** · settings: target 10, stop 8 (nightly backtest 2026-11-27) · mistake filter ON
 
-- **SHORT setup armed** since Sun Nov 29 22:50:00 ET after tapping FVG 7254.0–7390.5
+- **SHORT setup armed** since Sun Nov 29 23:00:00 ET after tapping FVG 7254.0–7390.5
 - Last 5m swing high 7355.5 · swing low 7346.5
 
 ## Unfilled 4H fair value gaps
