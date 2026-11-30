@@ -1,12 +1,12 @@
-# US500 live — Mon Nov 30 06:46:36 ET
+# US500 live — Mon Nov 30 07:01:36 ET
 
-**Price 7341.5**
- · London / pre-market · feed: Yahoo Finance (delayed fallback) · last tick Mon Nov 30 06:37:00 ET
+**Price 7335.0**
+ · London / pre-market · feed: Yahoo Finance (delayed fallback) · last tick Mon Nov 30 06:52:00 ET
 
 4H structure: **bullish** · settings: target 10, stop 8 (nightly backtest 2026-11-27) · mistake filter ON
 
-- **LONG setup armed** since Mon Nov 30 06:35:00 ET after tapping FVG 7320.5–7347.0
-- **SHORT setup armed** since Mon Nov 30 06:35:00 ET after tapping FVG 7254.0–7390.5
+- **LONG setup armed** since Mon Nov 30 06:50:00 ET after tapping FVG 7320.5–7347.0
+- **SHORT setup armed** since Mon Nov 30 06:50:00 ET after tapping FVG 7254.0–7390.5
 - Last 5m swing high 7351.8 · swing low 7335.8
 
 ## Unfilled 4H fair value gaps
@@ -15,29 +15,26 @@
 |---|---|---|---|
 | inside | bear | 7254.0 – 7390.5 | 0.0 pts |
 | inside | bull | 7320.5 – 7347.0 | 0.0 pts |
-| above | bear | 7457.8 – 7504.8 | 116.2 pts |
-| above | bear | 7514.2 – 7546.5 | 172.8 pts |
-| below | bull | 7288.5 – 7310.5 | 31.0 pts |
-| below | bull | 7214.0 – 7234.0 | 107.5 pts |
-| below | bull | 7116.8 – 7164.8 | 176.8 pts |
+| above | bear | 7457.8 – 7504.8 | 122.8 pts |
+| above | bear | 7514.2 – 7546.5 | 179.2 pts |
+| below | bull | 7288.5 – 7310.5 | 24.5 pts |
+| below | bull | 7214.0 – 7234.0 | 101.0 pts |
+| below | bull | 7116.8 – 7164.8 | 170.2 pts |
 
 ## Signals in the last 24 hours
 
 - Mon Nov 30 05:25:00 ET: LONG @ 7346.2
 - Mon Nov 30 05:40:00 ET: LONG @ 7346.8
 
-## Open paper trades
-
-- LONG @ 7346.2, stop 7338.2, target 7356.2 (skipped by agent)
-- LONG @ 7346.8, stop 7338.8, target 7356.8 (skipped by agent)
-
 ## Forward test (live paper trades)
 
-- Every signal: 20 trades, -110.0 pts, win rate 15%
+- Every signal: 22 trades, -126.0 pts, win rate 14%
 - Signals the agent chose to take: 20 trades, -110.0 pts, win rate 15%
 
 ## Recent events
 
+- Mon Nov 30 06:52:59 ET — Paper trade closed -8.0 pts (LOSS) - logged as a mistake to learn from
+- Mon Nov 30 06:52:29 ET — Paper trade closed -8.0 pts (LOSS) - logged as a mistake to learn from
 - Mon Nov 30 05:44:14 ET — LONG signal @ 7346.8 (skipped)
 - Mon Nov 30 05:29:14 ET — LONG signal @ 7346.2 (skipped)
 - Mon Nov 30 05:27:58 ET — Watch: price above 5m swing high 7345.8; long triggers if this 5m candle closes above it
