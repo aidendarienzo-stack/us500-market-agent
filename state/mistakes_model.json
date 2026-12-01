@@ -1,15 +1,15 @@
 {
   "backtest": {
     "__all__": {
-      "w": 24.0,
-      "n": 52.0
+      "w": 21.0,
+      "n": 53.0
     },
     "direction=short": {
-      "w": 14.0,
+      "w": 13.0,
       "n": 28.0
     },
     "session=New York cash session": {
-      "w": 10.0,
+      "w": 9.0,
       "n": 21.0
     },
     "weekday=Fri": {
@@ -17,40 +17,40 @@
       "n": 6.0
     },
     "gap_size=large": {
-      "w": 17.0,
-      "n": 36.0
+      "w": 16.0,
+      "n": 37.0
     },
     "volatility=high": {
-      "w": 11.0,
+      "w": 9.0,
       "n": 19.0
     },
     "entry_stretch=near level": {
       "w": 13.0,
-      "n": 31.0
+      "n": 34.0
     },
     "vs_24h_move=against": {
-      "w": 10.0,
-      "n": 22.0
+      "w": 9.0,
+      "n": 21.0
     },
     "session=London / pre-market": {
-      "w": 6.0,
-      "n": 12.0
+      "w": 5.0,
+      "n": 13.0
     },
     "weekday=Mon": {
       "w": 8.0,
-      "n": 21.0
+      "n": 22.0
     },
     "gap_size=small": {
       "w": 2.0,
       "n": 4.0
     },
     "volatility=normal": {
-      "w": 9.0,
+      "w": 8.0,
       "n": 25.0
     },
     "direction=long": {
-      "w": 10.0,
-      "n": 24.0
+      "w": 8.0,
+      "n": 25.0
     },
     "weekday=Wed": {
       "w": 5.0,
@@ -58,26 +58,26 @@
     },
     "volatility=low": {
       "w": 4.0,
-      "n": 8.0
+      "n": 9.0
     },
     "vs_24h_move=with": {
-      "w": 14.0,
-      "n": 30.0
+      "w": 12.0,
+      "n": 32.0
     },
     "gap_size=medium": {
-      "w": 5.0,
+      "w": 3.0,
       "n": 12.0
     },
     "entry_stretch=extended": {
-      "w": 11.0,
-      "n": 21.0
-    },
-    "session=Asia / overnight": {
       "w": 8.0,
       "n": 19.0
     },
+    "session=Asia / overnight": {
+      "w": 7.0,
+      "n": 19.0
+    },
     "weekday=Thu": {
-      "w": 2.0,
+      "w": 1.0,
       "n": 4.0
     },
     "weekday=Sun": {
@@ -85,7 +85,7 @@
       "n": 2.0
     },
     "weekday=Tue": {
-      "w": 6.0,
+      "w": 4.0,
       "n": 10.0
     }
   },
