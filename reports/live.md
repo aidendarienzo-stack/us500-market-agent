@@ -1,26 +1,25 @@
-# US500 live — Tue Dec 01 09:00:32 ET
+# US500 live — Tue Dec 01 09:15:32 ET
 
-**Price 7387.8**
- · London / pre-market · feed: Yahoo Finance (delayed fallback) · last tick Tue Dec 01 08:51:00 ET
+**Price 7387.5**
+ · London / pre-market · feed: Yahoo Finance (delayed fallback) · last tick Tue Dec 01 09:06:00 ET
 
 4H structure: **bullish** · settings: target 12, stop 10 (your defaults (no proven edge yet)) · mistake filter ON
 
-- Last 5m swing high 7396.8 · swing low 7394.5
+- Last 5m swing high 7388.0 · swing low 7379.5
 
 ## Unfilled 4H fair value gaps
 
 | Where | Type | Zone | Distance |
 |---|---|---|---|
-| above | bear | 7457.8 – 7504.8 | 70.0 pts |
-| above | bear | 7514.2 – 7546.5 | 126.5 pts |
-| below | bull | 7320.5 – 7347.0 | 40.8 pts |
-| below | bull | 7288.5 – 7310.5 | 77.2 pts |
-| below | bull | 7214.0 – 7234.0 | 153.8 pts |
-| below | bull | 7116.8 – 7164.8 | 223.0 pts |
+| above | bear | 7457.8 – 7504.8 | 70.2 pts |
+| above | bear | 7514.2 – 7546.5 | 126.8 pts |
+| below | bull | 7320.5 – 7347.0 | 40.5 pts |
+| below | bull | 7288.5 – 7310.5 | 77.0 pts |
+| below | bull | 7214.0 – 7234.0 | 153.5 pts |
+| below | bull | 7116.8 – 7164.8 | 222.8 pts |
 
 ## Signals in the last 24 hours
 
-- Mon Nov 30 09:15:00 ET: LONG @ 7334.8
 - Mon Nov 30 09:25:00 ET: LONG @ 7336.0
 - Mon Nov 30 09:30:00 ET: LONG @ 7346.2
 - Mon Nov 30 09:35:00 ET: LONG @ 7346.8
