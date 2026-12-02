@@ -1,4 +1,4 @@
-# US500 live — Wed Dec 02 17:33:39 ET
+# US500 live — Wed Dec 02 17:34:11 ET
 
 **Price 7404.8**
  · closed · feed: Yahoo Finance (delayed fallback) · last tick Wed Dec 02 16:50:00 ET
