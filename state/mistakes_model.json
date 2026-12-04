@@ -92,11 +92,11 @@
   "live": {
     "__all__": {
       "w": 10.0,
-      "n": 32.0
+      "n": 36.0
     },
     "direction=short": {
       "w": 3.0,
-      "n": 8.0
+      "n": 12.0
     },
     "session=New York cash session": {
       "w": 6.0,
@@ -108,7 +108,7 @@
     },
     "gap_size=large": {
       "w": 10.0,
-      "n": 31.0
+      "n": 35.0
     },
     "volatility=high": {
       "w": 2.0,
@@ -116,15 +116,15 @@
     },
     "entry_stretch=near level": {
       "w": 4.0,
-      "n": 11.0
+      "n": 13.0
     },
     "vs_24h_move=against": {
       "w": 4.0,
-      "n": 21.0
+      "n": 25.0
     },
     "entry_stretch=extended": {
       "w": 6.0,
-      "n": 21.0
+      "n": 23.0
     },
     "volatility=normal": {
       "w": 2.0,
@@ -144,7 +144,7 @@
     },
     "volatility=low": {
       "w": 6.0,
-      "n": 21.0
+      "n": 25.0
     },
     "weekday=Wed": {
       "w": 0.0,
@@ -152,7 +152,7 @@
     },
     "session=London / pre-market": {
       "w": 4.0,
-      "n": 8.0
+      "n": 12.0
     },
     "vs_24h_move=with": {
       "w": 6.0,
@@ -165,6 +165,10 @@
     "weekday=Thu": {
       "w": 1.0,
       "n": 1.0
+    },
+    "weekday=Fri": {
+      "w": 0.0,
+      "n": 4.0
     }
   },
   "post_mortems": [
@@ -734,6 +738,110 @@
           "session = New York cash session: won 28 of 47 weighted trades (58%)",
           "vs_24h_move = with: won 31 of 53 weighted trades (57%)",
           "weekday = Mon: won 34 of 68 weighted trades (49%)"
+        ]
+      },
+      "lesson": null
+    },
+    {
+      "entry_time": "2026-12-04 08:15:00-05:00",
+      "direction": "short",
+      "entry": 7371.5,
+      "pnl": -10.0,
+      "conditions": {
+        "direction": "short",
+        "session": "London / pre-market",
+        "weekday": "Fri",
+        "gap_size": "large",
+        "volatility": "low",
+        "entry_stretch": "extended",
+        "vs_24h_move": "against"
+      },
+      "agent_estimate": {
+        "win_prob": 0.28,
+        "breakeven": 0.455,
+        "take": false,
+        "reasons": [
+          "vs_24h_move = against: won 21 of 84 weighted trades (25%)",
+          "volatility = low: won 22 of 72 weighted trades (31%)",
+          "entry_stretch = extended: won 26 of 82 weighted trades (32%)"
+        ]
+      },
+      "lesson": null
+    },
+    {
+      "entry_time": "2026-12-04 08:20:00-05:00",
+      "direction": "short",
+      "entry": 7372.0,
+      "pnl": -10.0,
+      "conditions": {
+        "direction": "short",
+        "session": "London / pre-market",
+        "weekday": "Fri",
+        "gap_size": "large",
+        "volatility": "low",
+        "entry_stretch": "extended",
+        "vs_24h_move": "against"
+      },
+      "agent_estimate": {
+        "win_prob": 0.28,
+        "breakeven": 0.455,
+        "take": false,
+        "reasons": [
+          "vs_24h_move = against: won 21 of 84 weighted trades (25%)",
+          "volatility = low: won 22 of 72 weighted trades (31%)",
+          "entry_stretch = extended: won 26 of 82 weighted trades (32%)"
+        ]
+      },
+      "lesson": null
+    },
+    {
+      "entry_time": "2026-12-04 08:10:00-05:00",
+      "direction": "short",
+      "entry": 7373.25,
+      "pnl": -10.0,
+      "conditions": {
+        "direction": "short",
+        "session": "London / pre-market",
+        "weekday": "Fri",
+        "gap_size": "large",
+        "volatility": "low",
+        "entry_stretch": "near level",
+        "vs_24h_move": "against"
+      },
+      "agent_estimate": {
+        "win_prob": 0.33,
+        "breakeven": 0.455,
+        "take": false,
+        "reasons": [
+          "vs_24h_move = against: won 21 of 84 weighted trades (25%)",
+          "volatility = low: won 22 of 72 weighted trades (31%)",
+          "gap_size = large: won 46 of 130 weighted trades (35%)"
+        ]
+      },
+      "lesson": null
+    },
+    {
+      "entry_time": "2026-12-04 08:25:00-05:00",
+      "direction": "short",
+      "entry": 7374.0,
+      "pnl": -10.0,
+      "conditions": {
+        "direction": "short",
+        "session": "London / pre-market",
+        "weekday": "Fri",
+        "gap_size": "large",
+        "volatility": "low",
+        "entry_stretch": "near level",
+        "vs_24h_move": "against"
+      },
+      "agent_estimate": {
+        "win_prob": 0.33,
+        "breakeven": 0.455,
+        "take": false,
+        "reasons": [
+          "vs_24h_move = against: won 21 of 84 weighted trades (25%)",
+          "volatility = low: won 22 of 72 weighted trades (31%)",
+          "gap_size = large: won 46 of 130 weighted trades (35%)"
         ]
       },
       "lesson": null
