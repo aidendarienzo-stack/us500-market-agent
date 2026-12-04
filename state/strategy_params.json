@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "edge": false,
   "target": 10,
-  "stop": 6,
+  "stop": 8,
   "swing_5m": 3,
-  "use_mistake_filter": false
+  "use_mistake_filter": true
 }

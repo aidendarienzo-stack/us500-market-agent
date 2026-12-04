@@ -1,16 +1,16 @@
 {
   "weights": {
-    "trend_50": 0.9,
-    "trend_200": 0.9,
-    "momentum_20d": 0.3811,
-    "rsi": -0.0212,
-    "last_day": 0.0135,
-    "structure_4h": 1.0375,
+    "trend_50": 0.95,
+    "trend_200": 0.85,
+    "momentum_20d": 0.4209,
+    "rsi": -0.0199,
+    "last_day": 0.0145,
+    "structure_4h": 0.9875,
     "fvg_position": 0.4688,
-    "vix_change_5d": 0.5121,
-    "breadth": 0.523
+    "vix_change_5d": 0.4621,
+    "breadth": 0.4912
   },
-  "resolved": 8,
+  "resolved": 9,
   "correct": 4,
   "baseline_correct": 5,
   "recent": [
@@ -21,31 +21,32 @@
     0,
     1,
     0,
-    1
+    1,
+    0
   ],
   "signal_stats": {
     "trend_50": {
-      "n": 8,
-      "hits": 3
+      "n": 9,
+      "hits": 4
     },
     "trend_200": {
-      "n": 8,
+      "n": 9,
       "hits": 5
     },
     "momentum_20d": {
-      "n": 8,
-      "hits": 3
-    },
-    "rsi": {
-      "n": 8,
-      "hits": 3
-    },
-    "last_day": {
-      "n": 8,
+      "n": 9,
       "hits": 4
     },
+    "rsi": {
+      "n": 9,
+      "hits": 4
+    },
+    "last_day": {
+      "n": 9,
+      "hits": 5
+    },
     "structure_4h": {
-      "n": 5,
+      "n": 6,
       "hits": 4
     },
     "fvg_position": {
@@ -53,11 +54,11 @@
       "hits": 1
     },
     "vix_change_5d": {
-      "n": 8,
+      "n": 9,
       "hits": 6
     },
     "breadth": {
-      "n": 8,
+      "n": 9,
       "hits": 6
     }
   },
@@ -102,6 +103,17 @@
       "misleading_signals": [
         "trend_200",
         "last_day",
+        "structure_4h",
+        "vix_change_5d",
+        "breadth"
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "predicted": "up",
+      "actual_change": -119.0,
+      "misleading_signals": [
+        "trend_200",
         "structure_4h",
         "vix_change_5d",
         "breadth"

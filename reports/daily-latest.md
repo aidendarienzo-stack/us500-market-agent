@@ -1,13 +1,13 @@
-# US500 nightly report - session 2026-12-03
+# US500 nightly report - session 2026-12-04
 
-Close **7413.2** · 4H structure **bullish** · VIX 18.46 · Sector breadth 82% above 50-day
+Close **7294.2** · 4H structure **range** · VIX 21.67 · Sector breadth 82% above 50-day
 
 ## Did the agent learn from its mistakes?
 
 | Ledger (live paper trades) | Trades | Win rate | Total pts | Avg pts | Profit factor | Max DD |
 |---|---|---|---|---|---|---|
-| Every signal | 32 | 31% | -78.0 | -2.44 | 0.58 | 160.0 |
-| Only signals the agent chose to take | 25 | 24% | -94.0 | -3.76 | 0.42 | 136.0 |
+| Every signal | 38 | 29% | -116.0 | -3.05 | 0.51 | 160.0 |
+| Only signals the agent chose to take | 31 | 23% | -132.0 | -4.26 | 0.38 | 170.0 |
 
 If the second row beats the first, skipping its past losing conditions is working.
 
@@ -15,51 +15,51 @@ If the second row beats the first, skipping its past losing conditions is workin
 
 | | Trades | Win rate | Total pts | Avg pts | Profit factor | Max DD |
 |---|---|---|---|---|---|---|
-| All signals | 20 | 35% | -8.0 | -0.40 | 0.90 | 40.0 |
-| After skipping losing conditions | 13 | 23% | -30.0 | -2.31 | 0.50 | 32.0 |
+| All signals | 21 | 33% | -42.0 | -2.00 | 0.62 | 66.0 |
+| After skipping losing conditions | 10 | 30% | -26.0 | -2.60 | 0.54 | 38.0 |
 
-Mistake filter is **OFF** for live alerts (it has not proven it helps yet, so every signal is alerted).
+Mistake filter is **ON** for live alerts (it improved results on unseen data).
 
 **Conditions that have lost the most** (backtest + live, live counts 3x):
 
 | Condition | Win rate | Weighted trades |
 |---|---|---|
-| session = Asia / overnight | 14% | 58.0 |
-| weekday = Tue | 15% | 31.0 |
+| session = Asia / overnight | 15% | 58.0 |
+| weekday = Fri | 18% | 25.0 |
+| weekday = Tue | 21% | 31.0 |
 | weekday = Wed | 23% | 24.0 |
-| gap_size = medium | 23% | 15.0 |
-| vs_24h_move = against | 25% | 84.0 |
-| volatility = normal | 30% | 50.0 |
+| vs_24h_move = against | 24% | 104.0 |
+| volatility = low | 25% | 88.0 |
 
 **Latest losing trades (post-mortems)**
 
-- 2026-11-30 13:00 long @ 7370.0, -8.0 pts. Conditions: direction long, session New York cash session, weekday Mon, gap_size large, volatility low, entry_stretch extended, vs_24h_move with
-- 2026-11-30 11:20 long @ 7351.5, -8.0 pts. Conditions: direction long, session New York cash session, weekday Mon, gap_size medium, volatility normal, entry_stretch extended, vs_24h_move with
-- 2026-11-30 08:05 long @ 7347.2, -8.0 pts. Conditions: direction long, session London / pre-market, weekday Mon, gap_size large, volatility low, entry_stretch near level, vs_24h_move with
-- 2026-11-30 05:25 long @ 7346.2, -8.0 pts. Conditions: direction long, session London / pre-market, weekday Mon, gap_size large, volatility low, entry_stretch near level, vs_24h_move with
-- 2026-11-30 05:40 long @ 7346.8, -8.0 pts. Conditions: direction long, session London / pre-market, weekday Mon, gap_size large, volatility low, entry_stretch near level, vs_24h_move with
+- 2026-12-04 09:05 short @ 7365.8, -10.0 pts. Conditions: direction short, session London / pre-market, weekday Fri, gap_size large, volatility low, entry_stretch extended, vs_24h_move against
+- 2026-12-04 08:25 short @ 7374.0, -10.0 pts. Conditions: direction short, session London / pre-market, weekday Fri, gap_size large, volatility low, entry_stretch near level, vs_24h_move against
+- 2026-12-04 08:10 short @ 7373.2, -10.0 pts. Conditions: direction short, session London / pre-market, weekday Fri, gap_size large, volatility low, entry_stretch near level, vs_24h_move against
+- 2026-12-04 08:20 short @ 7372.0, -10.0 pts. Conditions: direction short, session London / pre-market, weekday Fri, gap_size large, volatility low, entry_stretch extended, vs_24h_move against
+- 2026-12-04 08:15 short @ 7371.5, -10.0 pts. Conditions: direction short, session London / pre-market, weekday Fri, gap_size large, volatility low, entry_stretch extended, vs_24h_move against
 
 ## Daily bias model
 
-- Call for the session after 2026-12-02: **UP** → actual +8.2 pts → **correct**
-- Next session call: **UP** (confidence 0.33)
-- Track record: 50% correct over 8 calls (last 30: 50%); 'always up' would have scored 62%
+- Call for the session after 2026-12-03: **UP** → actual -119.0 pts → **WRONG**
+- Next session call: **UP** (confidence 0.07)
+- Track record: 44% correct over 9 calls (last 30: 44%); 'always up' would have scored 56%
 
 | Signal | Today | Learned weight | Hit rate |
 |---|---|---|---|
-| trend_50 | -1.00 | +0.90 | 38% of 8 |
-| trend_200 | +1.00 | +0.90 | 62% of 8 |
-| momentum_20d | -0.80 | +0.38 | 38% of 8 |
-| rsi | -0.03 | -0.02 | 38% of 8 |
-| last_day | -0.02 | +0.01 | 50% of 8 |
-| structure_4h | +1.00 | +1.04 | 80% of 5 |
+| trend_50 | -1.00 | +0.95 | 44% of 9 |
+| trend_200 | +1.00 | +0.85 | 56% of 9 |
+| momentum_20d | -0.24 | +0.42 | 44% of 9 |
+| rsi | -0.13 | -0.02 | 44% of 9 |
+| last_day | -1.00 | +0.01 | 56% of 9 |
+| structure_4h | +0.00 | +0.99 | 67% of 6 |
 | fvg_position | +0.00 | +0.47 | 25% of 4 |
-| vix_change_5d | +1.00 | +0.51 | 75% of 8 |
-| breadth | +0.64 | +0.52 | 75% of 8 |
+| vix_change_5d | +0.45 | +0.46 | 67% of 9 |
+| breadth | +0.64 | +0.49 | 67% of 9 |
 
 ## Strategy backtest
 
-Best settings on older data: target **10**, stop **6**, 5m swing 3. On newer unseen data: 20 trades, -8.0 pts. **No proven edge on unseen data yet** - alerts use your default 12/10.
+Best settings on older data: target **10**, stop **8**, 5m swing 3. On newer unseen data: 21 trades, -42.0 pts. **No proven edge on unseen data yet** - alerts use your default 12/10.
 Full grid: [backtest.md](../backtest.md)
 
 [Open your TradingView chart](https://www.tradingview.com/chart/M4XmmecI/?symbol=PEPPERSTONE%3AUS500) · Research only, not financial advice.
