@@ -92,11 +92,11 @@
   "live": {
     "__all__": {
       "w": 10.0,
-      "n": 36.0
+      "n": 37.0
     },
     "direction=short": {
       "w": 3.0,
-      "n": 12.0
+      "n": 13.0
     },
     "session=New York cash session": {
       "w": 6.0,
@@ -108,7 +108,7 @@
     },
     "gap_size=large": {
       "w": 10.0,
-      "n": 35.0
+      "n": 36.0
     },
     "volatility=high": {
       "w": 2.0,
@@ -120,11 +120,11 @@
     },
     "vs_24h_move=against": {
       "w": 4.0,
-      "n": 25.0
+      "n": 26.0
     },
     "entry_stretch=extended": {
       "w": 6.0,
-      "n": 23.0
+      "n": 24.0
     },
     "volatility=normal": {
       "w": 2.0,
@@ -144,7 +144,7 @@
     },
     "volatility=low": {
       "w": 6.0,
-      "n": 25.0
+      "n": 26.0
     },
     "weekday=Wed": {
       "w": 0.0,
@@ -152,7 +152,7 @@
     },
     "session=London / pre-market": {
       "w": 4.0,
-      "n": 12.0
+      "n": 13.0
     },
     "vs_24h_move=with": {
       "w": 6.0,
@@ -168,7 +168,7 @@
     },
     "weekday=Fri": {
       "w": 0.0,
-      "n": 4.0
+      "n": 5.0
     }
   },
   "post_mortems": [
@@ -842,6 +842,32 @@
           "vs_24h_move = against: won 21 of 84 weighted trades (25%)",
           "volatility = low: won 22 of 72 weighted trades (31%)",
           "gap_size = large: won 46 of 130 weighted trades (35%)"
+        ]
+      },
+      "lesson": null
+    },
+    {
+      "entry_time": "2026-12-04 09:05:00-05:00",
+      "direction": "short",
+      "entry": 7365.75,
+      "pnl": -10.0,
+      "conditions": {
+        "direction": "short",
+        "session": "London / pre-market",
+        "weekday": "Fri",
+        "gap_size": "large",
+        "volatility": "low",
+        "entry_stretch": "extended",
+        "vs_24h_move": "against"
+      },
+      "agent_estimate": {
+        "win_prob": 0.062,
+        "breakeven": 0.455,
+        "take": false,
+        "reasons": [
+          "weekday = Fri: won 1 of 17 weighted trades (11%)",
+          "vs_24h_move = against: won 21 of 96 weighted trades (22%)",
+          "volatility = low: won 22 of 84 weighted trades (26%)"
         ]
       },
       "lesson": null

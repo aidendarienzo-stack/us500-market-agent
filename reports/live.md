@@ -1,23 +1,23 @@
-# US500 live — Fri Dec 04 09:07:43 ET
+# US500 live — Fri Dec 04 09:22:44 ET
 
-**Price 7394.0**
- · London / pre-market · feed: Yahoo Finance (delayed fallback) · last tick Fri Dec 04 08:58:00 ET
+**Price 7378.2**
+ · London / pre-market · feed: Yahoo Finance (delayed fallback) · last tick Fri Dec 04 09:13:00 ET
 
 4H structure: **bearish** · settings: target 12, stop 10 (your defaults (no proven edge yet)) · mistake filter OFF
 
-- **SHORT setup armed** since Fri Dec 04 08:55:00 ET after tapping FVG 7358.5–7394.2
-- Last 5m swing high 7380.2 · swing low 7371.5
+- **SHORT setup armed** since Fri Dec 04 09:10:00 ET after tapping FVG 7358.5–7394.2
+- Last 5m swing high 7392.8 · swing low 7371.5
 
 ## Unfilled 4H fair value gaps
 
 | Where | Type | Zone | Distance |
 |---|---|---|---|
 | inside | bear | 7358.5 – 7394.2 | 0.0 pts |
-| above | bear | 7457.8 – 7504.8 | 63.8 pts |
-| above | bear | 7514.2 – 7546.5 | 120.2 pts |
-| below | bull | 7288.5 – 7310.5 | 83.5 pts |
-| below | bull | 7214.0 – 7234.0 | 160.0 pts |
-| below | bull | 7116.8 – 7164.8 | 229.2 pts |
+| above | bear | 7457.8 – 7504.8 | 79.5 pts |
+| above | bear | 7514.2 – 7546.5 | 136.0 pts |
+| below | bull | 7288.5 – 7310.5 | 67.8 pts |
+| below | bull | 7214.0 – 7234.0 | 144.2 pts |
+| below | bull | 7116.8 – 7164.8 | 213.5 pts |
 
 ## Signals in the last 24 hours
 
@@ -25,14 +25,17 @@
 - Fri Dec 04 08:15:00 ET: SHORT @ 7371.5
 - Fri Dec 04 08:20:00 ET: SHORT @ 7372.0
 - Fri Dec 04 08:25:00 ET: SHORT @ 7374.0
+- Fri Dec 04 09:05:00 ET: SHORT @ 7365.8
 
 ## Forward test (live paper trades)
 
-- Every signal: 36 trades, -118.0 pts, win rate 28%
-- Signals the agent chose to take: 29 trades, -134.0 pts, win rate 21%
+- Every signal: 37 trades, -128.0 pts, win rate 27%
+- Signals the agent chose to take: 30 trades, -144.0 pts, win rate 20%
 
 ## Recent events
 
+- Fri Dec 04 09:13:08 ET — Paper trade closed -10.0 pts (LOSS) - logged as a mistake to learn from
+- Fri Dec 04 09:09:08 ET — SHORT signal @ 7365.8 (taken)
 - Fri Dec 04 08:40:24 ET — Paper trade closed -10.0 pts (LOSS) - logged as a mistake to learn from
 - Fri Dec 04 08:40:22 ET — Paper trade closed -10.0 pts (LOSS) - logged as a mistake to learn from
 - Fri Dec 04 08:40:09 ET — Paper trade closed -10.0 pts (LOSS) - logged as a mistake to learn from
