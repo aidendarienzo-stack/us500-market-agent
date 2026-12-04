@@ -1,22 +1,22 @@
-# US500 live — Fri Dec 04 13:52:09 ET
+# US500 live — Fri Dec 04 14:07:10 ET
 
-**Price 7312.5**
- · New York cash session · feed: Yahoo Finance (delayed fallback) · last tick Fri Dec 04 13:43:00 ET
+**Price 7306.8**
+ · New York cash session · feed: Yahoo Finance (delayed fallback) · last tick Fri Dec 04 13:58:00 ET
 
 4H structure: **range** · settings: target 12, stop 10 (your defaults (no proven edge yet)) · mistake filter OFF
 
-- **LONG setup armed** since Fri Dec 04 13:40:00 ET after tapping FVG 7288.5–7310.5
+- **LONG setup armed** since Fri Dec 04 13:55:00 ET after tapping FVG 7288.5–7310.5
 - Last 5m swing high 7313.0 · swing low 7298.5
 
 ## Unfilled 4H fair value gaps
 
 | Where | Type | Zone | Distance |
 |---|---|---|---|
-| above | bear | 7457.8 – 7504.8 | 145.2 pts |
-| above | bear | 7514.2 – 7546.5 | 201.8 pts |
-| below | bull | 7288.5 – 7310.5 | 2.0 pts |
-| below | bull | 7214.0 – 7234.0 | 78.5 pts |
-| below | bull | 7116.8 – 7164.8 | 147.8 pts |
+| inside | bull | 7288.5 – 7310.5 | 0.0 pts |
+| above | bear | 7457.8 – 7504.8 | 151.0 pts |
+| above | bear | 7514.2 – 7546.5 | 207.5 pts |
+| below | bull | 7214.0 – 7234.0 | 72.8 pts |
+| below | bull | 7116.8 – 7164.8 | 142.0 pts |
 
 ## Signals in the last 24 hours
 
