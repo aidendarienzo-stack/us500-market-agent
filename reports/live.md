@@ -1,23 +1,23 @@
-# US500 live — Fri Dec 04 06:52:47 ET
+# US500 live — Fri Dec 04 07:07:42 ET
 
-**Price 7374.0**
- · London / pre-market · feed: Yahoo Finance (delayed fallback) · last tick Fri Dec 04 06:43:00 ET
+**Price 7370.8**
+ · London / pre-market · feed: Yahoo Finance (delayed fallback) · last tick Fri Dec 04 06:58:00 ET
 
 4H structure: **bearish** · settings: target 12, stop 10 (your defaults (no proven edge yet)) · mistake filter OFF
 
-- **SHORT setup armed** since Fri Dec 04 06:40:00 ET after tapping FVG 7343.2–7394.2
-- Last 5m swing high 7363.5 · swing low 7358.2
+- **SHORT setup armed** since Fri Dec 04 06:55:00 ET after tapping FVG 7358.5–7394.2
+- Last 5m swing high 7373.2 · swing low 7366.2
 
 ## Unfilled 4H fair value gaps
 
 | Where | Type | Zone | Distance |
 |---|---|---|---|
-| inside | bear | 7343.2 – 7394.2 | 0.0 pts |
-| above | bear | 7457.8 – 7504.8 | 83.8 pts |
-| above | bear | 7514.2 – 7546.5 | 140.2 pts |
-| below | bull | 7288.5 – 7310.5 | 63.5 pts |
-| below | bull | 7214.0 – 7234.0 | 140.0 pts |
-| below | bull | 7116.8 – 7164.8 | 209.2 pts |
+| inside | bear | 7358.5 – 7394.2 | 0.0 pts |
+| above | bear | 7457.8 – 7504.8 | 87.0 pts |
+| above | bear | 7514.2 – 7546.5 | 143.5 pts |
+| below | bull | 7288.5 – 7310.5 | 60.2 pts |
+| below | bull | 7214.0 – 7234.0 | 136.8 pts |
+| below | bull | 7116.8 – 7164.8 | 206.0 pts |
 
 ## Signals in the last 24 hours
 
@@ -30,8 +30,8 @@
 
 ## Recent events
 
-- Fri Dec 04 02:45:18 ET — Price tapped bearish 4H FVG 7343.2–7394.2
-- Fri Dec 04 01:07:47 ET — No new price for 120s (quiet market, holiday, or feed problem)
+- Fri Dec 04 06:53:21 ET — No new price for 120s (quiet market, holiday, or feed problem)
+- Fri Dec 04 06:53:21 ET — Price tapped bearish 4H FVG 7358.5–7394.2
 
 [Nightly report](daily-latest.md) · [Backtest](backtest.md) · [Lessons](../state/lessons.md) · [TradingView chart](https://www.tradingview.com/chart/M4XmmecI/?symbol=PEPPERSTONE%3AUS500)
 
