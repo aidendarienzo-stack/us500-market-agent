@@ -1,21 +1,21 @@
-# US500 live — Thu Dec 03 23:56:14 ET
+# US500 live — Fri Dec 04 00:11:15 ET
 
-**Price 7349.0**
- · Asia / overnight · feed: Yahoo Finance (delayed fallback) · last tick Thu Dec 03 23:47:00 ET
+**Price 7341.8**
+ · Asia / overnight · feed: Yahoo Finance (delayed fallback) · last tick Thu Dec 03 23:59:00 ET
 
 4H structure: **bearish** · settings: target 12, stop 10 (your defaults (no proven edge yet)) · mistake filter OFF
 
-- Last 5m swing high 7353.0 · swing low 7343.5
+- Last 5m swing high 7353.0 · swing low 7349.0
 
 ## Unfilled 4H fair value gaps
 
 | Where | Type | Zone | Distance |
 |---|---|---|---|
-| above | bear | 7457.8 – 7504.8 | 108.8 pts |
-| above | bear | 7514.2 – 7546.5 | 165.2 pts |
-| below | bull | 7288.5 – 7310.5 | 38.5 pts |
-| below | bull | 7214.0 – 7234.0 | 115.0 pts |
-| below | bull | 7116.8 – 7164.8 | 184.2 pts |
+| above | bear | 7457.8 – 7504.8 | 116.0 pts |
+| above | bear | 7514.2 – 7546.5 | 172.5 pts |
+| below | bull | 7288.5 – 7310.5 | 31.2 pts |
+| below | bull | 7214.0 – 7234.0 | 107.8 pts |
+| below | bull | 7116.8 – 7164.8 | 177.0 pts |
 
 ## Signals in the last 24 hours
 
@@ -28,6 +28,7 @@
 
 ## Recent events
 
+- Fri Dec 04 00:01:00 ET — No new price for 120s (quiet market, holiday, or feed problem)
 - Thu Dec 03 21:25:21 ET — Price tapped bullish 4H FVG 7388.5–7394.2
 - Thu Dec 03 19:22:20 ET — No new price for 120s (quiet market, holiday, or feed problem)
 
