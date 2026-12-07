@@ -1,18 +1,18 @@
-# US500 live — Mon Dec 07 08:26:02 ET
+# US500 live — Mon Dec 07 08:41:02 ET
 
-**Price 7273.8**
- · London / pre-market · feed: Yahoo Finance (delayed fallback) · last tick Mon Dec 07 08:16:00 ET
+**Price 7275.2**
+ · London / pre-market · feed: Yahoo Finance (delayed fallback) · last tick Mon Dec 07 08:31:00 ET
 
 4H structure: **bearish** · settings: target 12, stop 10 (your defaults (no proven edge yet)) · mistake filter ON
 
-- Last 5m swing high 7288.0 · swing low 7273.8
+- Last 5m swing high 7288.0 · swing low 7274.0
 
 ## Unfilled 4H fair value gaps
 
 | Where | Type | Zone | Distance |
 |---|---|---|---|
-| below | bull | 7214.0 – 7234.0 | 39.8 pts |
-| below | bull | 7116.8 – 7164.8 | 109.0 pts |
+| below | bull | 7214.0 – 7234.0 | 41.2 pts |
+| below | bull | 7116.8 – 7164.8 | 110.5 pts |
 
 ## Signals in the last 24 hours
 
