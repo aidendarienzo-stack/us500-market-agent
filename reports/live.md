@@ -1,7 +1,7 @@
-# US500 live — Mon Dec 07 13:27:54 ET
+# US500 live — Mon Dec 07 13:42:54 ET
 
-**Price 7227.8**
- · New York cash session · feed: Yahoo Finance (delayed fallback) · last tick Mon Dec 07 13:18:00 ET
+**Price 7232.0**
+ · New York cash session · feed: Yahoo Finance (delayed fallback) · last tick Mon Dec 07 13:33:00 ET
 
 4H structure: **bearish** · settings: target 12, stop 10 (your defaults (no proven edge yet)) · mistake filter ON
 
@@ -12,7 +12,7 @@
 
 | Where | Type | Zone | Distance |
 |---|---|---|---|
-| below | bull | 7116.8 – 7164.8 | 63.0 pts |
+| below | bull | 7116.8 – 7164.8 | 67.2 pts |
 
 ## Signals in the last 24 hours
 
