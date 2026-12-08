@@ -1,5 +1,34 @@
 {
-  "open": [],
+  "open": [
+    {
+      "id": "2026-12-08T05:00:00-05:00",
+      "entry_time": "2026-12-08 05:00:00-05:00",
+      "dir": -1,
+      "entry": 7257.25,
+      "stop": 7267.25,
+      "target": 7245.25,
+      "features": {
+        "direction": "short",
+        "session": "London / pre-market",
+        "weekday": "Tue",
+        "gap_size": "large",
+        "volatility": "low",
+        "entry_stretch": "extended",
+        "vs_24h_move": "with"
+      },
+      "taken": false,
+      "assessment": {
+        "win_prob": 0.223,
+        "breakeven": 0.455,
+        "take": false,
+        "reasons": [
+          "weekday = Tue: won 6 of 31 weighted trades (21%)",
+          "volatility = low: won 22 of 94 weighted trades (24%)",
+          "entry_stretch = extended: won 28 of 92 weighted trades (31%)"
+        ]
+      }
+    }
+  ],
   "closed": [
     {
       "id": "2026-11-23T11:10:00-05:00",
