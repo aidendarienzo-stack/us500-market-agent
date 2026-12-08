@@ -1,7 +1,7 @@
-# US500 live — Tue Dec 08 09:45:14 ET
+# US500 live — Tue Dec 08 10:00:14 ET
 
-**Price 7253.0**
- · New York cash session · feed: Yahoo Finance (delayed fallback) · last tick Tue Dec 08 09:35:00 ET
+**Price 7270.2**
+ · New York cash session · feed: Yahoo Finance (delayed fallback) · last tick Tue Dec 08 09:51:00 ET
 
 4H structure: **bearish** · settings: target 12, stop 10 (your defaults (no proven edge yet)) · mistake filter ON
 
@@ -11,9 +11,9 @@
 
 | Where | Type | Zone | Distance |
 |---|---|---|---|
-| above | bear | 7268.8 – 7282.5 | 15.8 pts |
-| below | bull | 7233.8 – 7235.8 | 17.2 pts |
-| below | bull | 7116.8 – 7164.8 | 88.2 pts |
+| inside | bear | 7268.8 – 7282.5 | 0.0 pts |
+| below | bull | 7233.8 – 7235.8 | 34.5 pts |
+| below | bull | 7116.8 – 7164.8 | 105.5 pts |
 
 ## Signals in the last 24 hours
 
@@ -27,6 +27,7 @@
 
 ## Recent events
 
+- Tue Dec 08 09:58:19 ET — Price tapped bearish 4H FVG 7268.8–7282.5
 - Tue Dec 08 09:30:49 ET — No new price for 120s (quiet market, holiday, or feed problem)
 
 [Nightly report](daily-latest.md) · [Backtest](backtest.md) · [Lessons](../state/lessons.md) · [TradingView chart](https://www.tradingview.com/chart/M4XmmecI/?symbol=PEPPERSTONE%3AUS500)
