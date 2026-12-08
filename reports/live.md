@@ -1,33 +1,36 @@
-# US500 live — Tue Dec 08 10:45:15 ET
+# US500 live — Tue Dec 08 11:00:15 ET
 
-**Price 7243.5**
- · New York cash session · feed: Yahoo Finance (delayed fallback) · last tick Tue Dec 08 10:36:00 ET
+**Price 7226.5**
+ · New York cash session · feed: Yahoo Finance (delayed fallback) · last tick Tue Dec 08 10:51:00 ET
 
 4H structure: **bearish** · settings: target 12, stop 10 (your defaults (no proven edge yet)) · mistake filter ON
 
-- **SHORT setup armed** since Tue Dec 08 09:55:00 ET after tapping FVG 7268.8–7282.5
-- Last 5m swing high 7276.8 · swing low 7242.8
+- **LONG setup armed** since Tue Dec 08 10:40:00 ET after tapping FVG 7233.8–7235.8
+- Last 5m swing high 7249.2 · swing low 7242.8
 
 ## Unfilled 4H fair value gaps
 
 | Where | Type | Zone | Distance |
 |---|---|---|---|
-| above | bear | 7268.8 – 7282.5 | 25.2 pts |
-| below | bull | 7233.8 – 7235.8 | 7.8 pts |
-| below | bull | 7116.8 – 7164.8 | 78.8 pts |
+| above | bear | 7268.8 – 7282.5 | 42.2 pts |
+| below | bull | 7116.8 – 7164.8 | 61.8 pts |
 
 ## Signals in the last 24 hours
 
 - Mon Dec 07 20:10:00 ET: SHORT @ 7218.5
 - Tue Dec 08 05:35:00 ET: SHORT @ 7249.0
+- Tue Dec 08 10:45:00 ET: SHORT @ 7235.0
 
 ## Forward test (live paper trades)
 
-- Every signal: 41 trades, -124.0 pts, win rate 29%
-- Signals the agent chose to take: 31 trades, -132.0 pts, win rate 23%
+- Every signal: 42 trades, -112.0 pts, win rate 31%
+- Signals the agent chose to take: 32 trades, -120.0 pts, win rate 25%
 
 ## Recent events
 
+- Tue Dec 08 10:51:35 ET — Paper trade closed +12.0 pts (win)
+- Tue Dec 08 10:49:05 ET — SHORT signal @ 7235.0 (taken)
+- Tue Dec 08 10:46:20 ET — Price tapped bullish 4H FVG 7233.8–7235.8
 - Tue Dec 08 10:41:35 ET — Watch: price below 5m swing low 7242.8; short triggers if this 5m candle closes below it
 - Tue Dec 08 10:12:49 ET — Watch: price below 5m swing low 7241.5; short triggers if this 5m candle closes below it
 - Tue Dec 08 09:58:19 ET — Price tapped bearish 4H FVG 7268.8–7282.5
