@@ -1,7 +1,7 @@
-# US500 live — Mon Dec 07 23:42:54 ET
+# US500 live — Mon Dec 07 23:57:55 ET
 
-**Price 7247.2**
- · Asia / overnight · feed: Yahoo Finance (delayed fallback) · last tick Mon Dec 07 23:33:00 ET
+**Price 7248.8**
+ · Asia / overnight · feed: Yahoo Finance (delayed fallback) · last tick Mon Dec 07 23:48:00 ET
 
 4H structure: **bearish** · settings: target 12, stop 10 (your defaults (no proven edge yet)) · mistake filter ON
 
@@ -11,25 +11,22 @@
 
 | Where | Type | Zone | Distance |
 |---|---|---|---|
-| above | bear | 7268.8 – 7283.8 | 21.5 pts |
-| below | bull | 7116.8 – 7164.8 | 82.5 pts |
+| above | bear | 7268.8 – 7283.8 | 20.0 pts |
+| below | bull | 7116.8 – 7164.8 | 84.0 pts |
 
 ## Signals in the last 24 hours
 
 - Mon Dec 07 20:10:00 ET: SHORT @ 7218.5
 - Mon Dec 07 22:30:00 ET: SHORT @ 7239.0
 
-## Open paper trades
-
-- SHORT @ 7239.0, stop 7249.0, target 7227.0 (skipped by agent)
-
 ## Forward test (live paper trades)
 
-- Every signal: 39 trades, -126.0 pts, win rate 28%
+- Every signal: 40 trades, -136.0 pts, win rate 28%
 - Signals the agent chose to take: 31 trades, -132.0 pts, win rate 23%
 
 ## Recent events
 
+- Mon Dec 07 23:43:58 ET — Paper trade closed -10.0 pts (LOSS) - logged as a mistake to learn from
 - Mon Dec 07 22:34:13 ET — SHORT signal @ 7239.0 (skipped)
 - Mon Dec 07 21:59:42 ET — No new price for 120s (quiet market, holiday, or feed problem)
 - Mon Dec 07 21:59:42 ET — Price tapped bearish 4H FVG 7233.8–7241.2
