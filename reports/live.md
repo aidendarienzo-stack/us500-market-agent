@@ -1,35 +1,32 @@
-# US500 live — Mon Dec 07 20:59:52 ET
+# US500 live — Mon Dec 07 21:14:52 ET
 
-**Price 7223.2**
- · Asia / overnight · feed: Yahoo Finance (delayed fallback) · last tick Mon Dec 07 20:50:00 ET
+**Price 7228.5**
+ · Asia / overnight · feed: Yahoo Finance (delayed fallback) · last tick Mon Dec 07 21:05:00 ET
 
 4H structure: **bearish** · settings: target 12, stop 10 (your defaults (no proven edge yet)) · mistake filter ON
 
-- Last 5m swing high 7226.2 · swing low 7222.2
+- Last 5m swing high 7225.5 · swing low 7222.5
 
 ## Unfilled 4H fair value gaps
 
 | Where | Type | Zone | Distance |
 |---|---|---|---|
-| above | bear | 7233.8 – 7241.2 | 10.5 pts |
-| above | bear | 7268.8 – 7282.5 | 45.5 pts |
-| below | bull | 7116.8 – 7164.8 | 58.5 pts |
+| above | bear | 7233.8 – 7241.2 | 5.2 pts |
+| above | bear | 7268.8 – 7282.5 | 40.2 pts |
+| below | bull | 7116.8 – 7164.8 | 63.8 pts |
 
 ## Signals in the last 24 hours
 
 - Mon Dec 07 20:10:00 ET: SHORT @ 7219.5
 
-## Open paper trades
-
-- SHORT @ 7219.5, stop 7229.5, target 7207.5 (skipped by agent)
-
 ## Forward test (live paper trades)
 
-- Every signal: 38 trades, -116.0 pts, win rate 29%
+- Every signal: 39 trades, -126.0 pts, win rate 28%
 - Signals the agent chose to take: 31 trades, -132.0 pts, win rate 23%
 
 ## Recent events
 
+- Mon Dec 07 21:10:36 ET — Paper trade closed -10.0 pts (LOSS) - logged as a mistake to learn from
 - Mon Dec 07 20:14:06 ET — SHORT signal @ 7219.5 (skipped)
 - Mon Dec 07 20:05:35 ET — Watch: price below 5m swing low 7220.0; short triggers if this 5m candle closes below it
 - Mon Dec 07 18:43:50 ET — Watch: price below 5m swing low 7226.5; short triggers if this 5m candle closes below it

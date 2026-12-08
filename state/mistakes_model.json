@@ -92,11 +92,11 @@
   "live": {
     "__all__": {
       "w": 11.0,
-      "n": 38.0
+      "n": 39.0
     },
     "direction=short": {
       "w": 4.0,
-      "n": 14.0
+      "n": 15.0
     },
     "session=New York cash session": {
       "w": 7.0,
@@ -104,7 +104,7 @@
     },
     "weekday=Mon": {
       "w": 9.0,
-      "n": 19.0
+      "n": 20.0
     },
     "gap_size=large": {
       "w": 11.0,
@@ -116,7 +116,7 @@
     },
     "entry_stretch=near level": {
       "w": 5.0,
-      "n": 14.0
+      "n": 15.0
     },
     "vs_24h_move=against": {
       "w": 5.0,
@@ -132,7 +132,7 @@
     },
     "session=Asia / overnight": {
       "w": 0.0,
-      "n": 13.0
+      "n": 14.0
     },
     "direction=long": {
       "w": 7.0,
@@ -144,7 +144,7 @@
     },
     "volatility=low": {
       "w": 6.0,
-      "n": 26.0
+      "n": 27.0
     },
     "weekday=Wed": {
       "w": 0.0,
@@ -156,11 +156,11 @@
     },
     "vs_24h_move=with": {
       "w": 6.0,
-      "n": 11.0
+      "n": 12.0
     },
     "gap_size=medium": {
       "w": 0.0,
-      "n": 1.0
+      "n": 2.0
     },
     "weekday=Thu": {
       "w": 1.0,
@@ -868,6 +868,32 @@
           "weekday = Fri: won 1 of 17 weighted trades (11%)",
           "vs_24h_move = against: won 21 of 96 weighted trades (22%)",
           "volatility = low: won 22 of 84 weighted trades (26%)"
+        ]
+      },
+      "lesson": null
+    },
+    {
+      "entry_time": "2026-12-07 20:10:00-05:00",
+      "direction": "short",
+      "entry": 7219.5,
+      "pnl": -10.0,
+      "conditions": {
+        "direction": "short",
+        "session": "Asia / overnight",
+        "weekday": "Mon",
+        "gap_size": "medium",
+        "volatility": "low",
+        "entry_stretch": "near level",
+        "vs_24h_move": "with"
+      },
+      "agent_estimate": {
+        "win_prob": 0.295,
+        "breakeven": 0.455,
+        "take": false,
+        "reasons": [
+          "session = Asia / overnight: won 8 of 58 weighted trades (15%)",
+          "volatility = low: won 22 of 88 weighted trades (25%)",
+          "gap_size = medium: won 5 of 15 weighted trades (33%)"
         ]
       },
       "lesson": null
