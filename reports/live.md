@@ -1,7 +1,7 @@
-# US500 live — Wed Dec 09 12:02:21 ET
+# US500 live — Wed Dec 09 12:17:21 ET
 
-**Price 7258.2**
- · New York cash session · feed: Yahoo Finance (delayed fallback) · last tick Wed Dec 09 11:53:00 ET
+**Price 7246.2**
+ · New York cash session · feed: Yahoo Finance (delayed fallback) · last tick Wed Dec 09 12:08:00 ET
 
 4H structure: **bearish** · settings: target 12, stop 10 (your defaults (no proven edge yet)) · mistake filter ON
 
@@ -11,24 +11,21 @@
 
 | Where | Type | Zone | Distance |
 |---|---|---|---|
-| below | bull | 7116.8 – 7164.8 | 93.5 pts |
+| below | bull | 7116.8 – 7164.8 | 81.5 pts |
 
 ## Signals in the last 24 hours
 
 - Tue Dec 08 16:00:00 ET: SHORT @ 7262.5
 - Wed Dec 09 11:35:00 ET: SHORT @ 7264.2
 
-## Open paper trades
-
-- SHORT @ 7264.2, stop 7274.2, target 7252.2 (skipped by agent)
-
 ## Forward test (live paper trades)
 
-- Every signal: 43 trades, -100.0 pts, win rate 33%
+- Every signal: 44 trades, -88.0 pts, win rate 34%
 - Signals the agent chose to take: 32 trades, -120.0 pts, win rate 25%
 
 ## Recent events
 
+- Wed Dec 09 12:06:35 ET — Paper trade closed +12.0 pts (win)
 - Wed Dec 09 11:39:05 ET — SHORT signal @ 7264.2 (skipped)
 - Wed Dec 09 11:25:20 ET — Watch: price below 5m swing low 7267.5; short triggers if this 5m candle closes below it
 - Wed Dec 09 09:47:19 ET — Price tapped bearish 4H FVG 7268.8–7283.8
