@@ -1,7 +1,7 @@
-# US500 live — Wed Dec 09 01:55:02 ET
+# US500 live — Wed Dec 09 02:10:02 ET
 
-**Price 7213.8**
- · Asia / overnight · feed: Yahoo Finance (delayed fallback) · last tick Wed Dec 09 01:45:00 ET
+**Price 7217.2**
+ · Asia / overnight · feed: Yahoo Finance (delayed fallback) · last tick Wed Dec 09 02:00:00 ET
 
 4H structure: **range** · settings: target 12, stop 10 (your defaults (no proven edge yet)) · mistake filter ON
 
@@ -11,8 +11,9 @@
 
 | Where | Type | Zone | Distance |
 |---|---|---|---|
-| above | bear | 7268.8 – 7282.5 | 55.0 pts |
-| below | bull | 7116.8 – 7164.8 | 49.0 pts |
+| above | bear | 7227.2 – 7250.5 | 10.0 pts |
+| above | bear | 7268.8 – 7282.5 | 51.5 pts |
+| below | bull | 7116.8 – 7164.8 | 52.5 pts |
 
 ## Signals in the last 24 hours
 
