@@ -1,12 +1,12 @@
-# US500 nightly report - session 2026-12-08
+# US500 nightly report - session 2026-12-09
 
-Close **7251.5** · 4H structure **bearish** · VIX 21.83 · Sector breadth 73% above 50-day
+Close **7271.8** · 4H structure **bearish** · VIX 20.73 · Sector breadth 82% above 50-day
 
 ## Did the agent learn from its mistakes?
 
 | Ledger (live paper trades) | Trades | Win rate | Total pts | Avg pts | Profit factor | Max DD |
 |---|---|---|---|---|---|---|
-| Every signal | 42 | 31% | -112.0 | -2.67 | 0.56 | 162.0 |
+| Every signal | 44 | 34% | -88.0 | -2.00 | 0.66 | 162.0 |
 | Only signals the agent chose to take | 32 | 25% | -120.0 | -3.75 | 0.43 | 170.0 |
 
 If the second row beats the first, skipping its past losing conditions is working.
@@ -15,21 +15,21 @@ If the second row beats the first, skipping its past losing conditions is workin
 
 | | Trades | Win rate | Total pts | Avg pts | Profit factor | Max DD |
 |---|---|---|---|---|---|---|
-| All signals | 24 | 33% | -48.0 | -2.00 | 0.62 | 90.0 |
-| After skipping losing conditions | 12 | 33% | -24.0 | -2.00 | 0.62 | 54.0 |
+| All signals | 24 | 38% | -30.0 | -1.25 | 0.75 | 82.0 |
+| After skipping losing conditions | 15 | 33% | -30.0 | -2.00 | 0.62 | 70.0 |
 
-Mistake filter is **ON** for live alerts (it improved results on unseen data).
+Mistake filter is **OFF** for live alerts (it has not proven it helps yet, so every signal is alerted).
 
 **Conditions that have lost the most** (backtest + live, live counts 3x):
 
 | Condition | Win rate | Weighted trades |
 |---|---|---|
-| session = Asia / overnight | 14% | 65.0 |
+| session = Asia / overnight | 17% | 68.0 |
 | weekday = Fri | 19% | 25.0 |
-| weekday = Wed | 23% | 24.0 |
-| vs_24h_move = against | 24% | 105.0 |
-| volatility = low | 26% | 98.0 |
-| direction = long | 33% | 98.0 |
+| volatility = low | 28% | 100.0 |
+| vs_24h_move = against | 30% | 112.0 |
+| weekday = Wed | 33% | 28.0 |
+| direction = long | 33% | 97.0 |
 
 **Latest losing trades (post-mortems)**
 
@@ -41,25 +41,25 @@ Mistake filter is **ON** for live alerts (it improved results on unseen data).
 
 ## Daily bias model
 
-- Call for the session after 2026-12-07: **DOWN** → actual +24.2 pts → **WRONG**
-- Next session call: **DOWN** (confidence 0.32)
-- Track record: 36% correct over 11 calls (last 30: 36%); 'always up' would have scored 55%
+- Call for the session after 2026-12-08: **DOWN** → actual +20.2 pts → **WRONG**
+- Next session call: **DOWN** (confidence 0.24)
+- Track record: 33% correct over 12 calls (last 30: 33%); 'always up' would have scored 58%
 
 | Signal | Today | Learned weight | Hit rate |
 |---|---|---|---|
-| trend_50 | -1.00 | +0.95 | 45% of 11 |
-| trend_200 | +1.00 | +0.85 | 55% of 11 |
-| momentum_20d | -0.85 | +0.41 | 45% of 11 |
-| rsi | -0.15 | -0.02 | 45% of 11 |
-| last_day | +0.28 | +0.01 | 55% of 11 |
-| structure_4h | -1.00 | +0.94 | 57% of 7 |
+| trend_50 | -1.00 | +0.90 | 42% of 12 |
+| trend_200 | +1.00 | +0.90 | 58% of 12 |
+| momentum_20d | -0.72 | +0.37 | 42% of 12 |
+| rsi | -0.13 | -0.03 | 42% of 12 |
+| last_day | +0.14 | +0.03 | 58% of 12 |
+| structure_4h | -1.00 | +0.89 | 50% of 8 |
 | fvg_position | +0.00 | +0.47 | 25% of 4 |
-| vix_change_5d | -0.67 | +0.42 | 55% of 11 |
-| breadth | +0.46 | +0.48 | 64% of 11 |
+| vix_change_5d | -0.64 | +0.39 | 50% of 12 |
+| breadth | +0.64 | +0.50 | 67% of 12 |
 
 ## Strategy backtest
 
-Best settings on older data: target **10**, stop **8**, 5m swing 3. On newer unseen data: 24 trades, -48.0 pts. **No proven edge on unseen data yet** - alerts use your default 12/10.
+Best settings on older data: target **10**, stop **8**, 5m swing 3. On newer unseen data: 24 trades, -30.0 pts. **No proven edge on unseen data yet** - alerts use your default 12/10.
 Full grid: [backtest.md](../backtest.md)
 
 [Open your TradingView chart](https://www.tradingview.com/chart/M4XmmecI/?symbol=PEPPERSTONE%3AUS500) · Research only, not financial advice.
