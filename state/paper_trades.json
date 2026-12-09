@@ -1,5 +1,34 @@
 {
-  "open": [],
+  "open": [
+    {
+      "id": "2026-12-09T11:35:00-05:00",
+      "entry_time": "2026-12-09 11:35:00-05:00",
+      "dir": -1,
+      "entry": 7264.25,
+      "stop": 7274.25,
+      "target": 7252.25,
+      "features": {
+        "direction": "short",
+        "session": "New York cash session",
+        "weekday": "Wed",
+        "gap_size": "large",
+        "volatility": "normal",
+        "entry_stretch": "extended",
+        "vs_24h_move": "against"
+      },
+      "taken": false,
+      "assessment": {
+        "win_prob": 0.361,
+        "breakeven": 0.455,
+        "take": false,
+        "reasons": [
+          "weekday = Wed: won 5 of 24 weighted trades (23%)",
+          "vs_24h_move = against: won 28 of 108 weighted trades (26%)",
+          "gap_size = large: won 56 of 157 weighted trades (36%)"
+        ]
+      }
+    }
+  ],
   "closed": [
     {
       "id": "2026-11-23T11:10:00-05:00",

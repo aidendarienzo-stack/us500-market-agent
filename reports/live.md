@@ -1,22 +1,26 @@
-# US500 live — Wed Dec 09 11:32:21 ET
+# US500 live — Wed Dec 09 11:47:21 ET
 
-**Price 7265.5**
- · New York cash session · feed: Yahoo Finance (delayed fallback) · last tick Wed Dec 09 11:23:00 ET
+**Price 7263.8**
+ · New York cash session · feed: Yahoo Finance (delayed fallback) · last tick Wed Dec 09 11:38:00 ET
 
 4H structure: **bearish** · settings: target 12, stop 10 (your defaults (no proven edge yet)) · mistake filter ON
 
-- **SHORT setup armed** since Wed Dec 09 10:00:00 ET after tapping FVG 7268.8–7283.8
 - Last 5m swing high 7277.0 · swing low 7267.5
 
 ## Unfilled 4H fair value gaps
 
 | Where | Type | Zone | Distance |
 |---|---|---|---|
-| below | bull | 7116.8 – 7164.8 | 100.8 pts |
+| below | bull | 7116.8 – 7164.8 | 99.0 pts |
 
 ## Signals in the last 24 hours
 
 - Tue Dec 08 16:00:00 ET: SHORT @ 7262.5
+- Wed Dec 09 11:35:00 ET: SHORT @ 7264.2
+
+## Open paper trades
+
+- SHORT @ 7264.2, stop 7274.2, target 7252.2 (skipped by agent)
 
 ## Forward test (live paper trades)
 
@@ -25,6 +29,7 @@
 
 ## Recent events
 
+- Wed Dec 09 11:39:05 ET — SHORT signal @ 7264.2 (skipped)
 - Wed Dec 09 11:25:20 ET — Watch: price below 5m swing low 7267.5; short triggers if this 5m candle closes below it
 - Wed Dec 09 09:47:19 ET — Price tapped bearish 4H FVG 7268.8–7283.8
 - Wed Dec 09 08:33:04 ET — No new price for 120s (quiet market, holiday, or feed problem)
