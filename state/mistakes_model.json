@@ -1,56 +1,8 @@
 {
   "backtest": {
     "__all__": {
-      "w": 26.0,
-      "n": 58.0
-    },
-    "direction=long": {
-      "w": 11.0,
-      "n": 25.0
-    },
-    "session=London / pre-market": {
-      "w": 7.0,
-      "n": 15.0
-    },
-    "weekday=Wed": {
-      "w": 6.0,
-      "n": 10.0
-    },
-    "gap_size=large": {
-      "w": 17.0,
-      "n": 39.0
-    },
-    "volatility=low": {
-      "w": 4.0,
-      "n": 10.0
-    },
-    "entry_stretch=near level": {
-      "w": 13.0,
-      "n": 33.0
-    },
-    "vs_24h_move=with": {
-      "w": 14.0,
-      "n": 33.0
-    },
-    "session=New York cash session": {
-      "w": 11.0,
-      "n": 23.0
-    },
-    "gap_size=medium": {
-      "w": 7.0,
-      "n": 16.0
-    },
-    "volatility=high": {
-      "w": 11.0,
-      "n": 21.0
-    },
-    "entry_stretch=extended": {
-      "w": 13.0,
-      "n": 25.0
-    },
-    "vs_24h_move=against": {
-      "w": 12.0,
-      "n": 25.0
+      "w": 25.0,
+      "n": 56.0
     },
     "direction=short": {
       "w": 15.0,
@@ -64,17 +16,57 @@
       "w": 3.0,
       "n": 5.0
     },
+    "gap_size=medium": {
+      "w": 6.0,
+      "n": 15.0
+    },
     "volatility=normal": {
       "w": 11.0,
       "n": 27.0
+    },
+    "entry_stretch=near level": {
+      "w": 13.0,
+      "n": 32.0
+    },
+    "vs_24h_move=with": {
+      "w": 14.0,
+      "n": 32.0
     },
     "weekday=Fri": {
       "w": 1.0,
       "n": 7.0
     },
+    "gap_size=large": {
+      "w": 17.0,
+      "n": 38.0
+    },
+    "volatility=low": {
+      "w": 4.0,
+      "n": 9.0
+    },
+    "entry_stretch=extended": {
+      "w": 12.0,
+      "n": 24.0
+    },
+    "vs_24h_move=against": {
+      "w": 11.0,
+      "n": 24.0
+    },
+    "weekday=Wed": {
+      "w": 5.0,
+      "n": 8.0
+    },
+    "session=London / pre-market": {
+      "w": 7.0,
+      "n": 14.0
+    },
     "gap_size=small": {
       "w": 2.0,
       "n": 3.0
+    },
+    "volatility=high": {
+      "w": 10.0,
+      "n": 20.0
     },
     "weekday=Sun": {
       "w": 1.0,
@@ -83,6 +75,14 @@
     "weekday=Mon": {
       "w": 8.0,
       "n": 21.0
+    },
+    "session=New York cash session": {
+      "w": 10.0,
+      "n": 22.0
+    },
+    "direction=long": {
+      "w": 10.0,
+      "n": 23.0
     },
     "weekday=Tue": {
       "w": 7.0,

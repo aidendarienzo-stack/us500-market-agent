@@ -1,6 +1,6 @@
-# US500 nightly report - session 2026-12-09
+# US500 nightly report - session 2026-12-10
 
-Close **7271.8** · 4H structure **bearish** · VIX 20.73 · Sector breadth 82% above 50-day
+Close **7039.0** · 4H structure **range** · VIX 26.23 · Sector breadth 36% above 50-day
 
 ## Did the agent learn from its mistakes?
 
@@ -16,9 +16,9 @@ If the second row beats the first, skipping its past losing conditions is workin
 | | Trades | Win rate | Total pts | Avg pts | Profit factor | Max DD |
 |---|---|---|---|---|---|---|
 | All signals | 24 | 38% | -30.0 | -1.25 | 0.75 | 82.0 |
-| After skipping losing conditions | 15 | 33% | -30.0 | -2.00 | 0.62 | 70.0 |
+| After skipping losing conditions | 16 | 38% | -20.0 | -1.25 | 0.75 | 60.0 |
 
-Mistake filter is **OFF** for live alerts (it has not proven it helps yet, so every signal is alerted).
+Mistake filter is **ON** for live alerts (it improved results on unseen data).
 
 **Conditions that have lost the most** (backtest + live, live counts 3x):
 
@@ -26,10 +26,10 @@ Mistake filter is **OFF** for live alerts (it has not proven it helps yet, so ev
 |---|---|---|
 | session = Asia / overnight | 17% | 68.0 |
 | weekday = Fri | 19% | 25.0 |
-| volatility = low | 28% | 100.0 |
-| vs_24h_move = against | 30% | 112.0 |
-| weekday = Wed | 33% | 28.0 |
-| direction = long | 33% | 97.0 |
+| volatility = low | 29% | 99.0 |
+| vs_24h_move = against | 29% | 111.0 |
+| weekday = Wed | 32% | 26.0 |
+| direction = long | 33% | 95.0 |
 
 **Latest losing trades (post-mortems)**
 
@@ -41,21 +41,21 @@ Mistake filter is **OFF** for live alerts (it has not proven it helps yet, so ev
 
 ## Daily bias model
 
-- Call for the session after 2026-12-08: **DOWN** → actual +20.2 pts → **WRONG**
-- Next session call: **DOWN** (confidence 0.24)
-- Track record: 33% correct over 12 calls (last 30: 33%); 'always up' would have scored 58%
+- Call for the session after 2026-12-09: **DOWN** → actual -232.8 pts → **correct**
+- Next session call: **DOWN** (confidence 0.21)
+- Track record: 38% correct over 13 calls (last 30: 38%); 'always up' would have scored 54%
 
 | Signal | Today | Learned weight | Hit rate |
 |---|---|---|---|
-| trend_50 | -1.00 | +0.90 | 42% of 12 |
-| trend_200 | +1.00 | +0.90 | 58% of 12 |
-| momentum_20d | -0.72 | +0.37 | 42% of 12 |
-| rsi | -0.13 | -0.03 | 42% of 12 |
-| last_day | +0.14 | +0.03 | 58% of 12 |
-| structure_4h | -1.00 | +0.89 | 50% of 8 |
+| trend_50 | -1.00 | +0.91 | 46% of 13 |
+| trend_200 | +1.00 | +0.89 | 54% of 13 |
+| momentum_20d | -1.00 | +0.38 | 46% of 13 |
+| rsi | -0.31 | -0.03 | 46% of 13 |
+| last_day | -1.00 | +0.03 | 54% of 13 |
+| structure_4h | +0.00 | +0.90 | 56% of 9 |
 | fvg_position | +0.00 | +0.47 | 25% of 4 |
-| vix_change_5d | -0.64 | +0.39 | 50% of 12 |
-| breadth | +0.64 | +0.50 | 67% of 12 |
+| vix_change_5d | -1.00 | +0.40 | 54% of 13 |
+| breadth | -0.27 | +0.50 | 62% of 13 |
 
 ## Strategy backtest
 

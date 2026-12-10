@@ -1,9 +1,9 @@
-# US500 live — Thu Dec 10 16:49:13 ET
+# US500 live — Thu Dec 10 17:00:00 ET
 
-**Price 7040.2**
- · Asia / overnight · feed: Yahoo Finance (delayed fallback) · last tick Thu Dec 10 16:40:00 ET
+**Price 7039.2**
+ · closed · feed: Yahoo Finance (delayed fallback) · last tick Thu Dec 10 16:50:00 ET
 
-4H structure: **range** · settings: target 12, stop 10 (your defaults (no proven edge yet)) · mistake filter OFF
+4H structure: **range** · settings: target 12, stop 10 (your defaults (no proven edge yet)) · mistake filter ON
 
 - Last 5m swing high 7052.5 · swing low 7044.8
 
