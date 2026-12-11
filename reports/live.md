@@ -1,7 +1,7 @@
-# US500 live — Fri Dec 11 08:51:58 ET
+# US500 live — Fri Dec 11 09:06:58 ET
 
 **Price 7050.8**
- · London / pre-market · feed: Yahoo Finance (delayed fallback) · last tick Fri Dec 11 08:42:00 ET
+ · London / pre-market · feed: Yahoo Finance (delayed fallback) · last tick Fri Dec 11 08:57:00 ET
 
 4H structure: **bearish** · settings: target 12, stop 10 (your defaults (no proven edge yet)) · mistake filter ON
 
