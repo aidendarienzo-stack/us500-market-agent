@@ -1,12 +1,12 @@
-# US500 live — Fri Dec 11 13:00:43 ET
+# US500 live — Fri Dec 11 13:15:43 ET
 
 **Price 7108.5**
- · New York cash session · feed: Yahoo Finance (delayed fallback) · last tick Fri Dec 11 12:51:00 ET
+ · New York cash session · feed: Yahoo Finance (delayed fallback) · last tick Fri Dec 11 13:06:00 ET
 
 4H structure: **bearish** · settings: target 12, stop 10 (your defaults (no proven edge yet)) · mistake filter ON
 
-- **SHORT setup armed** since Fri Dec 11 12:50:00 ET after tapping FVG 7094.0–7180.0
-- Last 5m swing high 7106.0 · swing low 7102.2
+- **SHORT setup armed** since Fri Dec 11 13:05:00 ET after tapping FVG 7094.0–7180.0
+- Last 5m swing high 7106.0 · swing low 7099.8
 
 ## Unfilled 4H fair value gaps
 
@@ -20,18 +20,15 @@
 - Fri Dec 11 12:35:00 ET: SHORT @ 7101.2
 - Fri Dec 11 12:45:00 ET: SHORT @ 7099.8
 
-## Open paper trades
-
-- SHORT @ 7101.2, stop 7111.2, target 7089.2 (taken)
-- SHORT @ 7099.8, stop 7109.8, target 7087.8 (taken)
-
 ## Forward test (live paper trades)
 
-- Every signal: 45 trades, -98.0 pts, win rate 33%
-- Signals the agent chose to take: 32 trades, -120.0 pts, win rate 25%
+- Every signal: 47 trades, -118.0 pts, win rate 32%
+- Signals the agent chose to take: 34 trades, -140.0 pts, win rate 24%
 
 ## Recent events
 
+- Fri Dec 11 13:02:48 ET — Paper trade closed -10.0 pts (LOSS) - logged as a mistake to learn from
+- Fri Dec 11 13:01:47 ET — Paper trade closed -10.0 pts (LOSS) - logged as a mistake to learn from
 - Fri Dec 11 12:49:02 ET — SHORT signal @ 7099.8 (taken)
 - Fri Dec 11 12:39:02 ET — SHORT signal @ 7101.2 (taken)
 - Fri Dec 11 12:32:32 ET — Watch: price below 5m swing low 7102.2; short triggers if this 5m candle closes below it

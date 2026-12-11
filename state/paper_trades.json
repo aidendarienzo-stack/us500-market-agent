@@ -1,64 +1,5 @@
 {
-  "open": [
-    {
-      "id": "2026-12-11T12:35:00-05:00",
-      "entry_time": "2026-12-11 12:35:00-05:00",
-      "dir": -1,
-      "entry": 7101.25,
-      "stop": 7111.25,
-      "target": 7089.25,
-      "features": {
-        "direction": "short",
-        "session": "New York cash session",
-        "weekday": "Fri",
-        "gap_size": "large",
-        "volatility": "normal",
-        "entry_stretch": "near level",
-        "vs_24h_move": "with"
-      },
-      "taken": true,
-      "assessment": {
-        "win_prob": 0.489,
-        "breakeven": 0.455,
-        "take": true,
-        "reasons": [
-          "session = New York cash session: won 37 of 64 weighted trades (57%)",
-          "vs_24h_move = with: won 38 of 80 weighted trades (47%)",
-          "volatility = normal: won 26 of 60 weighted trades (43%)"
-        ]
-      },
-      "issue": 33
-    },
-    {
-      "id": "2026-12-11T12:45:00-05:00",
-      "entry_time": "2026-12-11 12:45:00-05:00",
-      "dir": -1,
-      "entry": 7099.75,
-      "stop": 7109.75,
-      "target": 7087.75,
-      "features": {
-        "direction": "short",
-        "session": "New York cash session",
-        "weekday": "Fri",
-        "gap_size": "large",
-        "volatility": "normal",
-        "entry_stretch": "near level",
-        "vs_24h_move": "with"
-      },
-      "taken": true,
-      "assessment": {
-        "win_prob": 0.489,
-        "breakeven": 0.455,
-        "take": true,
-        "reasons": [
-          "session = New York cash session: won 37 of 64 weighted trades (57%)",
-          "vs_24h_move = with: won 38 of 80 weighted trades (47%)",
-          "volatility = normal: won 26 of 60 weighted trades (43%)"
-        ]
-      },
-      "issue": 34
-    }
-  ],
+  "open": [],
   "closed": [
     {
       "id": "2026-11-23T11:10:00-05:00",
@@ -1510,6 +1451,72 @@
       },
       "exit_time": "2026-12-11 14:34:00+00:00",
       "exit": 7062.0,
+      "pnl": -10.0,
+      "lesson": null
+    },
+    {
+      "id": "2026-12-11T12:45:00-05:00",
+      "entry_time": "2026-12-11 12:45:00-05:00",
+      "dir": -1,
+      "entry": 7099.75,
+      "stop": 7109.75,
+      "target": 7087.75,
+      "features": {
+        "direction": "short",
+        "session": "New York cash session",
+        "weekday": "Fri",
+        "gap_size": "large",
+        "volatility": "normal",
+        "entry_stretch": "near level",
+        "vs_24h_move": "with"
+      },
+      "taken": true,
+      "assessment": {
+        "win_prob": 0.489,
+        "breakeven": 0.455,
+        "take": true,
+        "reasons": [
+          "session = New York cash session: won 37 of 64 weighted trades (57%)",
+          "vs_24h_move = with: won 38 of 80 weighted trades (47%)",
+          "volatility = normal: won 26 of 60 weighted trades (43%)"
+        ]
+      },
+      "issue": 34,
+      "exit_time": "2026-12-11 17:52:00+00:00",
+      "exit": 7109.75,
+      "pnl": -10.0,
+      "lesson": null
+    },
+    {
+      "id": "2026-12-11T12:35:00-05:00",
+      "entry_time": "2026-12-11 12:35:00-05:00",
+      "dir": -1,
+      "entry": 7101.25,
+      "stop": 7111.25,
+      "target": 7089.25,
+      "features": {
+        "direction": "short",
+        "session": "New York cash session",
+        "weekday": "Fri",
+        "gap_size": "large",
+        "volatility": "normal",
+        "entry_stretch": "near level",
+        "vs_24h_move": "with"
+      },
+      "taken": true,
+      "assessment": {
+        "win_prob": 0.489,
+        "breakeven": 0.455,
+        "take": true,
+        "reasons": [
+          "session = New York cash session: won 37 of 64 weighted trades (57%)",
+          "vs_24h_move = with: won 38 of 80 weighted trades (47%)",
+          "volatility = normal: won 26 of 60 weighted trades (43%)"
+        ]
+      },
+      "issue": 33,
+      "exit_time": "2026-12-11 17:53:00+00:00",
+      "exit": 7111.75,
       "pnl": -10.0,
       "lesson": null
     }
