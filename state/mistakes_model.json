@@ -91,24 +91,24 @@
   },
   "live": {
     "__all__": {
-      "w": 16.0,
-      "n": 48.0
+      "w": 17.0,
+      "n": 49.0
     },
     "direction=short": {
-      "w": 9.0,
-      "n": 24.0
+      "w": 10.0,
+      "n": 25.0
     },
     "session=New York cash session": {
-      "w": 10.0,
-      "n": 17.0
+      "w": 11.0,
+      "n": 18.0
     },
     "weekday=Mon": {
       "w": 9.0,
       "n": 21.0
     },
     "gap_size=large": {
-      "w": 15.0,
-      "n": 43.0
+      "w": 16.0,
+      "n": 44.0
     },
     "volatility=high": {
       "w": 2.0,
@@ -119,12 +119,12 @@
       "n": 20.0
     },
     "vs_24h_move=against": {
-      "w": 8.0,
-      "n": 30.0
+      "w": 9.0,
+      "n": 31.0
     },
     "entry_stretch=extended": {
-      "w": 10.0,
-      "n": 28.0
+      "w": 11.0,
+      "n": 29.0
     },
     "volatility=normal": {
       "w": 5.0,
@@ -143,8 +143,8 @@
       "n": 10.0
     },
     "volatility=low": {
-      "w": 9.0,
-      "n": 32.0
+      "w": 10.0,
+      "n": 33.0
     },
     "weekday=Wed": {
       "w": 1.0,
@@ -167,8 +167,8 @@
       "n": 1.0
     },
     "weekday=Fri": {
-      "w": 2.0,
-      "n": 10.0
+      "w": 3.0,
+      "n": 11.0
     }
   },
   "post_mortems": [

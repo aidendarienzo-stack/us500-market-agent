@@ -1,10 +1,11 @@
-# US500 live — Fri Dec 11 14:30:44 ET
+# US500 live — Fri Dec 11 14:45:44 ET
 
-**Price 7097.2**
- · New York cash session · feed: Yahoo Finance (delayed fallback) · last tick Fri Dec 11 14:19:00 ET
+**Price 7098.8**
+ · New York cash session · feed: Yahoo Finance (delayed fallback) · last tick Fri Dec 11 14:36:00 ET
 
 4H structure: **bearish** · settings: target 12, stop 10 (your defaults (no proven edge yet)) · mistake filter ON
 
+- **SHORT setup armed** since Fri Dec 11 14:35:00 ET after tapping FVG 7094.0–7180.0
 - Last 5m swing high 7115.0 · swing low 7107.5
 
 ## Unfilled 4H fair value gaps
@@ -25,17 +26,17 @@
 
 ## Open paper trades
 
-- SHORT @ 7101.5, stop 7111.5, target 7089.5 (skipped by agent)
 - SHORT @ 7098.8, stop 7108.8, target 7086.8 (skipped by agent)
 - SHORT @ 7097.0, stop 7107.0, target 7085.0 (skipped by agent)
 
 ## Forward test (live paper trades)
 
-- Every signal: 48 trades, -106.0 pts, win rate 33%
+- Every signal: 49 trades, -94.0 pts, win rate 35%
 - Signals the agent chose to take: 34 trades, -140.0 pts, win rate 24%
 
 ## Recent events
 
+- Fri Dec 11 14:33:34 ET — Paper trade closed +12.0 pts (win)
 - Fri Dec 11 14:24:04 ET — SHORT signal @ 7097.0 (skipped)
 - Fri Dec 11 14:20:19 ET — Paper trade closed +12.0 pts (win)
 - Fri Dec 11 14:19:04 ET — SHORT signal @ 7098.8 (skipped)
