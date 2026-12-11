@@ -1,12 +1,12 @@
 {
   "open": [
     {
-      "id": "2026-12-11T14:15:00-05:00",
-      "entry_time": "2026-12-11 14:15:00-05:00",
+      "id": "2026-12-11T15:05:00-05:00",
+      "entry_time": "2026-12-11 15:05:00-05:00",
       "dir": -1,
-      "entry": 7098.75,
-      "stop": 7108.75,
-      "target": 7086.75,
+      "entry": 7084.5,
+      "stop": 7094.5,
+      "target": 7072.5,
       "features": {
         "direction": "short",
         "session": "New York cash session",
@@ -16,45 +16,18 @@
         "entry_stretch": "extended",
         "vs_24h_move": "against"
       },
-      "taken": false,
+      "taken": true,
       "assessment": {
-        "win_prob": 0.176,
+        "win_prob": 0.569,
         "breakeven": 0.455,
-        "take": false,
+        "take": true,
         "reasons": [
-          "weekday = Fri: won 4 of 34 weighted trades (14%)",
-          "volatility = low: won 28 of 102 weighted trades (28%)",
-          "vs_24h_move = against: won 32 of 111 weighted trades (29%)"
+          "session = New York cash session: won 49 of 82 weighted trades (59%)",
+          "direction = short: won 51 of 114 weighted trades (45%)",
+          "entry_stretch = extended: won 51 of 117 weighted trades (43%)"
         ]
-      }
-    },
-    {
-      "id": "2026-12-11T14:20:00-05:00",
-      "entry_time": "2026-12-11 14:20:00-05:00",
-      "dir": -1,
-      "entry": 7097.0,
-      "stop": 7107.0,
-      "target": 7085.0,
-      "features": {
-        "direction": "short",
-        "session": "New York cash session",
-        "weekday": "Fri",
-        "gap_size": "large",
-        "volatility": "low",
-        "entry_stretch": "extended",
-        "vs_24h_move": "against"
       },
-      "taken": false,
-      "assessment": {
-        "win_prob": 0.277,
-        "breakeven": 0.455,
-        "take": false,
-        "reasons": [
-          "weekday = Fri: won 7 of 37 weighted trades (21%)",
-          "volatility = low: won 31 of 105 weighted trades (30%)",
-          "vs_24h_move = against: won 35 of 114 weighted trades (31%)"
-        ]
-      }
+      "issue": 35
     }
   ],
   "closed": [
@@ -1637,6 +1610,68 @@
       },
       "exit_time": "2026-12-11 19:24:00+00:00",
       "exit": 7088.75,
+      "pnl": 12.0
+    },
+    {
+      "id": "2026-12-11T14:15:00-05:00",
+      "entry_time": "2026-12-11 14:15:00-05:00",
+      "dir": -1,
+      "entry": 7098.75,
+      "stop": 7108.75,
+      "target": 7086.75,
+      "features": {
+        "direction": "short",
+        "session": "New York cash session",
+        "weekday": "Fri",
+        "gap_size": "large",
+        "volatility": "low",
+        "entry_stretch": "extended",
+        "vs_24h_move": "against"
+      },
+      "taken": false,
+      "assessment": {
+        "win_prob": 0.176,
+        "breakeven": 0.455,
+        "take": false,
+        "reasons": [
+          "weekday = Fri: won 4 of 34 weighted trades (14%)",
+          "volatility = low: won 28 of 102 weighted trades (28%)",
+          "vs_24h_move = against: won 32 of 111 weighted trades (29%)"
+        ]
+      },
+      "exit_time": "2026-12-11 19:57:00+00:00",
+      "exit": 7085.75,
+      "pnl": 12.0
+    },
+    {
+      "id": "2026-12-11T14:20:00-05:00",
+      "entry_time": "2026-12-11 14:20:00-05:00",
+      "dir": -1,
+      "entry": 7097.0,
+      "stop": 7107.0,
+      "target": 7085.0,
+      "features": {
+        "direction": "short",
+        "session": "New York cash session",
+        "weekday": "Fri",
+        "gap_size": "large",
+        "volatility": "low",
+        "entry_stretch": "extended",
+        "vs_24h_move": "against"
+      },
+      "taken": false,
+      "assessment": {
+        "win_prob": 0.277,
+        "breakeven": 0.455,
+        "take": false,
+        "reasons": [
+          "weekday = Fri: won 7 of 37 weighted trades (21%)",
+          "volatility = low: won 31 of 105 weighted trades (30%)",
+          "vs_24h_move = against: won 35 of 114 weighted trades (31%)"
+        ]
+      },
+      "exit_time": "2026-12-11 19:57:00+00:00",
+      "exit": 7084.75,
       "pnl": 12.0
     }
   ]
