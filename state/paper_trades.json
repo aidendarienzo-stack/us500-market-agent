@@ -1,5 +1,62 @@
 {
-  "open": [],
+  "open": [
+    {
+      "id": "2026-12-11T14:05:00-05:00",
+      "entry_time": "2026-12-11 14:05:00-05:00",
+      "dir": -1,
+      "entry": 7106.25,
+      "stop": 7116.25,
+      "target": 7094.25,
+      "features": {
+        "direction": "short",
+        "session": "New York cash session",
+        "weekday": "Fri",
+        "gap_size": "large",
+        "volatility": "low",
+        "entry_stretch": "near level",
+        "vs_24h_move": "against"
+      },
+      "taken": false,
+      "assessment": {
+        "win_prob": 0.135,
+        "breakeven": 0.455,
+        "take": false,
+        "reasons": [
+          "weekday = Fri: won 4 of 34 weighted trades (14%)",
+          "volatility = low: won 28 of 102 weighted trades (28%)",
+          "vs_24h_move = against: won 32 of 111 weighted trades (29%)"
+        ]
+      }
+    },
+    {
+      "id": "2026-12-11T14:10:00-05:00",
+      "entry_time": "2026-12-11 14:10:00-05:00",
+      "dir": -1,
+      "entry": 7101.5,
+      "stop": 7111.5,
+      "target": 7089.5,
+      "features": {
+        "direction": "short",
+        "session": "New York cash session",
+        "weekday": "Fri",
+        "gap_size": "large",
+        "volatility": "low",
+        "entry_stretch": "extended",
+        "vs_24h_move": "against"
+      },
+      "taken": false,
+      "assessment": {
+        "win_prob": 0.176,
+        "breakeven": 0.455,
+        "take": false,
+        "reasons": [
+          "weekday = Fri: won 4 of 34 weighted trades (14%)",
+          "volatility = low: won 28 of 102 weighted trades (28%)",
+          "vs_24h_move = against: won 32 of 111 weighted trades (29%)"
+        ]
+      }
+    }
+  ],
   "closed": [
     {
       "id": "2026-11-23T11:10:00-05:00",
