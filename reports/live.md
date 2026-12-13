@@ -1,7 +1,7 @@
-# US500 live — Sun Dec 13 17:59:50 ET
+# US500 live — Sun Dec 13 18:14:52 ET
 
 **Waiting for first price**
- · closed · feed: Yahoo Finance (delayed fallback)
+ · Asia / overnight · feed: Yahoo Finance (delayed fallback)
 
 4H structure: **bearish** · settings: target 12, stop 10 (your defaults (no proven edge yet)) · mistake filter OFF
 
