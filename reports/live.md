@@ -1,11 +1,11 @@
-# US500 live — Sun Dec 13 23:14:18 ET
+# US500 live — Sun Dec 13 23:29:19 ET
 
-**Price 7110.5**
- · Asia / overnight · feed: Yahoo Finance (delayed fallback) · last tick Sun Dec 13 23:05:00 ET
+**Price 7111.0**
+ · Asia / overnight · feed: Yahoo Finance (delayed fallback) · last tick Sun Dec 13 23:20:00 ET
 
 4H structure: **bearish** · settings: target 12, stop 10 (your defaults (no proven edge yet)) · mistake filter OFF
 
-- **SHORT setup armed** since Sun Dec 13 23:05:00 ET after tapping FVG 7094.0–7180.0
+- **SHORT setup armed** since Sun Dec 13 23:20:00 ET after tapping FVG 7094.0–7180.0
 - Last 5m swing high 7111.2 · swing low 7102.5
 
 ## Unfilled 4H fair value gaps
@@ -32,15 +32,15 @@
 - SHORT @ 7105.0, stop 7115.0, target 7093.0 (taken)
 - SHORT @ 7104.2, stop 7114.2, target 7092.2 (taken)
 - SHORT @ 7107.8, stop 7117.8, target 7095.8 (taken)
-- SHORT @ 7103.2, stop 7113.2, target 7091.2 (taken)
 
 ## Forward test (live paper trades)
 
-- Every signal: 60 trades, -72.0 pts, win rate 38%
-- Signals the agent chose to take: 43 trades, -142.0 pts, win rate 28%
+- Every signal: 61 trades, -82.0 pts, win rate 38%
+- Signals the agent chose to take: 44 trades, -152.0 pts, win rate 27%
 
 ## Recent events
 
+- Sun Dec 13 23:20:25 ET — Paper trade closed -10.0 pts (LOSS) - logged as a mistake to learn from
 - Sun Dec 13 23:00:25 ET — No new price for 120s (quiet market, holiday, or feed problem)
 - Sun Dec 13 23:00:25 ET — Price tapped bearish 4H FVG 7094.0–7180.0
 

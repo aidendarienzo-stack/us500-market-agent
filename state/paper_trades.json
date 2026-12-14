@@ -144,35 +144,6 @@
         ]
       },
       "issue": 48
-    },
-    {
-      "id": "2026-12-13T22:35:00-05:00",
-      "entry_time": "2026-12-13 22:35:00-05:00",
-      "dir": -1,
-      "entry": 7103.25,
-      "stop": 7113.25,
-      "target": 7091.25,
-      "features": {
-        "direction": "short",
-        "session": "Asia / overnight",
-        "weekday": "Sun",
-        "gap_size": "large",
-        "volatility": "low",
-        "entry_stretch": "near level",
-        "vs_24h_move": "against"
-      },
-      "taken": true,
-      "assessment": {
-        "win_prob": 0.206,
-        "breakeven": 0.455,
-        "take": false,
-        "reasons": [
-          "session = Asia / overnight: won 20 of 92 weighted trades (23%)",
-          "volatility = low: won 52 of 142 weighted trades (37%)",
-          "vs_24h_move = against: won 57 of 151 weighted trades (38%)"
-        ]
-      },
-      "issue": 49
     }
   ],
   "closed": [
@@ -2109,6 +2080,39 @@
       "issue": 44,
       "exit_time": "2026-12-14 02:33:00+00:00",
       "exit": 7117.5,
+      "pnl": -10.0,
+      "lesson": null
+    },
+    {
+      "id": "2026-12-13T22:35:00-05:00",
+      "entry_time": "2026-12-13 22:35:00-05:00",
+      "dir": -1,
+      "entry": 7103.25,
+      "stop": 7113.25,
+      "target": 7091.25,
+      "features": {
+        "direction": "short",
+        "session": "Asia / overnight",
+        "weekday": "Sun",
+        "gap_size": "large",
+        "volatility": "low",
+        "entry_stretch": "near level",
+        "vs_24h_move": "against"
+      },
+      "taken": true,
+      "assessment": {
+        "win_prob": 0.206,
+        "breakeven": 0.455,
+        "take": false,
+        "reasons": [
+          "session = Asia / overnight: won 20 of 92 weighted trades (23%)",
+          "volatility = low: won 52 of 142 weighted trades (37%)",
+          "vs_24h_move = against: won 57 of 151 weighted trades (38%)"
+        ]
+      },
+      "issue": 49,
+      "exit_time": "2026-12-14 04:11:00+00:00",
+      "exit": 7113.25,
       "pnl": -10.0,
       "lesson": null
     }
