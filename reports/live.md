@@ -1,12 +1,11 @@
-# US500 live — Sun Dec 13 21:59:55 ET
+# US500 live — Sun Dec 13 22:14:55 ET
 
-**Price 7110.8**
- · Asia / overnight · feed: Yahoo Finance (delayed fallback) · last tick Sun Dec 13 21:50:00 ET
+**Price 7106.2**
+ · Asia / overnight · feed: Yahoo Finance (delayed fallback) · last tick Sun Dec 13 22:05:00 ET
 
 4H structure: **bearish** · settings: target 12, stop 10 (your defaults (no proven edge yet)) · mistake filter OFF
 
-- **SHORT setup armed** since Sun Dec 13 21:50:00 ET after tapping FVG 7094.0–7180.0
-- Last 5m swing high 7120.8 · swing low 7099.5
+- Last 5m swing high 7120.8 · swing low 7110.0
 
 ## Unfilled 4H fair value gaps
 
@@ -25,10 +24,14 @@
 - Sun Dec 13 21:10:00 ET: SHORT @ 7099.5
 - Sun Dec 13 21:15:00 ET: SHORT @ 7100.0
 - Sun Dec 13 21:20:00 ET: SHORT @ 7106.2
+- Sun Dec 13 22:05:00 ET: SHORT @ 7104.8
+- Sun Dec 13 22:10:00 ET: SHORT @ 7105.0
 
 ## Open paper trades
 
 - SHORT @ 7108.2, stop 7118.2, target 7096.2 (taken)
+- SHORT @ 7104.8, stop 7114.8, target 7092.8 (taken)
+- SHORT @ 7105.0, stop 7115.0, target 7093.0 (taken)
 
 ## Forward test (live paper trades)
 
@@ -37,6 +40,8 @@
 
 ## Recent events
 
+- Sun Dec 13 22:14:12 ET — SHORT signal @ 7105.0 (taken)
+- Sun Dec 13 22:09:12 ET — SHORT signal @ 7104.8 (taken)
 - Sun Dec 13 21:42:11 ET — Paper trade closed -10.0 pts (LOSS) - logged as a mistake to learn from
 - Sun Dec 13 21:32:56 ET — Paper trade closed -10.0 pts (LOSS) - logged as a mistake to learn from
 - Sun Dec 13 21:29:41 ET — Paper trade closed -10.0 pts (LOSS) - logged as a mistake to learn from
@@ -50,8 +55,6 @@
 - Sun Dec 13 21:07:55 ET — Paper trade closed +12.0 pts (win)
 - Sun Dec 13 21:07:53 ET — Paper trade closed +12.0 pts (win)
 - Sun Dec 13 21:04:08 ET — SHORT signal @ 7108.2 (taken)
-- Sun Dec 13 20:59:08 ET — SHORT signal @ 7104.2 (taken)
-- Sun Dec 13 20:54:08 ET — SHORT signal @ 7113.5 (taken)
 
 [Nightly report](daily-latest.md) · [Backtest](backtest.md) · [Lessons](../state/lessons.md) · [TradingView chart](https://www.tradingview.com/chart/M4XmmecI/?symbol=PEPPERSTONE%3AUS500)
 
