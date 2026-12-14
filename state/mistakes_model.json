@@ -92,11 +92,11 @@
   "live": {
     "__all__": {
       "w": 23.0,
-      "n": 58.0
+      "n": 60.0
     },
     "direction=short": {
       "w": 16.0,
-      "n": 34.0
+      "n": 36.0
     },
     "session=New York cash session": {
       "w": 14.0,
@@ -108,7 +108,7 @@
     },
     "gap_size=large": {
       "w": 22.0,
-      "n": 53.0
+      "n": 55.0
     },
     "volatility=high": {
       "w": 2.0,
@@ -120,11 +120,11 @@
     },
     "vs_24h_move=against": {
       "w": 15.0,
-      "n": 40.0
+      "n": 42.0
     },
     "entry_stretch=extended": {
       "w": 15.0,
-      "n": 36.0
+      "n": 38.0
     },
     "volatility=normal": {
       "w": 5.0,
@@ -132,7 +132,7 @@
     },
     "session=Asia / overnight": {
       "w": 4.0,
-      "n": 22.0
+      "n": 24.0
     },
     "direction=long": {
       "w": 7.0,
@@ -144,7 +144,7 @@
     },
     "volatility=low": {
       "w": 16.0,
-      "n": 42.0
+      "n": 44.0
     },
     "weekday=Wed": {
       "w": 1.0,
@@ -172,7 +172,7 @@
     },
     "weekday=Sun": {
       "w": 3.0,
-      "n": 6.0
+      "n": 8.0
     }
   },
   "post_mortems": [
@@ -1062,6 +1062,58 @@
       "entry_time": "2026-12-13 21:15:00-05:00",
       "direction": "short",
       "entry": 7100.0,
+      "pnl": -10.0,
+      "conditions": {
+        "direction": "short",
+        "session": "Asia / overnight",
+        "weekday": "Sun",
+        "gap_size": "large",
+        "volatility": "low",
+        "entry_stretch": "extended",
+        "vs_24h_move": "against"
+      },
+      "agent_estimate": {
+        "win_prob": 0.724,
+        "breakeven": 0.455,
+        "take": true,
+        "reasons": [
+          "weekday = Sun: won 10 of 11 weighted trades (78%)",
+          "direction = short: won 65 of 129 weighted trades (50%)",
+          "entry_stretch = extended: won 56 of 121 weighted trades (46%)"
+        ]
+      },
+      "lesson": null
+    },
+    {
+      "entry_time": "2026-12-13 20:55:00-05:00",
+      "direction": "short",
+      "entry": 7104.25,
+      "pnl": -10.0,
+      "conditions": {
+        "direction": "short",
+        "session": "Asia / overnight",
+        "weekday": "Sun",
+        "gap_size": "large",
+        "volatility": "low",
+        "entry_stretch": "extended",
+        "vs_24h_move": "against"
+      },
+      "agent_estimate": {
+        "win_prob": 0.232,
+        "breakeven": 0.455,
+        "take": false,
+        "reasons": [
+          "session = Asia / overnight: won 11 of 68 weighted trades (18%)",
+          "volatility = low: won 43 of 118 weighted trades (37%)",
+          "vs_24h_move = against: won 48 of 127 weighted trades (38%)"
+        ]
+      },
+      "lesson": null
+    },
+    {
+      "entry_time": "2026-12-13 21:20:00-05:00",
+      "direction": "short",
+      "entry": 7106.25,
       "pnl": -10.0,
       "conditions": {
         "direction": "short",

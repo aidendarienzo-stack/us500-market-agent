@@ -1,11 +1,11 @@
-# US500 live — Sun Dec 13 21:29:55 ET
+# US500 live — Sun Dec 13 21:44:55 ET
 
-**Price 7110.2**
- · Asia / overnight · feed: Yahoo Finance (delayed fallback) · last tick Sun Dec 13 21:20:00 ET
+**Price 7113.0**
+ · Asia / overnight · feed: Yahoo Finance (delayed fallback) · last tick Sun Dec 13 21:35:00 ET
 
 4H structure: **bearish** · settings: target 12, stop 10 (your defaults (no proven edge yet)) · mistake filter OFF
 
-- **SHORT setup armed** since Sun Dec 13 21:20:00 ET after tapping FVG 7094.0–7180.0
+- **SHORT setup armed** since Sun Dec 13 21:35:00 ET after tapping FVG 7094.0–7180.0
 - Last 5m swing high 7120.8 · swing low 7099.5
 
 ## Unfilled 4H fair value gaps
@@ -28,17 +28,17 @@
 
 ## Open paper trades
 
-- SHORT @ 7104.2, stop 7114.2, target 7092.2 (taken)
 - SHORT @ 7108.2, stop 7118.2, target 7096.2 (taken)
-- SHORT @ 7106.2, stop 7116.2, target 7094.2 (taken)
 
 ## Forward test (live paper trades)
 
-- Every signal: 58 trades, -52.0 pts, win rate 40%
-- Signals the agent chose to take: 41 trades, -122.0 pts, win rate 29%
+- Every signal: 60 trades, -72.0 pts, win rate 38%
+- Signals the agent chose to take: 43 trades, -142.0 pts, win rate 28%
 
 ## Recent events
 
+- Sun Dec 13 21:42:11 ET — Paper trade closed -10.0 pts (LOSS) - logged as a mistake to learn from
+- Sun Dec 13 21:32:56 ET — Paper trade closed -10.0 pts (LOSS) - logged as a mistake to learn from
 - Sun Dec 13 21:29:41 ET — Paper trade closed -10.0 pts (LOSS) - logged as a mistake to learn from
 - Sun Dec 13 21:29:40 ET — Paper trade closed -10.0 pts (LOSS) - logged as a mistake to learn from
 - Sun Dec 13 21:26:09 ET — Paper trade closed -10.0 pts (LOSS) - logged as a mistake to learn from
@@ -52,8 +52,6 @@
 - Sun Dec 13 21:04:08 ET — SHORT signal @ 7108.2 (taken)
 - Sun Dec 13 20:59:08 ET — SHORT signal @ 7104.2 (taken)
 - Sun Dec 13 20:54:08 ET — SHORT signal @ 7113.5 (taken)
-- Sun Dec 13 20:49:08 ET — SHORT signal @ 7112.5 (taken)
-- Sun Dec 13 20:44:08 ET — SHORT signal @ 7113.5 (taken)
 
 [Nightly report](daily-latest.md) · [Backtest](backtest.md) · [Lessons](../state/lessons.md) · [TradingView chart](https://www.tradingview.com/chart/M4XmmecI/?symbol=PEPPERSTONE%3AUS500)
 
