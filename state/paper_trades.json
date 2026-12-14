@@ -2719,6 +2719,39 @@
       "exit": 7157.25,
       "pnl": -10.0,
       "lesson": null
+    },
+    {
+      "id": "2026-12-14T09:35:00-05:00",
+      "entry_time": "2026-12-14 09:35:00-05:00",
+      "dir": -1,
+      "entry": 7150.75,
+      "stop": 7160.75,
+      "target": 7138.75,
+      "features": {
+        "direction": "short",
+        "session": "New York cash session",
+        "weekday": "Mon",
+        "gap_size": "large",
+        "volatility": "low",
+        "entry_stretch": "near level",
+        "vs_24h_move": "against"
+      },
+      "taken": true,
+      "assessment": {
+        "win_prob": 0.655,
+        "breakeven": 0.455,
+        "take": true,
+        "reasons": [
+          "session = New York cash session: won 54 of 87 weighted trades (61%)",
+          "weekday = Mon: won 62 of 139 weighted trades (44%)",
+          "direction = short: won 92 of 216 weighted trades (43%)"
+        ]
+      },
+      "issue": 68,
+      "exit_time": "2026-12-14 14:32:00+00:00",
+      "exit": 7161.25,
+      "pnl": -10.0,
+      "lesson": null
     }
   ]
 }

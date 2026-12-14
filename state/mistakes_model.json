@@ -92,23 +92,23 @@
   "live": {
     "__all__": {
       "w": 32.0,
-      "n": 84.0
+      "n": 85.0
     },
     "direction=short": {
       "w": 25.0,
-      "n": 60.0
+      "n": 61.0
     },
     "session=New York cash session": {
       "w": 14.0,
-      "n": 21.0
+      "n": 22.0
     },
     "weekday=Mon": {
       "w": 18.0,
-      "n": 39.0
+      "n": 40.0
     },
     "gap_size=large": {
       "w": 31.0,
-      "n": 79.0
+      "n": 80.0
     },
     "volatility=high": {
       "w": 2.0,
@@ -116,11 +116,11 @@
     },
     "entry_stretch=near level": {
       "w": 11.0,
-      "n": 29.0
+      "n": 30.0
     },
     "vs_24h_move=against": {
       "w": 24.0,
-      "n": 66.0
+      "n": 67.0
     },
     "entry_stretch=extended": {
       "w": 21.0,
@@ -144,7 +144,7 @@
     },
     "volatility=low": {
       "w": 25.0,
-      "n": 67.0
+      "n": 68.0
     },
     "weekday=Wed": {
       "w": 1.0,
@@ -1522,6 +1522,32 @@
           "session = London / pre-market: won 49 of 88 weighted trades (55%)",
           "weekday = Mon: won 62 of 121 weighted trades (51%)",
           "direction = short: won 92 of 198 weighted trades (46%)"
+        ]
+      },
+      "lesson": null
+    },
+    {
+      "entry_time": "2026-12-14 09:35:00-05:00",
+      "direction": "short",
+      "entry": 7150.75,
+      "pnl": -10.0,
+      "conditions": {
+        "direction": "short",
+        "session": "New York cash session",
+        "weekday": "Mon",
+        "gap_size": "large",
+        "volatility": "low",
+        "entry_stretch": "near level",
+        "vs_24h_move": "against"
+      },
+      "agent_estimate": {
+        "win_prob": 0.655,
+        "breakeven": 0.455,
+        "take": true,
+        "reasons": [
+          "session = New York cash session: won 54 of 87 weighted trades (61%)",
+          "weekday = Mon: won 62 of 139 weighted trades (44%)",
+          "direction = short: won 92 of 216 weighted trades (43%)"
         ]
       },
       "lesson": null
