@@ -1,7 +1,7 @@
-# US500 live — Mon Dec 14 16:15:56 ET
+# US500 live — Mon Dec 14 16:16:25 ET
 
-**Price 7060.2**
- · Asia / overnight · feed: Yahoo Finance (delayed fallback) · last tick Mon Dec 14 16:06:00 ET
+**Price 7063.8**
+ · Asia / overnight · feed: Yahoo Finance (delayed fallback) · last tick Mon Dec 14 16:07:00 ET
 
 4H structure: **bearish** · settings: target 12, stop 10 (your defaults (no proven edge yet)) · mistake filter OFF
 
