@@ -1,5 +1,64 @@
 {
-  "open": [],
+  "open": [
+    {
+      "id": "2026-12-14T07:15:00-05:00",
+      "entry_time": "2026-12-14 07:15:00-05:00",
+      "dir": -1,
+      "entry": 7145.75,
+      "stop": 7155.75,
+      "target": 7133.75,
+      "features": {
+        "direction": "short",
+        "session": "London / pre-market",
+        "weekday": "Mon",
+        "gap_size": "large",
+        "volatility": "normal",
+        "entry_stretch": "extended",
+        "vs_24h_move": "against"
+      },
+      "taken": true,
+      "assessment": {
+        "win_prob": 0.668,
+        "breakeven": 0.455,
+        "take": true,
+        "reasons": [
+          "session = London / pre-market: won 49 of 88 weighted trades (55%)",
+          "weekday = Mon: won 62 of 121 weighted trades (51%)",
+          "direction = short: won 92 of 198 weighted trades (46%)"
+        ]
+      },
+      "issue": 62
+    },
+    {
+      "id": "2026-12-14T07:20:00-05:00",
+      "entry_time": "2026-12-14 07:20:00-05:00",
+      "dir": -1,
+      "entry": 7146.75,
+      "stop": 7156.75,
+      "target": 7134.75,
+      "features": {
+        "direction": "short",
+        "session": "London / pre-market",
+        "weekday": "Mon",
+        "gap_size": "large",
+        "volatility": "low",
+        "entry_stretch": "extended",
+        "vs_24h_move": "against"
+      },
+      "taken": true,
+      "assessment": {
+        "win_prob": 0.665,
+        "breakeven": 0.455,
+        "take": true,
+        "reasons": [
+          "session = London / pre-market: won 49 of 88 weighted trades (55%)",
+          "weekday = Mon: won 62 of 121 weighted trades (51%)",
+          "direction = short: won 92 of 198 weighted trades (46%)"
+        ]
+      },
+      "issue": 63
+    }
+  ],
   "closed": [
     {
       "id": "2026-11-23T11:10:00-05:00",

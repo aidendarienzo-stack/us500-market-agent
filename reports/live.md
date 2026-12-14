@@ -1,11 +1,11 @@
-# US500 live — Mon Dec 14 07:15:12 ET
+# US500 live — Mon Dec 14 07:30:12 ET
 
-**Price 7149.8**
- · London / pre-market · feed: Yahoo Finance (delayed fallback) · last tick Mon Dec 14 07:05:00 ET
+**Price 7148.8**
+ · London / pre-market · feed: Yahoo Finance (delayed fallback) · last tick Mon Dec 14 07:20:00 ET
 
 4H structure: **bearish** · settings: target 12, stop 10 (your defaults (no proven edge yet)) · mistake filter OFF
 
-- **SHORT setup armed** since Mon Dec 14 07:05:00 ET after tapping FVG 7094.0–7180.0
+- **SHORT setup armed** since Mon Dec 14 07:20:00 ET after tapping FVG 7094.0–7180.0
 - Last 5m swing high 7165.0 · swing low 7149.5
 
 ## Unfilled 4H fair value gaps
@@ -33,6 +33,13 @@
 - Mon Dec 14 05:15:00 ET: SHORT @ 7107.0
 - Mon Dec 14 05:20:00 ET: SHORT @ 7101.2
 - Mon Dec 14 05:25:00 ET: SHORT @ 7097.2
+- Mon Dec 14 07:15:00 ET: SHORT @ 7145.8
+- Mon Dec 14 07:20:00 ET: SHORT @ 7146.8
+
+## Open paper trades
+
+- SHORT @ 7145.8, stop 7155.8, target 7133.8 (taken)
+- SHORT @ 7146.8, stop 7156.8, target 7134.8 (taken)
 
 ## Forward test (live paper trades)
 
@@ -41,6 +48,9 @@
 
 ## Recent events
 
+- Mon Dec 14 07:24:16 ET — SHORT signal @ 7146.8 (taken)
+- Mon Dec 14 07:19:01 ET — SHORT signal @ 7145.8 (taken)
+- Mon Dec 14 07:16:01 ET — Watch: price below 5m swing low 7149.5; short triggers if this 5m candle closes below it
 - Mon Dec 14 05:41:16 ET — No new price for 120s (quiet market, holiday, or feed problem)
 - Mon Dec 14 05:33:30 ET — Paper trade closed +12.0 pts (win)
 - Mon Dec 14 05:31:14 ET — Paper trade closed +12.0 pts (win)
@@ -53,9 +63,6 @@
 - Mon Dec 14 05:25:42 ET — Paper trade closed +12.0 pts (win)
 - Mon Dec 14 05:24:27 ET — Paper trade closed +12.0 pts (win)
 - Mon Dec 14 05:24:12 ET — SHORT signal @ 7101.2 (taken)
-- Mon Dec 14 05:19:12 ET — SHORT signal @ 7107.0 (taken)
-- Mon Dec 14 05:09:12 ET — SHORT signal @ 7106.5 (taken)
-- Mon Dec 14 05:04:12 ET — SHORT signal @ 7106.8 (taken)
 
 [Nightly report](daily-latest.md) · [Backtest](backtest.md) · [Lessons](../state/lessons.md) · [TradingView chart](https://www.tradingview.com/chart/M4XmmecI/?symbol=PEPPERSTONE%3AUS500)
 
