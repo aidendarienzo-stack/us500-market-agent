@@ -115,6 +115,64 @@
         ]
       },
       "issue": 56
+    },
+    {
+      "id": "2026-12-14T05:00:00-05:00",
+      "entry_time": "2026-12-14 05:00:00-05:00",
+      "dir": -1,
+      "entry": 7106.75,
+      "stop": 7116.75,
+      "target": 7094.75,
+      "features": {
+        "direction": "short",
+        "session": "London / pre-market",
+        "weekday": "Mon",
+        "gap_size": "large",
+        "volatility": "low",
+        "entry_stretch": "near level",
+        "vs_24h_move": "against"
+      },
+      "taken": true,
+      "assessment": {
+        "win_prob": 0.315,
+        "breakeven": 0.455,
+        "take": false,
+        "reasons": [
+          "volatility = low: won 52 of 169 weighted trades (31%)",
+          "vs_24h_move = against: won 57 of 178 weighted trades (32%)",
+          "session = London / pre-market: won 22 of 61 weighted trades (36%)"
+        ]
+      },
+      "issue": 57
+    },
+    {
+      "id": "2026-12-14T05:05:00-05:00",
+      "entry_time": "2026-12-14 05:05:00-05:00",
+      "dir": -1,
+      "entry": 7106.5,
+      "stop": 7116.5,
+      "target": 7094.5,
+      "features": {
+        "direction": "short",
+        "session": "London / pre-market",
+        "weekday": "Mon",
+        "gap_size": "large",
+        "volatility": "low",
+        "entry_stretch": "near level",
+        "vs_24h_move": "against"
+      },
+      "taken": true,
+      "assessment": {
+        "win_prob": 0.315,
+        "breakeven": 0.455,
+        "take": false,
+        "reasons": [
+          "volatility = low: won 52 of 169 weighted trades (31%)",
+          "vs_24h_move = against: won 57 of 178 weighted trades (32%)",
+          "session = London / pre-market: won 22 of 61 weighted trades (36%)"
+        ]
+      },
+      "issue": 58
     }
   ],
   "closed": [
