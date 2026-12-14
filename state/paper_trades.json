@@ -86,6 +86,64 @@
         ]
       },
       "issue": 46
+    },
+    {
+      "id": "2026-12-13T22:15:00-05:00",
+      "entry_time": "2026-12-13 22:15:00-05:00",
+      "dir": -1,
+      "entry": 7104.25,
+      "stop": 7114.25,
+      "target": 7092.25,
+      "features": {
+        "direction": "short",
+        "session": "Asia / overnight",
+        "weekday": "Sun",
+        "gap_size": "large",
+        "volatility": "low",
+        "entry_stretch": "extended",
+        "vs_24h_move": "against"
+      },
+      "taken": true,
+      "assessment": {
+        "win_prob": 0.224,
+        "breakeven": 0.455,
+        "take": false,
+        "reasons": [
+          "session = Asia / overnight: won 20 of 92 weighted trades (23%)",
+          "volatility = low: won 52 of 142 weighted trades (37%)",
+          "vs_24h_move = against: won 57 of 151 weighted trades (38%)"
+        ]
+      },
+      "issue": 47
+    },
+    {
+      "id": "2026-12-13T22:20:00-05:00",
+      "entry_time": "2026-12-13 22:20:00-05:00",
+      "dir": -1,
+      "entry": 7107.75,
+      "stop": 7117.75,
+      "target": 7095.75,
+      "features": {
+        "direction": "short",
+        "session": "Asia / overnight",
+        "weekday": "Sun",
+        "gap_size": "large",
+        "volatility": "low",
+        "entry_stretch": "extended",
+        "vs_24h_move": "against"
+      },
+      "taken": true,
+      "assessment": {
+        "win_prob": 0.224,
+        "breakeven": 0.455,
+        "take": false,
+        "reasons": [
+          "session = Asia / overnight: won 20 of 92 weighted trades (23%)",
+          "volatility = low: won 52 of 142 weighted trades (37%)",
+          "vs_24h_move = against: won 57 of 151 weighted trades (38%)"
+        ]
+      },
+      "issue": 48
     }
   ],
   "closed": [
