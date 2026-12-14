@@ -1,7 +1,7 @@
-# US500 live — Mon Dec 14 05:30:11 ET
+# US500 live — Mon Dec 14 05:45:11 ET
 
-**Price 7093.0**
- · London / pre-market · feed: Yahoo Finance (delayed fallback) · last tick Mon Dec 14 05:20:00 ET
+**Price 7142.8**
+ · London / pre-market · feed: Yahoo Finance (delayed fallback) · last tick Mon Dec 14 05:35:00 ET
 
 4H structure: **bearish** · settings: target 12, stop 10 (your defaults (no proven edge yet)) · mistake filter OFF
 
@@ -11,7 +11,7 @@
 
 | Where | Type | Zone | Distance |
 |---|---|---|---|
-| above | bear | 7094.0 – 7180.0 | 1.0 pts |
+| inside | bear | 7094.0 – 7180.0 | 0.0 pts |
 
 ## Signals in the last 24 hours
 
@@ -33,18 +33,16 @@
 - Mon Dec 14 05:20:00 ET: SHORT @ 7101.2
 - Mon Dec 14 05:25:00 ET: SHORT @ 7097.2
 
-## Open paper trades
-
-- SHORT @ 7101.2, stop 7111.2, target 7089.2 (taken)
-- SHORT @ 7097.2, stop 7107.2, target 7085.2 (taken)
-
 ## Forward test (live paper trades)
 
-- Every signal: 76 trades, -78.0 pts, win rate 40%
-- Signals the agent chose to take: 59 trades, -148.0 pts, win rate 32%
+- Every signal: 78 trades, -54.0 pts, win rate 41%
+- Signals the agent chose to take: 61 trades, -124.0 pts, win rate 34%
 
 ## Recent events
 
+- Mon Dec 14 05:41:16 ET — No new price for 120s (quiet market, holiday, or feed problem)
+- Mon Dec 14 05:33:30 ET — Paper trade closed +12.0 pts (win)
+- Mon Dec 14 05:31:14 ET — Paper trade closed +12.0 pts (win)
 - Mon Dec 14 05:29:31 ET — Paper trade closed +12.0 pts (win)
 - Mon Dec 14 05:29:30 ET — Paper trade closed +12.0 pts (win)
 - Mon Dec 14 05:29:28 ET — Paper trade closed +12.0 pts (win)
@@ -57,9 +55,6 @@
 - Mon Dec 14 05:19:12 ET — SHORT signal @ 7107.0 (taken)
 - Mon Dec 14 05:09:12 ET — SHORT signal @ 7106.5 (taken)
 - Mon Dec 14 05:04:12 ET — SHORT signal @ 7106.8 (taken)
-- Mon Dec 14 04:54:42 ET — Watch: price below 5m swing low 7108.0; short triggers if this 5m candle closes below it
-- Mon Dec 14 04:45:56 ET — No new price for 120s (quiet market, holiday, or feed problem)
-- Mon Dec 14 04:45:56 ET — Price tapped bearish 4H FVG 7094.0–7180.0
 
 [Nightly report](daily-latest.md) · [Backtest](backtest.md) · [Lessons](../state/lessons.md) · [TradingView chart](https://www.tradingview.com/chart/M4XmmecI/?symbol=PEPPERSTONE%3AUS500)
 
