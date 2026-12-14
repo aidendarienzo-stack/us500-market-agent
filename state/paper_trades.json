@@ -57,6 +57,35 @@
         ]
       },
       "issue": 63
+    },
+    {
+      "id": "2026-12-14T07:40:00-05:00",
+      "entry_time": "2026-12-14 07:40:00-05:00",
+      "dir": -1,
+      "entry": 7144.5,
+      "stop": 7154.5,
+      "target": 7132.5,
+      "features": {
+        "direction": "short",
+        "session": "London / pre-market",
+        "weekday": "Mon",
+        "gap_size": "large",
+        "volatility": "low",
+        "entry_stretch": "near level",
+        "vs_24h_move": "against"
+      },
+      "taken": true,
+      "assessment": {
+        "win_prob": 0.671,
+        "breakeven": 0.455,
+        "take": true,
+        "reasons": [
+          "session = London / pre-market: won 49 of 88 weighted trades (55%)",
+          "weekday = Mon: won 62 of 121 weighted trades (51%)",
+          "direction = short: won 92 of 198 weighted trades (46%)"
+        ]
+      },
+      "issue": 64
     }
   ],
   "closed": [
