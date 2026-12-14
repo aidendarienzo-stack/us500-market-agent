@@ -1,11 +1,11 @@
-# US500 live — Mon Dec 14 08:45:13 ET
+# US500 live — Mon Dec 14 09:00:13 ET
 
-**Price 7148.0**
- · London / pre-market · feed: Yahoo Finance (delayed fallback) · last tick Mon Dec 14 08:36:00 ET
+**Price 7158.5**
+ · London / pre-market · feed: Yahoo Finance (delayed fallback) · last tick Mon Dec 14 08:51:00 ET
 
 4H structure: **bearish** · settings: target 12, stop 10 (your defaults (no proven edge yet)) · mistake filter OFF
 
-- **SHORT setup armed** since Mon Dec 14 08:35:00 ET after tapping FVG 7094.0–7180.0
+- **SHORT setup armed** since Mon Dec 14 08:50:00 ET after tapping FVG 7094.0–7180.0
 - Last 5m swing high 7150.8 · swing low 7140.2
 
 ## Unfilled 4H fair value gaps
@@ -40,22 +40,19 @@
 - Mon Dec 14 08:30:00 ET: SHORT @ 7143.2
 - Mon Dec 14 08:35:00 ET: SHORT @ 7143.8
 
-## Open paper trades
-
-- SHORT @ 7145.8, stop 7155.8, target 7133.8 (taken)
-- SHORT @ 7146.8, stop 7156.8, target 7134.8 (taken)
-- SHORT @ 7144.5, stop 7154.5, target 7132.5 (taken)
-- SHORT @ 7140.2, stop 7150.2, target 7128.2 (taken)
-- SHORT @ 7143.2, stop 7153.2, target 7131.2 (taken)
-- SHORT @ 7143.8, stop 7153.8, target 7131.8 (taken)
-
 ## Forward test (live paper trades)
 
-- Every signal: 78 trades, -54.0 pts, win rate 41%
-- Signals the agent chose to take: 61 trades, -124.0 pts, win rate 34%
+- Every signal: 84 trades, -114.0 pts, win rate 38%
+- Signals the agent chose to take: 67 trades, -184.0 pts, win rate 31%
 
 ## Recent events
 
+- Mon Dec 14 08:59:20 ET — Paper trade closed -10.0 pts (LOSS) - logged as a mistake to learn from
+- Mon Dec 14 08:58:49 ET — Paper trade closed -10.0 pts (LOSS) - logged as a mistake to learn from
+- Mon Dec 14 08:57:48 ET — Paper trade closed -10.0 pts (LOSS) - logged as a mistake to learn from
+- Mon Dec 14 08:57:33 ET — Paper trade closed -10.0 pts (LOSS) - logged as a mistake to learn from
+- Mon Dec 14 08:54:32 ET — Paper trade closed -10.0 pts (LOSS) - logged as a mistake to learn from
+- Mon Dec 14 08:52:02 ET — Paper trade closed -10.0 pts (LOSS) - logged as a mistake to learn from
 - Mon Dec 14 08:39:17 ET — SHORT signal @ 7143.8 (taken)
 - Mon Dec 14 08:34:17 ET — SHORT signal @ 7143.2 (taken)
 - Mon Dec 14 08:29:17 ET — SHORT signal @ 7140.2 (taken)
@@ -65,12 +62,6 @@
 - Mon Dec 14 07:24:16 ET — SHORT signal @ 7146.8 (taken)
 - Mon Dec 14 07:19:01 ET — SHORT signal @ 7145.8 (taken)
 - Mon Dec 14 07:16:01 ET — Watch: price below 5m swing low 7149.5; short triggers if this 5m candle closes below it
-- Mon Dec 14 05:41:16 ET — No new price for 120s (quiet market, holiday, or feed problem)
-- Mon Dec 14 05:33:30 ET — Paper trade closed +12.0 pts (win)
-- Mon Dec 14 05:31:14 ET — Paper trade closed +12.0 pts (win)
-- Mon Dec 14 05:29:31 ET — Paper trade closed +12.0 pts (win)
-- Mon Dec 14 05:29:30 ET — Paper trade closed +12.0 pts (win)
-- Mon Dec 14 05:29:28 ET — Paper trade closed +12.0 pts (win)
 
 [Nightly report](daily-latest.md) · [Backtest](backtest.md) · [Lessons](../state/lessons.md) · [TradingView chart](https://www.tradingview.com/chart/M4XmmecI/?symbol=PEPPERSTONE%3AUS500)
 

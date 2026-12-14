@@ -92,11 +92,11 @@
   "live": {
     "__all__": {
       "w": 32.0,
-      "n": 78.0
+      "n": 84.0
     },
     "direction=short": {
       "w": 25.0,
-      "n": 54.0
+      "n": 60.0
     },
     "session=New York cash session": {
       "w": 14.0,
@@ -104,11 +104,11 @@
     },
     "weekday=Mon": {
       "w": 18.0,
-      "n": 33.0
+      "n": 39.0
     },
     "gap_size=large": {
       "w": 31.0,
-      "n": 73.0
+      "n": 79.0
     },
     "volatility=high": {
       "w": 2.0,
@@ -116,19 +116,19 @@
     },
     "entry_stretch=near level": {
       "w": 11.0,
-      "n": 26.0
+      "n": 29.0
     },
     "vs_24h_move=against": {
       "w": 24.0,
-      "n": 60.0
+      "n": 66.0
     },
     "entry_stretch=extended": {
       "w": 21.0,
-      "n": 52.0
+      "n": 55.0
     },
     "volatility=normal": {
       "w": 5.0,
-      "n": 13.0
+      "n": 14.0
     },
     "session=Asia / overnight": {
       "w": 4.0,
@@ -144,7 +144,7 @@
     },
     "volatility=low": {
       "w": 25.0,
-      "n": 62.0
+      "n": 67.0
     },
     "weekday=Wed": {
       "w": 1.0,
@@ -152,7 +152,7 @@
     },
     "session=London / pre-market": {
       "w": 14.0,
-      "n": 24.0
+      "n": 30.0
     },
     "vs_24h_move=with": {
       "w": 8.0,
@@ -1366,6 +1366,162 @@
           "session = Asia / overnight: won 11 of 68 weighted trades (18%)",
           "volatility = low: won 43 of 118 weighted trades (37%)",
           "vs_24h_move = against: won 48 of 127 weighted trades (38%)"
+        ]
+      },
+      "lesson": null
+    },
+    {
+      "entry_time": "2026-12-14 08:25:00-05:00",
+      "direction": "short",
+      "entry": 7140.25,
+      "pnl": -10.0,
+      "conditions": {
+        "direction": "short",
+        "session": "London / pre-market",
+        "weekday": "Mon",
+        "gap_size": "large",
+        "volatility": "low",
+        "entry_stretch": "extended",
+        "vs_24h_move": "against"
+      },
+      "agent_estimate": {
+        "win_prob": 0.665,
+        "breakeven": 0.455,
+        "take": true,
+        "reasons": [
+          "session = London / pre-market: won 49 of 88 weighted trades (55%)",
+          "weekday = Mon: won 62 of 121 weighted trades (51%)",
+          "direction = short: won 92 of 198 weighted trades (46%)"
+        ]
+      },
+      "lesson": null
+    },
+    {
+      "entry_time": "2026-12-14 08:30:00-05:00",
+      "direction": "short",
+      "entry": 7143.25,
+      "pnl": -10.0,
+      "conditions": {
+        "direction": "short",
+        "session": "London / pre-market",
+        "weekday": "Mon",
+        "gap_size": "large",
+        "volatility": "low",
+        "entry_stretch": "near level",
+        "vs_24h_move": "against"
+      },
+      "agent_estimate": {
+        "win_prob": 0.671,
+        "breakeven": 0.455,
+        "take": true,
+        "reasons": [
+          "session = London / pre-market: won 49 of 88 weighted trades (55%)",
+          "weekday = Mon: won 62 of 121 weighted trades (51%)",
+          "direction = short: won 92 of 198 weighted trades (46%)"
+        ]
+      },
+      "lesson": null
+    },
+    {
+      "entry_time": "2026-12-14 08:35:00-05:00",
+      "direction": "short",
+      "entry": 7143.75,
+      "pnl": -10.0,
+      "conditions": {
+        "direction": "short",
+        "session": "London / pre-market",
+        "weekday": "Mon",
+        "gap_size": "large",
+        "volatility": "low",
+        "entry_stretch": "near level",
+        "vs_24h_move": "against"
+      },
+      "agent_estimate": {
+        "win_prob": 0.671,
+        "breakeven": 0.455,
+        "take": true,
+        "reasons": [
+          "session = London / pre-market: won 49 of 88 weighted trades (55%)",
+          "weekday = Mon: won 62 of 121 weighted trades (51%)",
+          "direction = short: won 92 of 198 weighted trades (46%)"
+        ]
+      },
+      "lesson": null
+    },
+    {
+      "entry_time": "2026-12-14 07:40:00-05:00",
+      "direction": "short",
+      "entry": 7144.5,
+      "pnl": -10.0,
+      "conditions": {
+        "direction": "short",
+        "session": "London / pre-market",
+        "weekday": "Mon",
+        "gap_size": "large",
+        "volatility": "low",
+        "entry_stretch": "near level",
+        "vs_24h_move": "against"
+      },
+      "agent_estimate": {
+        "win_prob": 0.671,
+        "breakeven": 0.455,
+        "take": true,
+        "reasons": [
+          "session = London / pre-market: won 49 of 88 weighted trades (55%)",
+          "weekday = Mon: won 62 of 121 weighted trades (51%)",
+          "direction = short: won 92 of 198 weighted trades (46%)"
+        ]
+      },
+      "lesson": null
+    },
+    {
+      "entry_time": "2026-12-14 07:15:00-05:00",
+      "direction": "short",
+      "entry": 7145.75,
+      "pnl": -10.0,
+      "conditions": {
+        "direction": "short",
+        "session": "London / pre-market",
+        "weekday": "Mon",
+        "gap_size": "large",
+        "volatility": "normal",
+        "entry_stretch": "extended",
+        "vs_24h_move": "against"
+      },
+      "agent_estimate": {
+        "win_prob": 0.668,
+        "breakeven": 0.455,
+        "take": true,
+        "reasons": [
+          "session = London / pre-market: won 49 of 88 weighted trades (55%)",
+          "weekday = Mon: won 62 of 121 weighted trades (51%)",
+          "direction = short: won 92 of 198 weighted trades (46%)"
+        ]
+      },
+      "lesson": null
+    },
+    {
+      "entry_time": "2026-12-14 07:20:00-05:00",
+      "direction": "short",
+      "entry": 7146.75,
+      "pnl": -10.0,
+      "conditions": {
+        "direction": "short",
+        "session": "London / pre-market",
+        "weekday": "Mon",
+        "gap_size": "large",
+        "volatility": "low",
+        "entry_stretch": "extended",
+        "vs_24h_move": "against"
+      },
+      "agent_estimate": {
+        "win_prob": 0.665,
+        "breakeven": 0.455,
+        "take": true,
+        "reasons": [
+          "session = London / pre-market: won 49 of 88 weighted trades (55%)",
+          "weekday = Mon: won 62 of 121 weighted trades (51%)",
+          "direction = short: won 92 of 198 weighted trades (46%)"
         ]
       },
       "lesson": null
