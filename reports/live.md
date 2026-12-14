@@ -1,17 +1,17 @@
-# US500 live — Mon Dec 14 11:00:54 ET
+# US500 live — Mon Dec 14 11:15:54 ET
 
-**Price 7160.2**
- · New York cash session · feed: Yahoo Finance (delayed fallback) · last tick Mon Dec 14 10:51:00 ET
+**Price 7162.5**
+ · New York cash session · feed: Yahoo Finance (delayed fallback) · last tick Mon Dec 14 11:06:00 ET
 
 4H structure: **bearish** · settings: target 12, stop 10 (your defaults (no proven edge yet)) · mistake filter OFF
 
-- Last 5m swing high 7183.8 · swing low 7168.5
+- Last 5m swing high 7173.8 · swing low 7168.5
 
 ## Unfilled 4H fair value gaps
 
 | Where | Type | Zone | Distance |
 |---|---|---|---|
-| below | bull | 7118.5 – 7138.5 | 21.8 pts |
+| below | bull | 7118.5 – 7138.5 | 24.0 pts |
 
 ## Signals in the last 24 hours
 
@@ -32,17 +32,14 @@
 - Mon Dec 14 08:20:00 ET: SHORT @ 7141.5
 - Mon Dec 14 10:55:00 ET: SHORT @ 7168.0
 
-## Open paper trades
-
-- SHORT @ 7168.0, stop 7178.0, target 7156.0 (taken)
-
 ## Forward test (live paper trades)
 
-- Every signal: 85 trades, -124.0 pts, win rate 38%
-- Signals the agent chose to take: 68 trades, -194.0 pts, win rate 31%
+- Every signal: 86 trades, -112.0 pts, win rate 38%
+- Signals the agent chose to take: 69 trades, -182.0 pts, win rate 32%
 
 ## Recent events
 
+- Mon Dec 14 11:03:56 ET — Paper trade closed +12.0 pts (win)
 - Mon Dec 14 10:59:11 ET — SHORT signal @ 7168.0 (taken)
 - Mon Dec 14 10:48:40 ET — Watch: price below 5m swing low 7168.5; short triggers if this 5m candle closes below it
 - Mon Dec 14 10:31:25 ET — No new price for 120s (quiet market, holiday, or feed problem)
