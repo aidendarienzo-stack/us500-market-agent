@@ -1,18 +1,18 @@
-# US500 live — Tue Dec 15 09:33:06 ET
+# US500 live — Tue Dec 15 09:41:45 ET
 
-**Price 7099.5**
- · New York cash session · feed: Yahoo Finance (delayed fallback) · last tick Tue Dec 15 09:23:00 ET
+**Price 7088.5**
+ · New York cash session · feed: Yahoo Finance (delayed fallback) · last tick Tue Dec 15 09:32:00 ET
 
 4H structure: **bullish** · settings: target 12, stop 10 (your defaults (no proven edge yet)) · mistake filter OFF
 
-- **SHORT setup armed** since Tue Dec 15 08:20:00 ET after tapping FVG 7110.8–7138.5
-- Last 5m swing high 7097.2 · swing low 7088.0
+- **SHORT setup armed** since Tue Dec 15 08:25:00 ET after tapping FVG 7110.8–7138.5
+- Last 5m swing high 7105.2 · swing low 7086.8
 
 ## Unfilled 4H fair value gaps
 
 | Where | Type | Zone | Distance |
 |---|---|---|---|
-| above | bear | 7110.8 – 7138.5 | 11.2 pts |
+| above | bear | 7110.8 – 7138.5 | 22.2 pts |
 
 ## Signals in the last 24 hours
 
@@ -25,9 +25,7 @@
 
 ## Recent events
 
-- Tue Dec 15 08:41:53 ET — No new price for 120s (quiet market, holiday, or feed problem)
-- Tue Dec 15 07:54:37 ET — Price tapped bearish 4H FVG 7110.8–7138.5
-- Tue Dec 15 03:48:05 ET — No new price for 120s (quiet market, holiday, or feed problem)
+- Tue Dec 15 09:33:42 ET — No new price for 120s (quiet market, holiday, or feed problem)
 
 [Nightly report](daily-latest.md) · [Backtest](backtest.md) · [Lessons](../state/lessons.md) · [TradingView chart](https://www.tradingview.com/chart/M4XmmecI/?symbol=PEPPERSTONE%3AUS500)
 
