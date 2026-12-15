@@ -1,12 +1,12 @@
-# US500 live — Tue Dec 15 05:01:16 ET
+# US500 live — Tue Dec 15 05:16:16 ET
 
 **Price 7096.0**
- · London / pre-market · feed: Yahoo Finance (delayed fallback) · last tick Tue Dec 15 04:52:00 ET
+ · London / pre-market · feed: Yahoo Finance (delayed fallback) · last tick Tue Dec 15 05:07:00 ET
 
 4H structure: **bullish** · settings: target 12, stop 10 (your defaults (no proven edge yet)) · mistake filter OFF
 
 - **SHORT setup armed** since Tue Dec 15 03:05:00 ET after tapping FVG 7110.8–7138.5
-- Last 5m swing high 7097.0 · swing low 7096.5
+- Last 5m swing high 7097.0 · swing low 7090.8
 
 ## Unfilled 4H fair value gaps
 
@@ -16,7 +16,6 @@
 
 ## Signals in the last 24 hours
 
-- Mon Dec 14 05:15:00 ET: SHORT @ 7100.5
 - Mon Dec 14 05:20:00 ET: SHORT @ 7092.5
 - Mon Dec 14 08:20:00 ET: SHORT @ 7141.5
 - Mon Dec 14 10:50:00 ET: SHORT @ 7161.8
