@@ -1,6 +1,6 @@
-# US500 nightly report - session 2026-12-14
+# US500 nightly report - session 2026-12-15
 
-Close **7078.8** · 4H structure **bearish** · VIX 24.61 · Sector breadth 18% above 50-day
+Close **6967.0** · 4H structure **range** · VIX 25.40 · Sector breadth 18% above 50-day
 
 ## Did the agent learn from its mistakes?
 
@@ -15,8 +15,8 @@ If the second row beats the first, skipping its past losing conditions is workin
 
 | | Trades | Win rate | Total pts | Avg pts | Profit factor | Max DD |
 |---|---|---|---|---|---|---|
-| All signals | 33 | 42% | -12.0 | -0.36 | 0.92 | 90.0 |
-| After skipping losing conditions | 11 | 18% | -52.0 | -4.73 | 0.28 | 62.0 |
+| All signals | 28 | 36% | -44.0 | -1.57 | 0.69 | 90.0 |
+| After skipping losing conditions | 17 | 24% | -64.0 | -3.76 | 0.38 | 86.0 |
 
 Mistake filter is **OFF** for live alerts (it has not proven it helps yet, so every signal is alerted).
 
@@ -29,7 +29,7 @@ Mistake filter is **OFF** for live alerts (it has not proven it helps yet, so ev
 | gap_size = medium | 30% | 31.0 |
 | weekday = Wed | 32% | 26.0 |
 | direction = long | 33% | 96.0 |
-| volatility = low | 37% | 215.0 |
+| volatility = low | 37% | 216.0 |
 
 **Latest losing trades (post-mortems)**
 
@@ -41,25 +41,25 @@ Mistake filter is **OFF** for live alerts (it has not proven it helps yet, so ev
 
 ## Daily bias model
 
-- Call for the session after 2026-12-11: **DOWN** → actual -5.5 pts → **correct**
-- Next session call: **DOWN** (confidence 0.36)
-- Track record: 40% correct over 15 calls (last 30: 40%); 'always up' would have scored 53%
+- Call for the session after 2026-12-14: **DOWN** → actual -111.8 pts → **correct**
+- Next session call: **DOWN** (confidence 0.20)
+- Track record: 44% correct over 16 calls (last 30: 44%); 'always up' would have scored 50%
 
 | Signal | Today | Learned weight | Hit rate |
 |---|---|---|---|
-| trend_50 | -1.00 | +0.88 | 47% of 15 |
-| trend_200 | +1.00 | +0.93 | 53% of 15 |
-| momentum_20d | -1.00 | +0.34 | 47% of 15 |
-| rsi | -0.27 | -0.04 | 47% of 15 |
-| last_day | +0.14 | -0.03 | 47% of 15 |
-| structure_4h | -1.00 | +0.91 | 60% of 10 |
+| trend_50 | -1.00 | +0.89 | 50% of 16 |
+| trend_200 | +1.00 | +0.91 | 50% of 16 |
+| momentum_20d | -1.00 | +0.35 | 50% of 16 |
+| rsi | -0.35 | -0.04 | 50% of 16 |
+| last_day | -0.35 | -0.03 | 44% of 16 |
+| structure_4h | +0.00 | +0.93 | 64% of 11 |
 | fvg_position | +0.00 | +0.47 | 25% of 4 |
-| vix_change_5d | -0.29 | +0.35 | 53% of 15 |
-| breadth | -0.64 | +0.49 | 60% of 15 |
+| vix_change_5d | -0.82 | +0.36 | 56% of 16 |
+| breadth | -0.64 | +0.50 | 62% of 16 |
 
 ## Strategy backtest
 
-Best settings on older data: target **10**, stop **8**, 5m swing 3. On newer unseen data: 33 trades, -12.0 pts. **No proven edge on unseen data yet** - alerts use your default 12/10.
+Best settings on older data: target **10**, stop **8**, 5m swing 3. On newer unseen data: 28 trades, -44.0 pts. **No proven edge on unseen data yet** - alerts use your default 12/10.
 Full grid: [backtest.md](../backtest.md)
 
 [Open your TradingView chart](https://www.tradingview.com/chart/M4XmmecI/?symbol=PEPPERSTONE%3AUS500) · Research only, not financial advice.

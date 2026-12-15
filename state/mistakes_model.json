@@ -20,9 +20,9 @@
       "w": 6.0,
       "n": 16.0
     },
-    "volatility=normal": {
-      "w": 15.0,
-      "n": 33.0
+    "volatility=low": {
+      "w": 4.0,
+      "n": 12.0
     },
     "entry_stretch=near level": {
       "w": 18.0,
@@ -40,13 +40,13 @@
       "w": 22.0,
       "n": 46.0
     },
-    "volatility=low": {
-      "w": 4.0,
-      "n": 11.0
-    },
     "entry_stretch=extended": {
       "w": 12.0,
       "n": 23.0
+    },
+    "volatility=normal": {
+      "w": 15.0,
+      "n": 32.0
     },
     "vs_24h_move=against": {
       "w": 15.0,
