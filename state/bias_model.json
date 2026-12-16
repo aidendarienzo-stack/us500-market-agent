@@ -1,18 +1,18 @@
 {
   "weights": {
-    "trend_50": 0.8875,
-    "trend_200": 0.9125,
-    "momentum_20d": 0.3507,
-    "rsi": -0.0374,
-    "last_day": -0.0306,
+    "trend_50": 0.8375,
+    "trend_200": 0.9625,
+    "momentum_20d": 0.3007,
+    "rsi": -0.0549,
+    "last_day": -0.0483,
     "structure_4h": 0.925,
     "fvg_position": 0.4688,
-    "vix_change_5d": 0.3577,
-    "breadth": 0.497
+    "vix_change_5d": 0.3168,
+    "breadth": 0.4652
   },
-  "resolved": 16,
+  "resolved": 17,
   "correct": 7,
-  "baseline_correct": 8,
+  "baseline_correct": 9,
   "recent": [
     1,
     1,
@@ -29,27 +29,28 @@
     1,
     0,
     1,
-    1
+    1,
+    0
   ],
   "signal_stats": {
     "trend_50": {
-      "n": 16,
+      "n": 17,
       "hits": 8
     },
     "trend_200": {
-      "n": 16,
-      "hits": 8
+      "n": 17,
+      "hits": 9
     },
     "momentum_20d": {
-      "n": 16,
+      "n": 17,
       "hits": 8
     },
     "rsi": {
-      "n": 16,
+      "n": 17,
       "hits": 8
     },
     "last_day": {
-      "n": 16,
+      "n": 17,
       "hits": 7
     },
     "structure_4h": {
@@ -61,11 +62,11 @@
       "hits": 1
     },
     "vix_change_5d": {
-      "n": 16,
+      "n": 17,
       "hits": 9
     },
     "breadth": {
-      "n": 16,
+      "n": 17,
       "hits": 10
     }
   },
@@ -165,6 +166,19 @@
       "date": "2026-12-11",
       "predicted": "down",
       "actual_change": 45.25,
+      "misleading_signals": [
+        "trend_50",
+        "momentum_20d",
+        "rsi",
+        "last_day",
+        "vix_change_5d",
+        "breadth"
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "predicted": "down",
+      "actual_change": 74.75,
       "misleading_signals": [
         "trend_50",
         "momentum_20d",

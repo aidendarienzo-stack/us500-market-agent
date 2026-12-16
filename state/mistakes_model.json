@@ -1,72 +1,64 @@
 {
   "backtest": {
     "__all__": {
-      "w": 30.0,
-      "n": 65.0
+      "w": 31.0,
+      "n": 63.0
     },
     "direction=short": {
-      "w": 20.0,
-      "n": 41.0
+      "w": 21.0,
+      "n": 39.0
     },
     "session=Asia / overnight": {
       "w": 8.0,
-      "n": 21.0
+      "n": 18.0
     },
-    "weekday=Thu": {
-      "w": 3.0,
-      "n": 5.0
-    },
-    "gap_size=medium": {
+    "weekday=Wed": {
       "w": 6.0,
-      "n": 16.0
-    },
-    "volatility=low": {
-      "w": 4.0,
-      "n": 12.0
-    },
-    "entry_stretch=near level": {
-      "w": 18.0,
-      "n": 42.0
-    },
-    "vs_24h_move=with": {
-      "w": 15.0,
-      "n": 35.0
-    },
-    "weekday=Fri": {
-      "w": 3.0,
-      "n": 10.0
+      "n": 9.0
     },
     "gap_size=large": {
       "w": 22.0,
-      "n": 46.0
+      "n": 44.0
+    },
+    "volatility=low": {
+      "w": 4.0,
+      "n": 10.0
     },
     "entry_stretch=extended": {
       "w": 12.0,
-      "n": 23.0
-    },
-    "volatility=normal": {
-      "w": 15.0,
-      "n": 32.0
+      "n": 22.0
     },
     "vs_24h_move=against": {
-      "w": 15.0,
+      "w": 16.0,
       "n": 30.0
-    },
-    "weekday=Wed": {
-      "w": 5.0,
-      "n": 8.0
     },
     "session=London / pre-market": {
       "w": 9.0,
       "n": 19.0
+    },
+    "gap_size=medium": {
+      "w": 7.0,
+      "n": 16.0
+    },
+    "volatility=normal": {
+      "w": 15.0,
+      "n": 31.0
+    },
+    "entry_stretch=near level": {
+      "w": 19.0,
+      "n": 41.0
     },
     "gap_size=small": {
       "w": 2.0,
       "n": 3.0
     },
     "volatility=high": {
-      "w": 11.0,
-      "n": 21.0
+      "w": 12.0,
+      "n": 22.0
+    },
+    "vs_24h_move=with": {
+      "w": 15.0,
+      "n": 33.0
     },
     "weekday=Sun": {
       "w": 1.0,
@@ -77,8 +69,8 @@
       "n": 27.0
     },
     "session=New York cash session": {
-      "w": 13.0,
-      "n": 25.0
+      "w": 14.0,
+      "n": 26.0
     },
     "direction=long": {
       "w": 10.0,
@@ -87,6 +79,14 @@
     "weekday=Tue": {
       "w": 7.0,
       "n": 13.0
+    },
+    "weekday=Thu": {
+      "w": 3.0,
+      "n": 4.0
+    },
+    "weekday=Fri": {
+      "w": 3.0,
+      "n": 8.0
     }
   },
   "live": {
