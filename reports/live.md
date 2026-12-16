@@ -1,7 +1,7 @@
-# US500 live — Wed Dec 16 11:19:53 ET
+# US500 live — Wed Dec 16 11:34:53 ET
 
-**Price 6958.5**
- · New York cash session · feed: Yahoo Finance (delayed fallback) · last tick Wed Dec 16 11:10:00 ET
+**Price 6964.8**
+ · New York cash session · feed: Yahoo Finance (delayed fallback) · last tick Wed Dec 16 11:25:00 ET
 
 4H structure: **bearish** · settings: target 12, stop 10 (your defaults (no proven edge yet)) · mistake filter OFF
 
@@ -12,9 +12,9 @@
 
 | Where | Type | Zone | Distance |
 |---|---|---|---|
-| above | bear | 7022.8 – 7050.2 | 64.2 pts |
-| above | bear | 7063.0 – 7077.2 | 104.5 pts |
-| above | bear | 7110.8 – 7138.5 | 152.2 pts |
+| above | bear | 7022.8 – 7050.2 | 58.0 pts |
+| above | bear | 7063.0 – 7077.2 | 98.2 pts |
+| above | bear | 7110.8 – 7138.5 | 146.0 pts |
 
 ## Signals in the last 24 hours
 
