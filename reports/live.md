@@ -1,20 +1,20 @@
-# US500 live — Thu Dec 17 07:37:41 ET
+# US500 live — Thu Dec 17 07:52:39 ET
 
-**Price 7126.2**
- · London / pre-market · feed: Yahoo Finance (delayed fallback) · last tick Thu Dec 17 07:28:00 ET
+**Price 7124.5**
+ · London / pre-market · feed: Yahoo Finance (delayed fallback) · last tick Thu Dec 17 07:43:00 ET
 
 4H structure: **range** · settings: target 12, stop 10 (your defaults (no proven edge yet)) · mistake filter OFF
 
-- **SHORT setup armed** since Thu Dec 17 07:25:00 ET after tapping FVG 7110.8–7138.5
-- Last 5m swing high 7124.0 · swing low 7120.2
+- **SHORT setup armed** since Thu Dec 17 07:40:00 ET after tapping FVG 7110.8–7138.5
+- Last 5m swing high 7129.5 · swing low 7117.0
 
 ## Unfilled 4H fair value gaps
 
 | Where | Type | Zone | Distance |
 |---|---|---|---|
 | inside | bear | 7110.8 – 7138.5 | 0.0 pts |
-| below | bull | 7056.2 – 7062.8 | 63.5 pts |
-| below | bull | 7011.8 – 7019.5 | 106.8 pts |
+| below | bull | 7056.2 – 7062.8 | 61.8 pts |
+| below | bull | 7011.8 – 7019.5 | 105.0 pts |
 
 ## Signals in the last 24 hours
 
@@ -30,8 +30,8 @@
 
 ## Recent events
 
-- Thu Dec 17 04:42:57 ET — Price tapped bearish 4H FVG 7110.8–7138.5
-- Thu Dec 17 01:52:41 ET — No new price for 120s (quiet market, holiday, or feed problem)
+- Thu Dec 17 07:38:18 ET — No new price for 120s (quiet market, holiday, or feed problem)
+- Thu Dec 17 07:38:18 ET — Price tapped bearish 4H FVG 7110.8–7138.5
 
 [Nightly report](daily-latest.md) · [Backtest](backtest.md) · [Lessons](../state/lessons.md) · [TradingView chart](https://www.tradingview.com/chart/M4XmmecI/?symbol=PEPPERSTONE%3AUS500)
 
