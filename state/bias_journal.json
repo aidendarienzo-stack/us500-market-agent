@@ -425,6 +425,30 @@
     "score": -0.371,
     "prediction": -1,
     "confidence": 0.371,
+    "outcome": 1,
+    "outcome_date": "2026-12-17",
+    "outcome_close": 7253.0,
+    "outcome_change": 211.25,
+    "correct": false
+  },
+  {
+    "base_date": "2026-12-17",
+    "base_close": 7253.0,
+    "made_at": "2026-12-17 22:00:04.288351+00:00",
+    "signals": {
+      "trend_50": -1.0,
+      "trend_200": 1.0,
+      "momentum_20d": -0.238,
+      "rsi": -0.013,
+      "last_day": 1.0,
+      "structure_4h": 0.0,
+      "fvg_position": 0.0,
+      "vix_change_5d": 1.0,
+      "breadth": -0.636
+    },
+    "score": 0.041,
+    "prediction": 1,
+    "confidence": 0.041,
     "outcome": null
   }
 ]
