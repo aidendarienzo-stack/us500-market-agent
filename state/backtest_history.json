@@ -815,5 +815,48 @@
         "max_dd_pts": 72.0
       }
     }
+  },
+  {
+    "date": "2026-12-18",
+    "best": {
+      "swing_5m": 3,
+      "target": 10,
+      "stop": 8
+    },
+    "in_sample": {
+      "trades": 39,
+      "win_rate": 0.538,
+      "total_pts": 66.0,
+      "avg_pts": 1.69,
+      "profit_factor": 1.46,
+      "max_dd_pts": 24.0
+    },
+    "out_of_sample": {
+      "trades": 26,
+      "win_rate": 0.462,
+      "total_pts": 8.0,
+      "avg_pts": 0.31,
+      "profit_factor": 1.07,
+      "max_dd_pts": 70.0
+    },
+    "edge": true,
+    "filter_test": {
+      "unfiltered": {
+        "trades": 27,
+        "win_rate": 0.444,
+        "total_pts": 0.0,
+        "avg_pts": 0.0,
+        "profit_factor": 1.0,
+        "max_dd_pts": 76.0
+      },
+      "filtered": {
+        "trades": 20,
+        "win_rate": 0.3,
+        "total_pts": -52.0,
+        "avg_pts": -2.6,
+        "profit_factor": 0.54,
+        "max_dd_pts": 78.0
+      }
+    }
   }
 ]

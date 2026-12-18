@@ -1,18 +1,18 @@
 {
   "weights": {
-    "trend_50": 0.7875,
-    "trend_200": 1.0125,
-    "momentum_20d": 0.2576,
-    "rsi": -0.0658,
-    "last_day": 0.0017,
+    "trend_50": 0.775,
+    "trend_200": 1.025,
+    "momentum_20d": 0.2546,
+    "rsi": -0.066,
+    "last_day": 0.0142,
     "structure_4h": 0.875,
     "fvg_position": 0.4688,
-    "vix_change_5d": 0.2802,
-    "breadth": 0.4334
+    "vix_change_5d": 0.2927,
+    "breadth": 0.4254
   },
-  "resolved": 18,
-  "correct": 7,
-  "baseline_correct": 10,
+  "resolved": 19,
+  "correct": 8,
+  "baseline_correct": 11,
   "recent": [
     1,
     1,
@@ -31,28 +31,29 @@
     1,
     1,
     0,
-    0
+    0,
+    1
   ],
   "signal_stats": {
     "trend_50": {
-      "n": 18,
+      "n": 19,
       "hits": 8
     },
     "trend_200": {
-      "n": 18,
-      "hits": 10
+      "n": 19,
+      "hits": 11
     },
     "momentum_20d": {
-      "n": 18,
+      "n": 19,
       "hits": 8
     },
     "rsi": {
-      "n": 18,
+      "n": 19,
       "hits": 8
     },
     "last_day": {
-      "n": 18,
-      "hits": 8
+      "n": 19,
+      "hits": 9
     },
     "structure_4h": {
       "n": 12,
@@ -63,11 +64,11 @@
       "hits": 1
     },
     "vix_change_5d": {
-      "n": 18,
-      "hits": 9
+      "n": 19,
+      "hits": 10
     },
     "breadth": {
-      "n": 18,
+      "n": 19,
       "hits": 10
     }
   },
