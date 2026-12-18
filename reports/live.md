@@ -1,39 +1,42 @@
-# US500 live — Fri Dec 18 04:22:15 ET
+# US500 live — Fri Dec 18 04:37:15 ET
 
-**Price 7234.0**
- · London / pre-market · feed: Yahoo Finance (delayed fallback) · last tick Fri Dec 18 04:13:00 ET
+**Price 7249.8**
+ · London / pre-market · feed: Yahoo Finance (delayed fallback) · last tick Fri Dec 18 04:28:00 ET
 
 4H structure: **bullish** · settings: target 12, stop 10 (your defaults (no proven edge yet)) · mistake filter OFF
 
-- **LONG setup armed** since Fri Dec 18 04:10:00 ET after tapping FVG 7183.8–7233.2
-- Last 5m swing high 7239.2 · swing low 7228.8
+- Last 5m swing high 7239.2 · swing low 7229.2
 
 ## Unfilled 4H fair value gaps
 
 | Where | Type | Zone | Distance |
 |---|---|---|---|
-| below | bull | 7183.8 – 7233.2 | 0.8 pts |
-| below | bull | 7124.5 – 7174.2 | 59.8 pts |
-| below | bull | 7089.8 – 7100.5 | 133.5 pts |
-| below | bull | 7056.2 – 7062.8 | 171.2 pts |
+| below | bull | 7183.8 – 7233.2 | 16.5 pts |
+| below | bull | 7124.5 – 7174.2 | 75.5 pts |
+| below | bull | 7089.8 – 7100.5 | 149.2 pts |
+| below | bull | 7056.2 – 7062.8 | 187.0 pts |
 
 ## Signals in the last 24 hours
 
 - Fri Dec 18 02:15:00 ET: LONG @ 7231.2
 - Fri Dec 18 03:30:00 ET: LONG @ 7233.2
+- Fri Dec 18 04:25:00 ET: LONG @ 7241.5
 
 ## Open paper trades
 
-- LONG @ 7231.2, stop 7221.2, target 7243.2 (taken)
-- LONG @ 7233.2, stop 7223.2, target 7245.2 (taken)
+- LONG @ 7241.5, stop 7231.5, target 7253.5 (taken)
 
 ## Forward test (live paper trades)
 
-- Every signal: 87 trades, -122.0 pts, win rate 38%
-- Signals the agent chose to take: 70 trades, -192.0 pts, win rate 31%
+- Every signal: 89 trades, -98.0 pts, win rate 39%
+- Signals the agent chose to take: 72 trades, -168.0 pts, win rate 33%
 
 ## Recent events
 
+- Fri Dec 18 04:33:11 ET — Paper trade closed +12.0 pts (win)
+- Fri Dec 18 04:32:41 ET — Paper trade closed +12.0 pts (win)
+- Fri Dec 18 04:29:11 ET — LONG signal @ 7241.5 (taken)
+- Fri Dec 18 04:28:26 ET — Watch: price above 5m swing high 7239.2; long triggers if this 5m candle closes above it
 - Fri Dec 18 03:34:11 ET — LONG signal @ 7233.2 (taken)
 - Fri Dec 18 02:19:10 ET — LONG signal @ 7231.2 (taken)
 - Fri Dec 18 02:18:10 ET — Watch: price above 5m swing high 7229.5; long triggers if this 5m candle closes above it
