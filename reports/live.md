@@ -1,7 +1,7 @@
-# US500 live — Mon Dec 21 17:59:54 ET
+# US500 live — Mon Dec 21 18:00:26 ET
 
 **Price 7417.2**
- · closed · feed: Yahoo Finance (delayed fallback) · last tick Mon Dec 21 16:50:00 ET
+ · Asia / overnight · feed: Yahoo Finance (delayed fallback) · last tick Mon Dec 21 16:50:00 ET
 
 4H structure: **bullish** · settings: target 10, stop 8 (nightly backtest 2026-12-21) · mistake filter OFF
 
