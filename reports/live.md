@@ -1,24 +1,25 @@
-# US500 live — Mon Dec 21 12:14:07 ET
+# US500 live — Mon Dec 21 12:28:48 ET
 
-**Price 7395.2**
- · New York cash session · feed: Yahoo Finance (delayed fallback) · last tick Mon Dec 21 12:04:00 ET
+**Price 7386.8**
+ · New York cash session · feed: Yahoo Finance (delayed fallback) · last tick Mon Dec 21 12:19:00 ET
 
 4H structure: **bullish** · settings: target 10, stop 8 (nightly backtest 2026-12-18) · mistake filter OFF
 
-- Last 5m swing high 7430.8 · swing low 7390.2
+- **LONG setup armed** since Mon Dec 21 12:00:00 ET after tapping FVG 7385.8–7391.0
+- Last 5m swing high 7431.2 · swing low 7386.5
 
 ## Unfilled 4H fair value gaps
 
 | Where | Type | Zone | Distance |
 |---|---|---|---|
-| below | bull | 7385.8 – 7391.0 | 4.2 pts |
-| below | bull | 7292.8 – 7355.8 | 39.5 pts |
-| below | bull | 7251.8 – 7268.0 | 127.2 pts |
-| below | bull | 7183.8 – 7233.2 | 162.0 pts |
+| below | bull | 7292.8 – 7355.8 | 31.0 pts |
+| below | bull | 7251.8 – 7268.0 | 118.8 pts |
+| below | bull | 7183.8 – 7233.2 | 153.5 pts |
+| below | bull | 7124.5 – 7174.2 | 212.5 pts |
 
 ## Signals in the last 24 hours
 
-- Mon Dec 21 11:00:00 ET: LONG @ 7424.5
+- none
 
 ## Forward test (live paper trades)
 
@@ -27,11 +28,8 @@
 
 ## Recent events
 
-- Mon Dec 21 11:23:39 ET — Paper trade closed -8.0 pts (LOSS) - logged as a mistake to learn from
-- Mon Dec 21 11:04:09 ET — LONG signal @ 7424.5 (taken)
-- Mon Dec 21 10:59:24 ET — Watch: price above 5m swing high 7424.2; long triggers if this 5m candle closes above it
-- Mon Dec 21 10:13:54 ET — Price tapped bullish 4H FVG 7385.8–7391.0
-- Mon Dec 21 06:29:07 ET — No new price for 120s (quiet market, holiday, or feed problem)
+- Mon Dec 21 12:19:42 ET — Price tapped bullish 4H FVG 7385.8–7391.0
+- Mon Dec 21 12:14:57 ET — No new price for 120s (quiet market, holiday, or feed problem)
 
 [Nightly report](daily-latest.md) · [Backtest](backtest.md) · [Lessons](../state/lessons.md) · [TradingView chart](https://www.tradingview.com/chart/M4XmmecI/?symbol=PEPPERSTONE%3AUS500)
 
