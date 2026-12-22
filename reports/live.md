@@ -1,26 +1,29 @@
-# US500 live — Tue Dec 22 13:32:22 ET
+# US500 live — Tue Dec 22 13:47:22 ET
 
-**Price 7364.2**
- · New York cash session · feed: Yahoo Finance (delayed fallback) · last tick Tue Dec 22 13:23:00 ET
+**Price 7374.0**
+ · New York cash session · feed: Yahoo Finance (delayed fallback) · last tick Tue Dec 22 13:38:00 ET
 
 4H structure: **bullish** · settings: target 10, stop 8 (nightly backtest 2026-12-21) · mistake filter OFF
 
-- **LONG setup armed** since Tue Dec 22 12:45:00 ET after tapping FVG 7292.8–7355.8
 - Last 5m swing high 7369.0 · swing low 7349.0
 
 ## Unfilled 4H fair value gaps
 
 | Where | Type | Zone | Distance |
 |---|---|---|---|
-| above | bear | 7395.8 – 7402.2 | 31.5 pts |
-| below | bull | 7292.8 – 7355.8 | 8.5 pts |
-| below | bull | 7251.8 – 7268.0 | 96.2 pts |
-| below | bull | 7183.8 – 7233.2 | 131.0 pts |
-| below | bull | 7124.5 – 7174.2 | 190.0 pts |
+| above | bear | 7395.8 – 7402.2 | 21.8 pts |
+| below | bull | 7292.8 – 7355.8 | 18.2 pts |
+| below | bull | 7251.8 – 7268.0 | 106.0 pts |
+| below | bull | 7183.8 – 7233.2 | 140.8 pts |
+| below | bull | 7124.5 – 7174.2 | 199.8 pts |
 
 ## Signals in the last 24 hours
 
-- none
+- Tue Dec 22 13:35:00 ET: LONG @ 7371.5
+
+## Open paper trades
+
+- LONG @ 7371.5, stop 7363.5, target 7381.5 (taken)
 
 ## Forward test (live paper trades)
 
@@ -29,6 +32,8 @@
 
 ## Recent events
 
+- Tue Dec 22 13:39:08 ET — LONG signal @ 7371.5 (taken)
+- Tue Dec 22 13:38:53 ET — Watch: price above 5m swing high 7369.0; long triggers if this 5m candle closes above it
 - Tue Dec 22 12:13:52 ET — Price tapped bullish 4H FVG 7292.8–7355.8
 - Tue Dec 22 11:18:07 ET — No new price for 120s (quiet market, holiday, or feed problem)
 
