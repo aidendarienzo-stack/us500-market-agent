@@ -1,60 +1,48 @@
 {
   "backtest": {
     "__all__": {
-      "w": 32.0,
-      "n": 61.0
+      "w": 31.0,
+      "n": 59.0
     },
     "direction=short": {
-      "w": 19.0,
-      "n": 35.0
-    },
-    "session=Asia / overnight": {
-      "w": 8.0,
-      "n": 17.0
-    },
-    "weekday=Mon": {
-      "w": 11.0,
-      "n": 26.0
-    },
-    "gap_size=large": {
-      "w": 24.0,
-      "n": 44.0
-    },
-    "volatility=low": {
-      "w": 5.0,
-      "n": 10.0
-    },
-    "entry_stretch=extended": {
-      "w": 14.0,
-      "n": 25.0
-    },
-    "vs_24h_move=with": {
-      "w": 15.0,
-      "n": 31.0
-    },
-    "session=London / pre-market": {
-      "w": 9.0,
-      "n": 17.0
-    },
-    "volatility=normal": {
-      "w": 16.0,
-      "n": 31.0
+      "w": 18.0,
+      "n": 32.0
     },
     "session=New York cash session": {
       "w": 15.0,
-      "n": 27.0
+      "n": 26.0
     },
-    "entry_stretch=near level": {
-      "w": 18.0,
-      "n": 36.0
+    "weekday=Mon": {
+      "w": 9.0,
+      "n": 23.0
+    },
+    "gap_size=large": {
+      "w": 22.0,
+      "n": 41.0
     },
     "volatility=high": {
       "w": 11.0,
       "n": 20.0
     },
+    "entry_stretch=near level": {
+      "w": 21.0,
+      "n": 40.0
+    },
+    "vs_24h_move=with": {
+      "w": 14.0,
+      "n": 29.0
+    },
     "direction=long": {
       "w": 13.0,
-      "n": 26.0
+      "n": 27.0
+    },
+    "session=Asia / overnight": {
+      "w": 7.0,
+      "n": 16.0
+    },
+    "volatility=normal": {
+      "w": 16.0,
+      "n": 29.0
     },
     "vs_24h_move=against": {
       "w": 17.0,
@@ -64,13 +52,25 @@
       "w": 8.0,
       "n": 14.0
     },
+    "entry_stretch=extended": {
+      "w": 10.0,
+      "n": 19.0
+    },
+    "session=London / pre-market": {
+      "w": 9.0,
+      "n": 17.0
+    },
     "gap_size=medium": {
-      "w": 7.0,
-      "n": 15.0
+      "w": 8.0,
+      "n": 16.0
+    },
+    "volatility=low": {
+      "w": 4.0,
+      "n": 10.0
     },
     "weekday=Wed": {
-      "w": 4.0,
-      "n": 6.0
+      "w": 5.0,
+      "n": 7.0
     },
     "gap_size=small": {
       "w": 1.0,
