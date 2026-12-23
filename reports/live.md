@@ -1,26 +1,30 @@
-# US500 live — Wed Dec 23 07:26:34 ET
+# US500 live — Wed Dec 23 07:41:34 ET
 
-**Price 7398.5**
- · London / pre-market · feed: Yahoo Finance (delayed fallback) · last tick Wed Dec 23 07:17:00 ET
+**Price 7392.8**
+ · London / pre-market · feed: Yahoo Finance (delayed fallback) · last tick Wed Dec 23 07:32:00 ET
 
 4H structure: **bearish** · settings: target 10, stop 8 (nightly backtest 2026-12-22) · mistake filter OFF
 
-- **SHORT setup armed** since Wed Dec 23 07:15:00 ET after tapping FVG 7395.8–7402.2
-- Last 5m swing high 7396.5 · swing low 7391.5
+- Last 5m swing high 7396.5 · swing low 7393.8
 
 ## Unfilled 4H fair value gaps
 
 | Where | Type | Zone | Distance |
 |---|---|---|---|
-| inside | bear | 7395.8 – 7402.2 | 0.0 pts |
-| below | bull | 7292.8 – 7355.8 | 42.8 pts |
-| below | bull | 7251.8 – 7268.0 | 130.5 pts |
-| below | bull | 7183.8 – 7233.2 | 165.2 pts |
-| below | bull | 7124.5 – 7174.2 | 224.2 pts |
+| above | bear | 7395.8 – 7402.2 | 3.0 pts |
+| below | bull | 7292.8 – 7355.8 | 37.0 pts |
+| below | bull | 7251.8 – 7268.0 | 124.8 pts |
+| below | bull | 7183.8 – 7233.2 | 159.5 pts |
+| below | bull | 7124.5 – 7174.2 | 218.5 pts |
 
 ## Signals in the last 24 hours
 
 - Tue Dec 22 13:40:00 ET: LONG @ 7376.2
+- Wed Dec 23 07:30:00 ET: SHORT @ 7393.2
+
+## Open paper trades
+
+- SHORT @ 7393.2, stop 7401.2, target 7383.2 (taken)
 
 ## Forward test (live paper trades)
 
@@ -29,6 +33,7 @@
 
 ## Recent events
 
+- Wed Dec 23 07:34:17 ET — SHORT signal @ 7393.2 (taken)
 - Wed Dec 23 06:03:16 ET — Price tapped bearish 4H FVG 7395.8–7402.2
 - Wed Dec 23 04:35:30 ET — No new price for 120s (quiet market, holiday, or feed problem)
 
