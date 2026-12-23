@@ -91,12 +91,12 @@
   },
   "live": {
     "__all__": {
-      "w": 38.0,
-      "n": 94.0
+      "w": 39.0,
+      "n": 95.0
     },
     "direction=short": {
-      "w": 26.0,
-      "n": 64.0
+      "w": 27.0,
+      "n": 65.0
     },
     "session=New York cash session": {
       "w": 16.0,
@@ -123,8 +123,8 @@
       "n": 71.0
     },
     "entry_stretch=extended": {
-      "w": 25.0,
-      "n": 60.0
+      "w": 26.0,
+      "n": 61.0
     },
     "volatility=normal": {
       "w": 6.0,
@@ -143,24 +143,24 @@
       "n": 11.0
     },
     "volatility=low": {
-      "w": 30.0,
-      "n": 75.0
+      "w": 31.0,
+      "n": 76.0
     },
     "weekday=Wed": {
-      "w": 1.0,
-      "n": 8.0
+      "w": 2.0,
+      "n": 9.0
     },
     "session=London / pre-market": {
-      "w": 16.0,
-      "n": 33.0
+      "w": 17.0,
+      "n": 34.0
     },
     "vs_24h_move=with": {
-      "w": 12.0,
-      "n": 23.0
+      "w": 13.0,
+      "n": 24.0
     },
     "gap_size=medium": {
-      "w": 1.0,
-      "n": 6.0
+      "w": 2.0,
+      "n": 7.0
     },
     "weekday=Thu": {
       "w": 1.0,
