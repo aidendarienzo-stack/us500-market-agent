@@ -1,20 +1,20 @@
-# US500 live — Thu Dec 24 15:08:38 ET
+# US500 live — Thu Dec 24 15:21:25 ET
 
-**Price 7496.5**
+**Price 7496.8**
  · New York cash session · feed: Yahoo Finance (delayed fallback) · last tick Thu Dec 24 13:00:00 ET
 
 4H structure: **bearish** · settings: target 10, stop 8 (nightly backtest 2026-12-23) · mistake filter OFF
 
-- Last 5m swing high 7498.0 · swing low 7489.5
+- Last 5m swing high 7499.8 · swing low 7489.5
 
 ## Unfilled 4H fair value gaps
 
 | Where | Type | Zone | Distance |
 |---|---|---|---|
-| below | bull | 7429.0 – 7440.0 | 56.5 pts |
-| below | bull | 7413.8 – 7421.2 | 75.2 pts |
-| below | bull | 7292.8 – 7355.8 | 140.8 pts |
-| below | bull | 7251.8 – 7268.0 | 228.5 pts |
+| below | bull | 7429.0 – 7440.0 | 56.8 pts |
+| below | bull | 7413.8 – 7421.2 | 75.5 pts |
+| below | bull | 7292.8 – 7355.8 | 141.0 pts |
+| below | bull | 7251.8 – 7268.0 | 228.8 pts |
 
 ## Signals in the last 24 hours
 
@@ -27,8 +27,7 @@
 
 ## Recent events
 
-- Thu Dec 24 13:02:00 ET — No new price for 120s (quiet market, holiday, or feed problem)
-- Thu Dec 24 09:23:38 ET — No new price for 120s (quiet market, holiday, or feed problem)
+- Thu Dec 24 15:09:18 ET — No new price for 120s (quiet market, holiday, or feed problem)
 
 [Nightly report](daily-latest.md) · [Backtest](backtest.md) · [Lessons](../state/lessons.md) · [TradingView chart](https://www.tradingview.com/chart/M4XmmecI/?symbol=PEPPERSTONE%3AUS500)
 
