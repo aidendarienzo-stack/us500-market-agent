@@ -1,4 +1,4 @@
-# US500 live — Thu Dec 24 01:21:42 ET
+# US500 live — Thu Dec 24 01:36:42 ET
 
 **Price 7454.8**
  · Asia / overnight · feed: Yahoo Finance (delayed fallback) · last tick Wed Dec 23 23:59:00 ET
