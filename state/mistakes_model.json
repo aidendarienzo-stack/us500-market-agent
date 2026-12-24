@@ -1,75 +1,71 @@
 {
   "backtest": {
     "__all__": {
-      "w": 31.0,
-      "n": 59.0
-    },
-    "direction=short": {
-      "w": 18.0,
-      "n": 32.0
-    },
-    "session=New York cash session": {
-      "w": 15.0,
-      "n": 26.0
-    },
-    "weekday=Mon": {
-      "w": 9.0,
-      "n": 23.0
-    },
-    "gap_size=large": {
-      "w": 22.0,
-      "n": 41.0
-    },
-    "volatility=high": {
-      "w": 11.0,
-      "n": 20.0
-    },
-    "entry_stretch=near level": {
       "w": 21.0,
-      "n": 40.0
-    },
-    "vs_24h_move=with": {
-      "w": 14.0,
-      "n": 29.0
+      "n": 53.0
     },
     "direction=long": {
-      "w": 13.0,
-      "n": 27.0
+      "w": 11.0,
+      "n": 24.0
     },
     "session=Asia / overnight": {
-      "w": 7.0,
+      "w": 4.0,
       "n": 16.0
     },
+    "weekday=Mon": {
+      "w": 6.0,
+      "n": 19.0
+    },
+    "gap_size=large": {
+      "w": 15.0,
+      "n": 36.0
+    },
     "volatility=normal": {
-      "w": 16.0,
-      "n": 29.0
+      "w": 10.0,
+      "n": 25.0
+    },
+    "entry_stretch=near level": {
+      "w": 13.0,
+      "n": 36.0
     },
     "vs_24h_move=against": {
-      "w": 17.0,
+      "w": 13.0,
       "n": 30.0
     },
     "weekday=Tue": {
-      "w": 8.0,
-      "n": 14.0
+      "w": 4.0,
+      "n": 13.0
     },
     "entry_stretch=extended": {
-      "w": 10.0,
-      "n": 19.0
-    },
-    "session=London / pre-market": {
-      "w": 9.0,
+      "w": 8.0,
       "n": 17.0
     },
-    "gap_size=medium": {
+    "session=London / pre-market": {
+      "w": 5.0,
+      "n": 14.0
+    },
+    "volatility=high": {
       "w": 8.0,
-      "n": 16.0
+      "n": 19.0
+    },
+    "vs_24h_move=with": {
+      "w": 8.0,
+      "n": 23.0
+    },
+    "gap_size=medium": {
+      "w": 5.0,
+      "n": 15.0
     },
     "volatility=low": {
-      "w": 4.0,
-      "n": 10.0
+      "w": 3.0,
+      "n": 9.0
+    },
+    "session=New York cash session": {
+      "w": 12.0,
+      "n": 23.0
     },
     "weekday=Wed": {
-      "w": 5.0,
+      "w": 3.0,
       "n": 7.0
     },
     "gap_size=small": {
@@ -80,9 +76,13 @@
       "w": 3.0,
       "n": 4.0
     },
+    "direction=short": {
+      "w": 10.0,
+      "n": 29.0
+    },
     "weekday=Fri": {
-      "w": 5.0,
-      "n": 10.0
+      "w": 4.0,
+      "n": 9.0
     },
     "weekday=Sun": {
       "w": 1.0,
