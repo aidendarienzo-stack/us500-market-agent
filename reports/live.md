@@ -1,7 +1,7 @@
-# US500 live — Thu Dec 24 09:22:58 ET
+# US500 live — Thu Dec 24 09:37:51 ET
 
 **Price 7454.8**
- · London / pre-market · feed: Yahoo Finance (delayed fallback) · last tick Wed Dec 23 23:59:00 ET
+ · New York cash session · feed: Yahoo Finance (delayed fallback) · last tick Wed Dec 23 23:59:00 ET
 
 4H structure: **bearish** · settings: target 10, stop 8 (nightly backtest 2026-12-23) · mistake filter OFF
 
@@ -18,7 +18,7 @@
 
 ## Signals in the last 24 hours
 
-- Wed Dec 23 09:25:00 ET: SHORT @ 7380.0
+- none
 
 ## Forward test (live paper trades)
 
@@ -27,7 +27,7 @@
 
 ## Recent events
 
-- Thu Dec 24 03:37:58 ET — No new price for 120s (quiet market, holiday, or feed problem)
+- Thu Dec 24 09:23:38 ET — No new price for 120s (quiet market, holiday, or feed problem)
 
 [Nightly report](daily-latest.md) · [Backtest](backtest.md) · [Lessons](../state/lessons.md) · [TradingView chart](https://www.tradingview.com/chart/M4XmmecI/?symbol=PEPPERSTONE%3AUS500)
 
