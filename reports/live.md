@@ -1,4 +1,4 @@
-# US500 live — Fri Dec 25 08:25:33 ET
+# US500 live — Fri Dec 25 08:40:29 ET
 
 **Price 7496.8**
  · London / pre-market · feed: Yahoo Finance (delayed fallback) · last tick Thu Dec 24 13:00:00 ET
@@ -27,7 +27,7 @@
 
 ## Recent events
 
-- Fri Dec 25 02:40:32 ET — No new price for 120s (quiet market, holiday, or feed problem)
+- Fri Dec 25 08:26:04 ET — No new price for 120s (quiet market, holiday, or feed problem)
 
 [Nightly report](daily-latest.md) · [Backtest](backtest.md) · [Lessons](../state/lessons.md) · [TradingView chart](https://www.tradingview.com/chart/M4XmmecI/?symbol=PEPPERSTONE%3AUS500)
 
