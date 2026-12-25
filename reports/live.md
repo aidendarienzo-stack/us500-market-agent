@@ -1,4 +1,4 @@
-# US500 live — Fri Dec 25 08:20:19 ET
+# US500 live — Fri Dec 25 08:25:33 ET
 
 **Price 7496.8**
  · London / pre-market · feed: Yahoo Finance (delayed fallback) · last tick Thu Dec 24 13:00:00 ET
