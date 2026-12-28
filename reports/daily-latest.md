@@ -1,6 +1,6 @@
-# US500 nightly report - session 2026-12-24
+# US500 nightly report - session 2026-12-28
 
-Close **7494.2** · 4H structure **bearish** · VIX 14.82 · Sector breadth 64% above 50-day
+Close **7482.8** · 4H structure **range** · VIX 15.43 · Sector breadth 55% above 50-day
 
 ## Did the agent learn from its mistakes?
 
@@ -15,8 +15,8 @@ If the second row beats the first, skipping its past losing conditions is workin
 
 | | Trades | Win rate | Total pts | Avg pts | Profit factor | Max DD |
 |---|---|---|---|---|---|---|
-| All signals | 18 | 39% | 17.0 | 0.94 | 1.19 | 40.0 |
-| After skipping losing conditions | 7 | 29% | -10.0 | -1.43 | 0.75 | 16.0 |
+| All signals | 16 | 44% | 33.0 | 2.06 | 1.46 | 24.0 |
+| After skipping losing conditions | 3 | 33% | -1.0 | -0.33 | 0.94 | 16.0 |
 
 Mistake filter is **OFF** for live alerts (it has not proven it helps yet, so every signal is alerted).
 
@@ -24,12 +24,12 @@ Mistake filter is **OFF** for live alerts (it has not proven it helps yet, so ev
 
 | Condition | Win rate | Weighted trades |
 |---|---|---|
-| session = Asia / overnight | 19% | 121.0 |
+| session = Asia / overnight | 19% | 119.0 |
 | weekday = Wed | 28% | 34.0 |
 | weekday = Sun | 29% | 46.0 |
 | gap_size = medium | 32% | 36.0 |
-| weekday = Tue | 35% | 46.0 |
-| vs_24h_move = against | 38% | 243.0 |
+| weekday = Tue | 37% | 44.0 |
+| vs_24h_move = against | 38% | 239.0 |
 
 **Latest losing trades (post-mortems)**
 
@@ -41,25 +41,25 @@ Mistake filter is **OFF** for live alerts (it has not proven it helps yet, so ev
 
 ## Daily bias model
 
-- Call for the session after 2026-12-23: **UP** → actual +40.5 pts → **correct**
-- Next session call: **UP** (confidence 0.37)
-- Track record: 48% correct over 23 calls (last 30: 48%); 'always up' would have scored 61%
+- Call for the session after 2026-12-24: **UP** → actual -11.5 pts → **WRONG**
+- Next session call: **UP** (confidence 0.01)
+- Track record: 46% correct over 24 calls (last 30: 46%); 'always up' would have scored 58%
 
 | Signal | Today | Learned weight | Hit rate |
 |---|---|---|---|
-| trend_50 | +1.00 | +0.81 | 43% of 23 |
-| trend_200 | +1.00 | +1.01 | 61% of 23 |
-| momentum_20d | +0.83 | +0.22 | 48% of 23 |
-| rsi | +0.18 | -0.07 | 48% of 23 |
-| last_day | +0.71 | -0.02 | 48% of 23 |
-| structure_4h | -1.00 | +0.84 | 56% of 16 |
+| trend_50 | +1.00 | +0.76 | 42% of 24 |
+| trend_200 | -1.00 | +0.96 | 58% of 24 |
+| momentum_20d | +0.48 | +0.18 | 46% of 24 |
+| rsi | +0.16 | -0.08 | 46% of 24 |
+| last_day | -0.15 | -0.05 | 46% of 24 |
+| structure_4h | +0.00 | +0.89 | 59% of 17 |
 | fvg_position | +0.00 | +0.47 | 25% of 4 |
-| vix_change_5d | +1.00 | +0.28 | 57% of 23 |
-| breadth | +0.27 | +0.43 | 48% of 23 |
+| vix_change_5d | +0.56 | +0.23 | 54% of 24 |
+| breadth | +0.09 | +0.42 | 46% of 24 |
 
 ## Strategy backtest
 
-Best settings on older data: target **15**, stop **8**, 5m swing 3. On newer unseen data: 18 trades, 17.0 pts. **Edge holds on unseen data.**
+Best settings on older data: target **15**, stop **8**, 5m swing 3. On newer unseen data: 16 trades, 33.0 pts. **Edge holds on unseen data.**
 Full grid: [backtest.md](../backtest.md)
 
 [Open your TradingView chart](https://www.tradingview.com/chart/M4XmmecI/?symbol=PEPPERSTONE%3AUS500) · Research only, not financial advice.
