@@ -1,7 +1,7 @@
-# US500 live — Mon Dec 28 23:50:45 ET
+# US500 live — Tue Dec 29 00:05:45 ET
 
-**Price 7480.0**
- · Asia / overnight · feed: Yahoo Finance (delayed fallback) · last tick Mon Dec 28 23:41:00 ET
+**Price 7480.8**
+ · Asia / overnight · feed: Yahoo Finance (delayed fallback) · last tick Mon Dec 28 23:59:00 ET
 
 4H structure: **bullish** · settings: target 15, stop 8 (nightly backtest 2026-12-28) · mistake filter OFF
 
@@ -11,10 +11,10 @@
 
 | Where | Type | Zone | Distance |
 |---|---|---|---|
-| below | bull | 7467.5 – 7469.5 | 10.5 pts |
-| below | bull | 7429.0 – 7440.0 | 40.0 pts |
-| below | bull | 7413.8 – 7421.2 | 58.8 pts |
-| below | bull | 7292.8 – 7355.8 | 124.2 pts |
+| below | bull | 7467.5 – 7469.5 | 11.2 pts |
+| below | bull | 7429.0 – 7440.0 | 40.8 pts |
+| below | bull | 7413.8 – 7421.2 | 59.5 pts |
+| below | bull | 7292.8 – 7355.8 | 125.0 pts |
 
 ## Signals in the last 24 hours
 
@@ -31,6 +31,7 @@
 
 ## Recent events
 
+- Tue Dec 29 00:01:00 ET — No new price for 120s (quiet market, holiday, or feed problem)
 - Mon Dec 28 23:09:00 ET — No new price for 120s (quiet market, holiday, or feed problem)
 
 [Nightly report](daily-latest.md) · [Backtest](backtest.md) · [Lessons](../state/lessons.md) · [TradingView chart](https://www.tradingview.com/chart/M4XmmecI/?symbol=PEPPERSTONE%3AUS500)
