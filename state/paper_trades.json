@@ -1,35 +1,5 @@
 {
-  "open": [
-    {
-      "id": "2026-12-29T07:35:00-05:00",
-      "entry_time": "2026-12-29 07:35:00-05:00",
-      "dir": 1,
-      "entry": 7474.0,
-      "stop": 7466.0,
-      "target": 7489.0,
-      "features": {
-        "direction": "long",
-        "session": "London / pre-market",
-        "weekday": "Tue",
-        "gap_size": "medium",
-        "volatility": "low",
-        "entry_stretch": "extended",
-        "vs_24h_move": "with"
-      },
-      "taken": true,
-      "assessment": {
-        "win_prob": 0.393,
-        "breakeven": 0.348,
-        "take": true,
-        "reasons": [
-          "session = London / pre-market: won 56 of 116 weighted trades (48%)",
-          "vs_24h_move = with: won 48 of 100 weighted trades (48%)",
-          "entry_stretch = extended: won 84 of 198 weighted trades (42%)"
-        ]
-      },
-      "issue": 80
-    }
-  ],
+  "open": [],
   "closed": [
     {
       "id": "2026-11-23T11:10:00-05:00",
@@ -3169,6 +3139,39 @@
       "issue": 81,
       "exit_time": "2026-12-29 15:09:00+00:00",
       "exit": 7469.5,
+      "pnl": -8.0,
+      "lesson": null
+    },
+    {
+      "id": "2026-12-29T07:35:00-05:00",
+      "entry_time": "2026-12-29 07:35:00-05:00",
+      "dir": 1,
+      "entry": 7474.0,
+      "stop": 7466.0,
+      "target": 7489.0,
+      "features": {
+        "direction": "long",
+        "session": "London / pre-market",
+        "weekday": "Tue",
+        "gap_size": "medium",
+        "volatility": "low",
+        "entry_stretch": "extended",
+        "vs_24h_move": "with"
+      },
+      "taken": true,
+      "assessment": {
+        "win_prob": 0.393,
+        "breakeven": 0.348,
+        "take": true,
+        "reasons": [
+          "session = London / pre-market: won 56 of 116 weighted trades (48%)",
+          "vs_24h_move = with: won 48 of 100 weighted trades (48%)",
+          "entry_stretch = extended: won 84 of 198 weighted trades (42%)"
+        ]
+      },
+      "issue": 80,
+      "exit_time": "2026-12-29 15:12:00+00:00",
+      "exit": 7465.5,
       "pnl": -8.0,
       "lesson": null
     }

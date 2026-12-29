@@ -92,7 +92,7 @@
   "live": {
     "__all__": {
       "w": 39.0,
-      "n": 97.0
+      "n": 98.0
     },
     "direction=short": {
       "w": 27.0,
@@ -124,7 +124,7 @@
     },
     "entry_stretch=extended": {
       "w": 26.0,
-      "n": 62.0
+      "n": 63.0
     },
     "volatility=normal": {
       "w": 6.0,
@@ -136,15 +136,15 @@
     },
     "direction=long": {
       "w": 12.0,
-      "n": 32.0
+      "n": 33.0
     },
     "weekday=Tue": {
       "w": 4.0,
-      "n": 12.0
+      "n": 13.0
     },
     "volatility=low": {
       "w": 31.0,
-      "n": 78.0
+      "n": 79.0
     },
     "weekday=Wed": {
       "w": 2.0,
@@ -152,15 +152,15 @@
     },
     "session=London / pre-market": {
       "w": 17.0,
-      "n": 34.0
+      "n": 35.0
     },
     "vs_24h_move=with": {
       "w": 13.0,
-      "n": 26.0
+      "n": 27.0
     },
     "gap_size=medium": {
       "w": 2.0,
-      "n": 8.0
+      "n": 9.0
     },
     "weekday=Thu": {
       "w": 1.0,
@@ -1682,6 +1682,32 @@
           "session = New York cash session: won 60 of 101 weighted trades (59%)",
           "vs_24h_move = with: won 48 of 100 weighted trades (48%)",
           "direction = long: won 47 of 115 weighted trades (41%)"
+        ]
+      },
+      "lesson": null
+    },
+    {
+      "entry_time": "2026-12-29 07:35:00-05:00",
+      "direction": "long",
+      "entry": 7474.0,
+      "pnl": -8.0,
+      "conditions": {
+        "direction": "long",
+        "session": "London / pre-market",
+        "weekday": "Tue",
+        "gap_size": "medium",
+        "volatility": "low",
+        "entry_stretch": "extended",
+        "vs_24h_move": "with"
+      },
+      "agent_estimate": {
+        "win_prob": 0.393,
+        "breakeven": 0.348,
+        "take": true,
+        "reasons": [
+          "session = London / pre-market: won 56 of 116 weighted trades (48%)",
+          "vs_24h_move = with: won 48 of 100 weighted trades (48%)",
+          "entry_stretch = extended: won 84 of 198 weighted trades (42%)"
         ]
       },
       "lesson": null
