@@ -1,7 +1,7 @@
-# US500 live — Wed Dec 30 03:26:18 ET
+# US500 live — Wed Dec 30 03:41:18 ET
 
-**Price 7455.5**
- · London / pre-market · feed: Yahoo Finance (delayed fallback) · last tick Wed Dec 30 03:17:00 ET
+**Price 7452.0**
+ · London / pre-market · feed: Yahoo Finance (delayed fallback) · last tick Wed Dec 30 03:32:00 ET
 
 4H structure: **bearish** · settings: target 15, stop 8 (nightly backtest 2026-12-29) · mistake filter OFF
 
@@ -11,10 +11,10 @@
 
 | Where | Type | Zone | Distance |
 |---|---|---|---|
-| below | bull | 7429.0 – 7440.0 | 15.5 pts |
-| below | bull | 7413.8 – 7421.2 | 34.2 pts |
-| below | bull | 7292.8 – 7355.8 | 99.8 pts |
-| below | bull | 7251.8 – 7268.0 | 187.5 pts |
+| below | bull | 7429.0 – 7440.0 | 12.0 pts |
+| below | bull | 7413.8 – 7421.2 | 30.8 pts |
+| below | bull | 7292.8 – 7355.8 | 96.2 pts |
+| below | bull | 7251.8 – 7268.0 | 184.0 pts |
 
 ## Signals in the last 24 hours
 
@@ -23,17 +23,14 @@
 - Tue Dec 29 23:00:00 ET: SHORT @ 7458.0
 - Wed Dec 30 01:40:00 ET: SHORT @ 7467.0
 
-## Open paper trades
-
-- SHORT @ 7467.0, stop 7475.0, target 7452.0 (taken)
-
 ## Forward test (live paper trades)
 
-- Every signal: 100 trades, -112.0 pts, win rate 39%
-- Signals the agent chose to take: 83 trades, -182.0 pts, win rate 34%
+- Every signal: 101 trades, -97.0 pts, win rate 40%
+- Signals the agent chose to take: 84 trades, -167.0 pts, win rate 34%
 
 ## Recent events
 
+- Wed Dec 30 03:37:25 ET — Paper trade closed +15.0 pts (win)
 - Wed Dec 30 01:44:25 ET — SHORT signal @ 7467.0 (taken)
 - Wed Dec 30 01:41:09 ET — Watch: price below 5m swing low 7468.2; short triggers if this 5m candle closes below it
 - Wed Dec 30 00:24:54 ET — Paper trade closed -8.0 pts (LOSS) - logged as a mistake to learn from
