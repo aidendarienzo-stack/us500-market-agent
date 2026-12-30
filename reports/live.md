@@ -1,9 +1,9 @@
-# US500 live — Wed Dec 30 16:55:54 ET
+# US500 live — Wed Dec 30 17:00:00 ET
 
 **Waiting for first price**
- · Asia / overnight · feed: Yahoo Finance (delayed fallback)
+ · closed · feed: Yahoo Finance (delayed fallback)
 
-4H structure: **bearish** · settings: target 15, stop 8 (nightly backtest 2026-12-29) · mistake filter OFF
+4H structure: **bearish** · settings: target 15, stop 8 (nightly backtest 2026-12-30) · mistake filter OFF
 
 - Last 5m swing high 7410.8 · swing low 7359.0
 
