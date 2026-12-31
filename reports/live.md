@@ -1,11 +1,12 @@
-# US500 live — Thu Dec 31 08:45:00 ET
+# US500 live — Thu Dec 31 08:54:30 ET
 
 **Waiting for first price**
  · London / pre-market · feed: Yahoo Finance (delayed fallback)
 
 4H structure: **bearish** · settings: target 15, stop 8 (nightly backtest 2026-12-30) · mistake filter OFF
 
-- Last 5m swing high 7378.0 · swing low 7365.5
+- **LONG setup armed** since Thu Dec 31 08:00:00 ET after tapping FVG 7292.8–7355.8
+- Last 5m swing high 7360.5 · swing low 7351.2
 
 ## Signals in the last 24 hours
 
