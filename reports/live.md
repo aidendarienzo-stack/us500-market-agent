@@ -1,4 +1,4 @@
-# US500 live — Wed Dec 30 22:43:32 ET
+# US500 live — Wed Dec 30 22:58:32 ET
 
 **Waiting for first price**
  · Asia / overnight · feed: Yahoo Finance (delayed fallback)
@@ -9,7 +9,6 @@
 
 ## Signals in the last 24 hours
 
-- Tue Dec 29 22:55:00 ET: SHORT @ 7457.8
 - Wed Dec 30 01:55:00 ET: SHORT @ 7464.8
 
 ## Forward test (live paper trades)
