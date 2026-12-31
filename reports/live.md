@@ -1,4 +1,4 @@
-# US500 live — Thu Dec 31 17:19:29 ET
+# US500 live — Thu Dec 31 17:20:00 ET
 
 **Waiting for first price**
  · closed · feed: Yahoo Finance (delayed fallback)
