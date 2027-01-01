@@ -1,7 +1,7 @@
-# US500 live — Fri Jan 01 15:58:36 ET
+# US500 live — Fri Jan 01 16:13:36 ET
 
 **Waiting for first price**
- · New York cash session · feed: Yahoo Finance (delayed fallback)
+ · Asia / overnight · feed: Yahoo Finance (delayed fallback)
 
 4H structure: **bearish** · settings: target 15, stop 8 (nightly backtest 2026-12-31) · mistake filter OFF
 
