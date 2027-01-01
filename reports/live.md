@@ -1,4 +1,4 @@
-# US500 live — Fri Jan 01 10:14:07 ET
+# US500 live — Fri Jan 01 10:29:07 ET
 
 **Waiting for first price**
  · New York cash session · feed: Yahoo Finance (delayed fallback)
@@ -9,7 +9,7 @@
 
 ## Signals in the last 24 hours
 
-- Thu Dec 31 10:25:00 ET: SHORT @ 7332.0
+- none
 
 ## Forward test (live paper trades)
 
