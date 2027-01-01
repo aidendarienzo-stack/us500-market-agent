@@ -1,4 +1,4 @@
-# US500 live — Fri Jan 01 16:28:36 ET
+# US500 live — Fri Jan 01 16:43:37 ET
 
 **Waiting for first price**
  · Asia / overnight · feed: Yahoo Finance (delayed fallback)
